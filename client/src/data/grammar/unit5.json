@@ -1,0 +1,896 @@
+{
+  "id": 5,
+  "titleRu": "Прошлое и будущее",
+  "titleEn": "Past & Future",
+  "descriptionRu": "Учимся говорить о прошлом и будущем",
+  "descriptionEn": "Learn to talk about past and future",
+  "lessons": [
+    {
+      "id": "5-1",
+      "unit": 5,
+      "order": 1,
+      "titleRu": "Прошедшее время",
+      "titleEn": "Past tense",
+      "descriptionRu": "-았/었어요 — то, что уже случилось",
+      "descriptionEn": "-았/었어요 — what already happened",
+      "ruleRu": "가다→갔어요 (ходил), 먹다→먹었어요 (ел), 하다→했어요 (делал), 오다→왔어요 (приходил), 마시다→마셨어요 (пил).",
+      "ruleEn": "가다→갔어요 (went), 먹다→먹었어요 (ate), 하다→했어요 (did), 오다→왔어요 (came), 마시다→마셨어요 (drank).",
+      "ruleDetailRu": "До сих пор мы говорили только о том, что происходит СЕЙЧАС. Теперь научимся говорить о ПРОШЛОМ — о том, что уже случилось.\n\nДля прошедшего времени к глаголу добавляют -았/었어요. Но не волнуйтесь — просто запомните готовые формы:\n\n• 가요 (каё — иду) → 갔어요 (кассоё — ходил)\n• 먹어요 (мого̌ё — ем) → 먹었어요 (мого̌ссоё — ел)\n• 해요 (хэё — делаю) → 했어요 (хэссоё — делал)\n• 와요 (ваё — прихожу) → 왔어요 (вассоё — приходил)\n• 마셔요 (масёё — пью) → 마셨어요 (масёссоё — пил)\n\nЗаметьте закономерность: в прошедшем времени появляется звук «сс» (ㅆ) — 갔, 먹었, 했, 왔, 마셨.\n\nПримеры:\n  저는 학교에 갔어요 (чонын хаккёе кассоё) = «Я ходил в школу.»\n  저는 밥을 먹었어요 (чонын пабыль мого̌ссоё) = «Я ел рис.»\n  저는 공부했어요 (чонын конбухэссоё) = «Я учился.»\n\nВсё остальное в предложении — без изменений! Меняется только глагол в конце.",
+      "ruleDetailEn": "Until now, we only talked about what happens NOW. Let's learn to talk about the PAST — things that already happened.\n\nFor past tense, add -았/었어요 to the verb. But don't worry — just memorize the ready-made forms:\n\n• 가요 (gayo — go) → 갔어요 (gasseoyo — went)\n• 먹어요 (meogeoyo — eat) → 먹었어요 (meogeosseoyo — ate)\n• 해요 (haeyo — do) → 했어요 (haesseoyo — did)\n• 와요 (wayo — come) → 왔어요 (wasseoyo — came)\n• 마셔요 (masyeoyo — drink) → 마셨어요 (masyeosseoyo — drank)\n\nNotice the pattern: past tense always has the \"ss\" sound (ㅆ) — 갔, 먹었, 했, 왔, 마셨.\n\nExamples:\n  저는 학교에 갔어요 (jeoneun hakgyoe gasseoyo) = \"I went to school.\"\n  저는 밥을 먹었어요 (jeoneun babeul meogeosseoyo) = \"I ate rice.\"\n  저는 공부했어요 (jeoneun gongbuhaesseoyo) = \"I studied.\"\n\nEverything else in the sentence stays the same! Only the verb at the end changes.",
+      "exercises": [
+        {
+          "id": "5-1-1",
+          "promptRu": "Я ходил в школу.",
+          "promptEn": "I went to school.",
+          "bricks": [
+            {
+              "id": "u5b1",
+              "text": "저는",
+              "trRu": "чонын",
+              "trEn": "jeoneun",
+              "mRu": "я (тема)",
+              "mEn": "I (topic)"
+            },
+            {
+              "id": "u5b2",
+              "text": "학교에",
+              "trRu": "хаккёе",
+              "trEn": "hakgyoe",
+              "mRu": "в школу",
+              "mEn": "to school"
+            },
+            {
+              "id": "u5b3",
+              "text": "갔어요",
+              "trRu": "кассоё",
+              "trEn": "gasseoyo",
+              "mRu": "ходил",
+              "mEn": "went"
+            },
+            {
+              "id": "u5b4",
+              "text": "가요",
+              "trRu": "каё",
+              "trEn": "gayo",
+              "mRu": "иду",
+              "mEn": "go"
+            },
+            {
+              "id": "u5b5",
+              "text": "집에",
+              "trRu": "чибе",
+              "trEn": "jibe",
+              "mRu": "домой",
+              "mEn": "to home"
+            },
+            {
+              "id": "u5b6",
+              "text": "먹었어요",
+              "trRu": "мого̌ссоё",
+              "trEn": "meogeosseoyo",
+              "mRu": "ел",
+              "mEn": "ate"
+            }
+          ],
+          "correctOrder": [
+            "u5b1",
+            "u5b2",
+            "u5b3"
+          ],
+          "explanationRu": "갔어요 (кассоё) = ходил — это прошедшее время от 가요 (каё — иду). Формула та же, просто глагол в прошлом: 저는 + 학교에 + 갔어요.",
+          "explanationEn": "갔어요 (gasseoyo) = went — past tense of 가요 (gayo — go). Same formula, just the verb is past: 저는 + 학교에 + 갔어요.",
+          "trRu": "чонын хаккёе кассоё",
+          "trEn": "jeoneun hakgyoe gasseoyo"
+        },
+        {
+          "id": "5-1-2",
+          "promptRu": "Я ел рис.",
+          "promptEn": "I ate rice.",
+          "bricks": [
+            {
+              "id": "u5b7",
+              "text": "저는",
+              "trRu": "чонын",
+              "trEn": "jeoneun",
+              "mRu": "я (тема)",
+              "mEn": "I (topic)"
+            },
+            {
+              "id": "u5b8",
+              "text": "밥을",
+              "trRu": "пабыль",
+              "trEn": "babeul",
+              "mRu": "рис + объект",
+              "mEn": "rice + object"
+            },
+            {
+              "id": "u5b9",
+              "text": "먹었어요",
+              "trRu": "мого̌ссоё",
+              "trEn": "meogeosseoyo",
+              "mRu": "ел",
+              "mEn": "ate"
+            },
+            {
+              "id": "u5b10",
+              "text": "먹어요",
+              "trRu": "мого̌ё",
+              "trEn": "meogeoyo",
+              "mRu": "ем",
+              "mEn": "eat"
+            },
+            {
+              "id": "u5b11",
+              "text": "갔어요",
+              "trRu": "кассоё",
+              "trEn": "gasseoyo",
+              "mRu": "ходил",
+              "mEn": "went"
+            },
+            {
+              "id": "u5b12",
+              "text": "마셨어요",
+              "trRu": "масёссоё",
+              "trEn": "masyeosseoyo",
+              "mRu": "пил",
+              "mEn": "drank"
+            }
+          ],
+          "correctOrder": [
+            "u5b7",
+            "u5b8",
+            "u5b9"
+          ],
+          "explanationRu": "먹었어요 (мого̌ссоё) = ел — прошедшее от 먹어요 (мого̌ё — ем). Всё то же самое: 저는 + 밥을 + 먹었어요 = «Я ел рис».",
+          "explanationEn": "먹었어요 (meogeosseoyo) = ate — past of 먹어요 (meogeoyo — eat). Same structure: 저는 + 밥을 + 먹었어요 = 'I ate rice'.",
+          "trRu": "чонын пабыль мого̌ссоё",
+          "trEn": "jeoneun babeul meogeosseoyo"
+        },
+        {
+          "id": "5-1-3",
+          "promptRu": "Я учился.",
+          "promptEn": "I studied.",
+          "bricks": [
+            {
+              "id": "u5b13",
+              "text": "저는",
+              "trRu": "чонын",
+              "trEn": "jeoneun",
+              "mRu": "я (тема)",
+              "mEn": "I (topic)"
+            },
+            {
+              "id": "u5b14",
+              "text": "공부했어요",
+              "trRu": "конбухэссоё",
+              "trEn": "gongbuhaesseoyo",
+              "mRu": "учился",
+              "mEn": "studied"
+            },
+            {
+              "id": "u5b15",
+              "text": "갔어요",
+              "trRu": "кассоё",
+              "trEn": "gasseoyo",
+              "mRu": "ходил",
+              "mEn": "went"
+            },
+            {
+              "id": "u5b16",
+              "text": "먹었어요",
+              "trRu": "мого̌ссоё",
+              "trEn": "meogeosseoyo",
+              "mRu": "ел",
+              "mEn": "ate"
+            },
+            {
+              "id": "u5b17",
+              "text": "공부해요",
+              "trRu": "конбухэё",
+              "trEn": "gongbuhaeyo",
+              "mRu": "учусь",
+              "mEn": "study"
+            }
+          ],
+          "correctOrder": [
+            "u5b13",
+            "u5b14"
+          ],
+          "explanationRu": "했어요 (хэссоё) = делал — прошедшее от 해요 (хэё). 공부 + 했어요 = 공부했어요 (конбухэссоё — учился).",
+          "explanationEn": "했어요 (haesseoyo) = did — past of 해요 (haeyo). 공부 + 했어요 = 공부했어요 (gongbuhaesseoyo — studied).",
+          "trRu": "чонын конбухэссоё",
+          "trEn": "jeoneun gongbuhaesseoyo"
+        },
+        {
+          "id": "5-1-4",
+          "promptRu": "Друг приходил.",
+          "promptEn": "My friend came.",
+          "bricks": [
+            {
+              "id": "u5b18",
+              "text": "친구가",
+              "trRu": "чхингуга",
+              "trEn": "chinguga",
+              "mRu": "друг + частица",
+              "mEn": "friend + particle"
+            },
+            {
+              "id": "u5b19",
+              "text": "왔어요",
+              "trRu": "вассоё",
+              "trEn": "wasseoyo",
+              "mRu": "приходил",
+              "mEn": "came"
+            },
+            {
+              "id": "u5b20",
+              "text": "저는",
+              "trRu": "чонын",
+              "trEn": "jeoneun",
+              "mRu": "я",
+              "mEn": "I"
+            },
+            {
+              "id": "u5b21",
+              "text": "갔어요",
+              "trRu": "кассоё",
+              "trEn": "gasseoyo",
+              "mRu": "ходил",
+              "mEn": "went"
+            },
+            {
+              "id": "u5b22",
+              "text": "와요",
+              "trRu": "ваё",
+              "trEn": "wayo",
+              "mRu": "приходит",
+              "mEn": "comes"
+            }
+          ],
+          "correctOrder": [
+            "u5b18",
+            "u5b19"
+          ],
+          "explanationRu": "왔어요 (вассоё) = приходил — прошедшее от 와요 (ваё — приходит). Формула: 친구가 + 왔어요 = «Друг приходил».",
+          "explanationEn": "왔어요 (wasseoyo) = came — past of 와요 (wayo — come). Formula: 친구가 + 왔어요 = 'My friend came'.",
+          "trRu": "чхингуга вассоё",
+          "trEn": "chinguga wasseoyo"
+        },
+        {
+          "id": "5-1-5",
+          "promptRu": "Я пил кофе.",
+          "promptEn": "I drank coffee.",
+          "bricks": [
+            {
+              "id": "u5b23",
+              "text": "저는",
+              "trRu": "чонын",
+              "trEn": "jeoneun",
+              "mRu": "я (тема)",
+              "mEn": "I (topic)"
+            },
+            {
+              "id": "u5b24",
+              "text": "커피를",
+              "trRu": "кхопхирыль",
+              "trEn": "keopi-reul",
+              "mRu": "кофе + объект",
+              "mEn": "coffee + object"
+            },
+            {
+              "id": "u5b25",
+              "text": "마셨어요",
+              "trRu": "масёссоё",
+              "trEn": "masyeosseoyo",
+              "mRu": "пил",
+              "mEn": "drank"
+            },
+            {
+              "id": "u5b26",
+              "text": "물을",
+              "trRu": "мурыль",
+              "trEn": "mureul",
+              "mRu": "воду",
+              "mEn": "water"
+            },
+            {
+              "id": "u5b27",
+              "text": "마셔요",
+              "trRu": "масёё",
+              "trEn": "masyeoyo",
+              "mRu": "пью",
+              "mEn": "drink"
+            },
+            {
+              "id": "u5b28",
+              "text": "먹었어요",
+              "trRu": "мого̌ссоё",
+              "trEn": "meogeosseoyo",
+              "mRu": "ел",
+              "mEn": "ate"
+            }
+          ],
+          "correctOrder": [
+            "u5b23",
+            "u5b24",
+            "u5b25"
+          ],
+          "explanationRu": "마셨어요 (масёссоё) = пил — прошедшее от 마셔요 (масёё — пью). Формула: 저는 + 커피를 + 마셨어요 = «Я пил кофе».",
+          "explanationEn": "마셨어요 (masyeosseoyo) = drank — past of 마셔요 (masyeoyo — drink). Formula: 저는 + 커피를 + 마셨어요 = 'I drank coffee'.",
+          "trRu": "чонын кхопхирыль масёссоё",
+          "trEn": "jeoneun keopi-reul masyeosseoyo"
+        }
+      ]
+    },
+    {
+      "id": "5-2",
+      "unit": 5,
+      "order": 2,
+      "titleRu": "Будущее время",
+      "titleEn": "Future tense",
+      "descriptionRu": "-ㄹ 거예요 — то, что будет",
+      "descriptionEn": "-ㄹ 거예요 — what will happen",
+      "ruleRu": "가다→갈 거예요 (пойду), 먹다→먹을 거예요 (буду есть), 하다→할 거예요 (буду делать).",
+      "ruleEn": "가다→갈 거예요 (will go), 먹다→먹을 거예요 (will eat), 하다→할 거예요 (will do).",
+      "ruleDetailRu": "Теперь — БУДУЩЕЕ время! Чтобы сказать «буду делать», «пойду», «буду есть», используем конструкцию -ㄹ/을 거예요.\n\nЭто как сказать «собираюсь» или «буду»:\n\n• 가요 (каё — иду) → 갈 거예요 (каль коейо — пойду)\n• 먹어요 (мого̌ё — ем) → 먹을 거예요 (могыль коейо — буду есть)\n• 해요 (хэё — делаю) → 할 거예요 (халь коейо — буду делать)\n• 와요 (ваё — прихожу) → 올 거예요 (оль коейо — придёт)\n• 마셔요 (масёё — пью) → 마실 거예요 (масиль коейо — буду пить)\n\nЗаметьте: 거예요 (коейо) — это «планирую / собираюсь». Перед ним стоит «ль»-звук (ㄹ).\n\nПримеры:\n  저는 학교에 갈 거예요 (чонын хаккёе каль коейо) = «Я пойду в школу.»\n  저는 먹을 거예요 (чонын могыль коейо) = «Я буду есть.»\n  친구가 올 거예요 (чхингуга оль коейо) = «Друг придёт.»\n\nТри времени:\n  가요 (сейчас) → 갔어요 (прошлое) → 갈 거예요 (будущее)",
+      "ruleDetailEn": "Now — FUTURE tense! To say \"will do\", \"will go\", \"will eat\", use the construction -ㄹ/을 거예요.\n\nIt's like saying \"going to\" or \"will\":\n\n• 가요 (gayo — go) → 갈 거예요 (gal geoyeyo — will go)\n• 먹어요 (meogeoyo — eat) → 먹을 거예요 (meogeul geoyeyo — will eat)\n• 해요 (haeyo — do) → 할 거예요 (hal geoyeyo — will do)\n• 와요 (wayo — come) → 올 거예요 (ol geoyeyo — will come)\n• 마셔요 (masyeoyo — drink) → 마실 거예요 (masil geoyeyo — will drink)\n\nNotice: 거예요 (geoyeyo) means \"plan to / going to\". Before it there's an \"l\" sound (ㄹ).\n\nExamples:\n  저는 학교에 갈 거예요 (jeoneun hakgyoe gal geoyeyo) = \"I will go to school.\"\n  저는 먹을 거예요 (jeoneun meogeul geoyeyo) = \"I will eat.\"\n  친구가 올 거예요 (chinguga ol geoyeyo) = \"My friend will come.\"\n\nThree tenses:\n  가요 (present) → 갔어요 (past) → 갈 거예요 (future)",
+      "exercises": [
+        {
+          "id": "5-2-1",
+          "promptRu": "Я пойду в школу.",
+          "promptEn": "I will go to school.",
+          "bricks": [
+            {
+              "id": "u5b29",
+              "text": "저는",
+              "trRu": "чонын",
+              "trEn": "jeoneun",
+              "mRu": "я (тема)",
+              "mEn": "I (topic)"
+            },
+            {
+              "id": "u5b30",
+              "text": "학교에",
+              "trRu": "хаккёе",
+              "trEn": "hakgyoe",
+              "mRu": "в школу",
+              "mEn": "to school"
+            },
+            {
+              "id": "u5b31",
+              "text": "갈 거예요",
+              "trRu": "каль коейо",
+              "trEn": "gal geoyeyo",
+              "mRu": "пойду",
+              "mEn": "will go"
+            },
+            {
+              "id": "u5b32",
+              "text": "갔어요",
+              "trRu": "кассоё",
+              "trEn": "gasseoyo",
+              "mRu": "ходил",
+              "mEn": "went"
+            },
+            {
+              "id": "u5b33",
+              "text": "가요",
+              "trRu": "каё",
+              "trEn": "gayo",
+              "mRu": "иду",
+              "mEn": "go"
+            },
+            {
+              "id": "u5b34",
+              "text": "먹을 거예요",
+              "trRu": "могыль коейо",
+              "trEn": "meogeul geoyeyo",
+              "mRu": "буду есть",
+              "mEn": "will eat"
+            }
+          ],
+          "correctOrder": [
+            "u5b29",
+            "u5b30",
+            "u5b31"
+          ],
+          "explanationRu": "갈 거예요 (каль коейо) = пойду — будущее от 가요 (каё — иду). Формула: 저는 + 학교에 + 갈 거예요 = «Я пойду в школу».",
+          "explanationEn": "갈 거예요 (gal geoyeyo) = will go — future of 가요 (gayo — go). Formula: 저는 + 학교에 + 갈 거예요 = 'I will go to school'.",
+          "trRu": "чонын хаккёе каль коейо",
+          "trEn": "jeoneun hakgyoe gal geoyeyo"
+        },
+        {
+          "id": "5-2-2",
+          "promptRu": "Я буду есть.",
+          "promptEn": "I will eat.",
+          "bricks": [
+            {
+              "id": "u5b35",
+              "text": "저는",
+              "trRu": "чонын",
+              "trEn": "jeoneun",
+              "mRu": "я (тема)",
+              "mEn": "I (topic)"
+            },
+            {
+              "id": "u5b36",
+              "text": "먹을 거예요",
+              "trRu": "могыль коейо",
+              "trEn": "meogeul geoyeyo",
+              "mRu": "буду есть",
+              "mEn": "will eat"
+            },
+            {
+              "id": "u5b37",
+              "text": "갈 거예요",
+              "trRu": "каль коейо",
+              "trEn": "gal geoyeyo",
+              "mRu": "пойду",
+              "mEn": "will go"
+            },
+            {
+              "id": "u5b38",
+              "text": "먹었어요",
+              "trRu": "мого̌ссоё",
+              "trEn": "meogeosseoyo",
+              "mRu": "ел",
+              "mEn": "ate"
+            },
+            {
+              "id": "u5b39",
+              "text": "먹어요",
+              "trRu": "мого̌ё",
+              "trEn": "meogeoyo",
+              "mRu": "ем",
+              "mEn": "eat"
+            }
+          ],
+          "correctOrder": [
+            "u5b35",
+            "u5b36"
+          ],
+          "explanationRu": "먹을 거예요 (могыль коейо) = буду есть — будущее от 먹어요. Просто: 저는 + 먹을 거예요.",
+          "explanationEn": "먹을 거예요 (meogeul geoyeyo) = will eat — future of 먹어요. Simply: 저는 + 먹을 거예요.",
+          "trRu": "чонын могыль коейо",
+          "trEn": "jeoneun meogeul geoyeyo"
+        },
+        {
+          "id": "5-2-3",
+          "promptRu": "Я буду учиться.",
+          "promptEn": "I will study.",
+          "bricks": [
+            {
+              "id": "u5b40",
+              "text": "저는",
+              "trRu": "чонын",
+              "trEn": "jeoneun",
+              "mRu": "я (тема)",
+              "mEn": "I (topic)"
+            },
+            {
+              "id": "u5b41",
+              "text": "공부할 거예요",
+              "trRu": "конбухаль коейо",
+              "trEn": "gongbuhal geoyeyo",
+              "mRu": "буду учиться",
+              "mEn": "will study"
+            },
+            {
+              "id": "u5b42",
+              "text": "공부했어요",
+              "trRu": "конбухэссоё",
+              "trEn": "gongbuhaesseoyo",
+              "mRu": "учился",
+              "mEn": "studied"
+            },
+            {
+              "id": "u5b43",
+              "text": "갈 거예요",
+              "trRu": "каль коейо",
+              "trEn": "gal geoyeyo",
+              "mRu": "пойду",
+              "mEn": "will go"
+            },
+            {
+              "id": "u5b44",
+              "text": "공부해요",
+              "trRu": "конбухэё",
+              "trEn": "gongbuhaeyo",
+              "mRu": "учусь",
+              "mEn": "study"
+            }
+          ],
+          "correctOrder": [
+            "u5b40",
+            "u5b41"
+          ],
+          "explanationRu": "할 거예요 (халь коейо) = буду делать — будущее от 해요 (хэё). 공부 + 할 거예요 = 공부할 거예요 (конбухаль коейо — буду учиться).",
+          "explanationEn": "할 거예요 (hal geoyeyo) = will do — future of 해요 (haeyo). 공부 + 할 거예요 = 공부할 거예요 (gongbuhal geoyeyo — will study).",
+          "trRu": "чонын конбухаль коейо",
+          "trEn": "jeoneun gongbuhal geoyeyo"
+        },
+        {
+          "id": "5-2-4",
+          "promptRu": "Друг придёт.",
+          "promptEn": "My friend will come.",
+          "bricks": [
+            {
+              "id": "u5b45",
+              "text": "친구가",
+              "trRu": "чхингуга",
+              "trEn": "chinguga",
+              "mRu": "друг + частица",
+              "mEn": "friend + particle"
+            },
+            {
+              "id": "u5b46",
+              "text": "올 거예요",
+              "trRu": "оль коейо",
+              "trEn": "ol geoyeyo",
+              "mRu": "придёт",
+              "mEn": "will come"
+            },
+            {
+              "id": "u5b47",
+              "text": "와요",
+              "trRu": "ваё",
+              "trEn": "wayo",
+              "mRu": "приходит",
+              "mEn": "comes"
+            },
+            {
+              "id": "u5b48",
+              "text": "왔어요",
+              "trRu": "вассоё",
+              "trEn": "wasseoyo",
+              "mRu": "приходил",
+              "mEn": "came"
+            },
+            {
+              "id": "u5b49",
+              "text": "저는",
+              "trRu": "чонын",
+              "trEn": "jeoneun",
+              "mRu": "я",
+              "mEn": "I"
+            }
+          ],
+          "correctOrder": [
+            "u5b45",
+            "u5b46"
+          ],
+          "explanationRu": "올 거예요 (оль коейо) = придёт — будущее от 와요 (ваё — приходит). Формула: 친구가 + 올 거예요 = «Друг придёт».",
+          "explanationEn": "올 거예요 (ol geoyeyo) = will come — future of 와요 (wayo — come). Formula: 친구가 + 올 거예요 = 'My friend will come'.",
+          "trRu": "чхингуга оль коейо",
+          "trEn": "chinguga ol geoyeyo"
+        }
+      ]
+    },
+    {
+      "id": "5-3",
+      "unit": 5,
+      "order": 3,
+      "titleRu": "Повторение: Времена",
+      "titleEn": "Review: Tenses",
+      "descriptionRu": "Сравниваем настоящее, прошлое, будущее",
+      "descriptionEn": "Compare present, past, future",
+      "ruleRu": "가요 (иду) / 갔어요 (ходил) / 갈 거예요 (пойду).",
+      "ruleEn": "가요 (go) / 갔어요 (went) / 갈 거예요 (will go).",
+      "ruleDetailRu": "Вспоминаем все три времени:\n\nНАСТОЯЩЕЕ (сейчас):\n  가요 (каё — иду), 먹어요 (мого̌ё — ем), 마셔요 (масёё — пью), 해요 (хэё — делаю), 일해요 (ильхэё — работаю)\n\nПРОШЕДШЕЕ (вчера):\n  갔어요 (кассоё — ходил), 먹었어요 (мого̌ссоё — ел), 마셨어요 (масёссоё — пил), 했어요 (хэссоё — делал), 일했어요 (ильхэссоё — работал)\n\nБУДУЩЕЕ (завтра):\n  갈 거예요 (каль коейо — пойду), 먹을 거예요 (могыль коейо — буду есть), 마실 거예요 (масиль коейо — буду пить), 할 거예요 (халь коейо — буду делать)\n\nГлавное:\n  - Прошлое = звук «сс» (ㅆ): 갔, 먹었, 했, 왔, 마셨\n  - Будущее = «ль» + 거예요: 갈 거예요, 먹을 거예요, 할 거예요\n  - Настоящее = обычная форма на -요",
+      "ruleDetailEn": "Let's review all three tenses:\n\nPRESENT (now):\n  가요 (gayo — go), 먹어요 (meogeoyo — eat), 마셔요 (masyeoyo — drink), 해요 (haeyo — do), 일해요 (ilhaeyo — work)\n\nPAST (yesterday):\n  갔어요 (gasseoyo — went), 먹었어요 (meogeosseoyo — ate), 마셨어요 (masyeosseoyo — drank), 했어요 (haesseoyo — did), 일했어요 (ilhaesseoyo — worked)\n\nFUTURE (tomorrow):\n  갈 거예요 (gal geoyeyo — will go), 먹을 거예요 (meogeul geoyeyo — will eat), 마실 거예요 (masil geoyeyo — will drink), 할 거예요 (hal geoyeyo — will do)\n\nKey points:\n  - Past = \"ss\" sound (ㅆ): 갔, 먹었, 했, 왔, 마셨\n  - Future = \"l\" + 거예요: 갈 거예요, 먹을 거예요, 할 거예요\n  - Present = normal -요 form",
+      "exercises": [
+        {
+          "id": "5-3-1",
+          "promptRu": "Я иду в школу. (сейчас)",
+          "promptEn": "I go to school. (now)",
+          "bricks": [
+            {
+              "id": "u5b50",
+              "text": "저는",
+              "trRu": "чонын",
+              "trEn": "jeoneun",
+              "mRu": "я (тема)",
+              "mEn": "I (topic)"
+            },
+            {
+              "id": "u5b51",
+              "text": "학교에",
+              "trRu": "хаккёе",
+              "trEn": "hakgyoe",
+              "mRu": "в школу",
+              "mEn": "to school"
+            },
+            {
+              "id": "u5b52",
+              "text": "가요",
+              "trRu": "каё",
+              "trEn": "gayo",
+              "mRu": "иду",
+              "mEn": "go"
+            },
+            {
+              "id": "u5b53",
+              "text": "갈 거예요",
+              "trRu": "каль коейо",
+              "trEn": "gal geoyeyo",
+              "mRu": "пойду",
+              "mEn": "will go"
+            },
+            {
+              "id": "u5b54",
+              "text": "갔어요",
+              "trRu": "кассоё",
+              "trEn": "gasseoyo",
+              "mRu": "ходил",
+              "mEn": "went"
+            },
+            {
+              "id": "u5b55",
+              "text": "먹어요",
+              "trRu": "мого̌ё",
+              "trEn": "meogeoyo",
+              "mRu": "ем",
+              "mEn": "eat"
+            }
+          ],
+          "correctOrder": [
+            "u5b50",
+            "u5b51",
+            "u5b52"
+          ],
+          "explanationRu": "Настоящее время: 가요 (каё — иду). Действие происходит сейчас.",
+          "explanationEn": "Present tense: 가요 (gayo — go). The action is happening now.",
+          "trRu": "чонын хаккёе каё",
+          "trEn": "jeoneun hakgyoe gayo"
+        },
+        {
+          "id": "5-3-2",
+          "promptRu": "Я ходил в школу. (вчера)",
+          "promptEn": "I went to school. (yesterday)",
+          "bricks": [
+            {
+              "id": "u5b56",
+              "text": "저는",
+              "trRu": "чонын",
+              "trEn": "jeoneun",
+              "mRu": "я (тема)",
+              "mEn": "I (topic)"
+            },
+            {
+              "id": "u5b57",
+              "text": "학교에",
+              "trRu": "хаккёе",
+              "trEn": "hakgyoe",
+              "mRu": "в школу",
+              "mEn": "to school"
+            },
+            {
+              "id": "u5b58",
+              "text": "갔어요",
+              "trRu": "кассоё",
+              "trEn": "gasseoyo",
+              "mRu": "ходил",
+              "mEn": "went"
+            },
+            {
+              "id": "u5b59",
+              "text": "가요",
+              "trRu": "каё",
+              "trEn": "gayo",
+              "mRu": "иду",
+              "mEn": "go"
+            },
+            {
+              "id": "u5b60",
+              "text": "먹었어요",
+              "trRu": "мого̌ссоё",
+              "trEn": "meogeosseoyo",
+              "mRu": "ел",
+              "mEn": "ate"
+            },
+            {
+              "id": "u5b61",
+              "text": "갈 거예요",
+              "trRu": "каль коейо",
+              "trEn": "gal geoyeyo",
+              "mRu": "пойду",
+              "mEn": "will go"
+            }
+          ],
+          "correctOrder": [
+            "u5b56",
+            "u5b57",
+            "u5b58"
+          ],
+          "explanationRu": "Прошедшее время: 갔어요 (кассоё — ходил). Действие уже произошло.",
+          "explanationEn": "Past tense: 갔어요 (gasseoyo — went). The action already happened.",
+          "trRu": "чонын хаккёе кассоё",
+          "trEn": "jeoneun hakgyoe gasseoyo"
+        },
+        {
+          "id": "5-3-3",
+          "promptRu": "Я пойду в школу. (завтра)",
+          "promptEn": "I will go to school. (tomorrow)",
+          "bricks": [
+            {
+              "id": "u5b62",
+              "text": "저는",
+              "trRu": "чонын",
+              "trEn": "jeoneun",
+              "mRu": "я (тема)",
+              "mEn": "I (topic)"
+            },
+            {
+              "id": "u5b63",
+              "text": "학교에",
+              "trRu": "хаккёе",
+              "trEn": "hakgyoe",
+              "mRu": "в школу",
+              "mEn": "to school"
+            },
+            {
+              "id": "u5b64",
+              "text": "갈 거예요",
+              "trRu": "каль коейо",
+              "trEn": "gal geoyeyo",
+              "mRu": "пойду",
+              "mEn": "will go"
+            },
+            {
+              "id": "u5b65",
+              "text": "갔어요",
+              "trRu": "кассоё",
+              "trEn": "gasseoyo",
+              "mRu": "ходил",
+              "mEn": "went"
+            },
+            {
+              "id": "u5b66",
+              "text": "가요",
+              "trRu": "каё",
+              "trEn": "gayo",
+              "mRu": "иду",
+              "mEn": "go"
+            },
+            {
+              "id": "u5b67",
+              "text": "먹을 거예요",
+              "trRu": "могыль коейо",
+              "trEn": "meogeul geoyeyo",
+              "mRu": "буду есть",
+              "mEn": "will eat"
+            }
+          ],
+          "correctOrder": [
+            "u5b62",
+            "u5b63",
+            "u5b64"
+          ],
+          "explanationRu": "Будущее время: 갈 거예요 (каль коейо — пойду). Действие ещё не произошло.",
+          "explanationEn": "Future tense: 갈 거예요 (gal geoyeyo — will go). The action hasn't happened yet.",
+          "trRu": "чонын хаккёе каль коейо",
+          "trEn": "jeoneun hakgyoe gal geoyeyo"
+        },
+        {
+          "id": "5-3-4",
+          "promptRu": "Я буду пить кофе.",
+          "promptEn": "I will drink coffee.",
+          "bricks": [
+            {
+              "id": "u5b68",
+              "text": "저는",
+              "trRu": "чонын",
+              "trEn": "jeoneun",
+              "mRu": "я (тема)",
+              "mEn": "I (topic)"
+            },
+            {
+              "id": "u5b69",
+              "text": "커피를",
+              "trRu": "кхопхирыль",
+              "trEn": "keopi-reul",
+              "mRu": "кофе + объект",
+              "mEn": "coffee + object"
+            },
+            {
+              "id": "u5b70",
+              "text": "마실 거예요",
+              "trRu": "масиль коейо",
+              "trEn": "masil geoyeyo",
+              "mRu": "буду пить",
+              "mEn": "will drink"
+            },
+            {
+              "id": "u5b71",
+              "text": "갈 거예요",
+              "trRu": "каль коейо",
+              "trEn": "gal geoyeyo",
+              "mRu": "пойду",
+              "mEn": "will go"
+            },
+            {
+              "id": "u5b72",
+              "text": "마셨어요",
+              "trRu": "масёссоё",
+              "trEn": "masyeosseoyo",
+              "mRu": "пил",
+              "mEn": "drank"
+            },
+            {
+              "id": "u5b73",
+              "text": "마셔요",
+              "trRu": "масёё",
+              "trEn": "masyeoyo",
+              "mRu": "пью",
+              "mEn": "drink"
+            }
+          ],
+          "correctOrder": [
+            "u5b68",
+            "u5b69",
+            "u5b70"
+          ],
+          "explanationRu": "마실 거예요 (масиль коейо) = буду пить — будущее от 마셔요 (масёё). Сравните три формы: 마셔요 → 마셨어요 → 마실 거예요.",
+          "explanationEn": "마실 거예요 (masil geoyeyo) = will drink — future of 마셔요 (masyeoyo). Compare three forms: 마셔요 → 마셨어요 → 마실 거예요.",
+          "trRu": "чонын кхопхирыль масиль коейо",
+          "trEn": "jeoneun keopi-reul masil geoyeyo"
+        },
+        {
+          "id": "5-3-5",
+          "promptRu": "Я работал.",
+          "promptEn": "I worked.",
+          "bricks": [
+            {
+              "id": "u5b74",
+              "text": "저는",
+              "trRu": "чонын",
+              "trEn": "jeoneun",
+              "mRu": "я (тема)",
+              "mEn": "I (topic)"
+            },
+            {
+              "id": "u5b75",
+              "text": "일했어요",
+              "trRu": "ильхэссоё",
+              "trEn": "ilhaesseoyo",
+              "mRu": "работал",
+              "mEn": "worked"
+            },
+            {
+              "id": "u5b76",
+              "text": "할 거예요",
+              "trRu": "халь коейо",
+              "trEn": "hal geoyeyo",
+              "mRu": "буду делать",
+              "mEn": "will do"
+            },
+            {
+              "id": "u5b77",
+              "text": "일해요",
+              "trRu": "ильхэё",
+              "trEn": "ilhaeyo",
+              "mRu": "работаю",
+              "mEn": "work"
+            },
+            {
+              "id": "u5b78",
+              "text": "갔어요",
+              "trRu": "кассоё",
+              "trEn": "gasseoyo",
+              "mRu": "ходил",
+              "mEn": "went"
+            }
+          ],
+          "correctOrder": [
+            "u5b74",
+            "u5b75"
+          ],
+          "explanationRu": "일했어요 (ильхэссоё) = работал — прошедшее от 일해요 (ильхэё — работаю). Глаголы на 하다 в прошлом всегда 했어요.",
+          "explanationEn": "일했어요 (ilhaesseoyo) = worked — past of 일해요 (ilhaeyo — work). All 하다 verbs in past always become 했어요.",
+          "trRu": "чонын ильхэссоё",
+          "trEn": "jeoneun ilhaesseoyo"
+        }
+      ]
+    }
+  ]
+}

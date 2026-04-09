@@ -1,0 +1,116 @@
+{
+  "id": 11,
+  "titleRu": "Вежливая речь",
+  "titleEn": "Polite Speech",
+  "descriptionRu": "Уровни вежливости и -시-",
+  "descriptionEn": "Politeness levels and -시-",
+  "lessons": [
+    {
+      "id": "11-1",
+      "unit": 11,
+      "order": 1,
+      "titleRu": "Уважительная форма -세요",
+      "titleEn": "Honorific -세요",
+      "descriptionRu": "Вежливое обращение",
+      "descriptionEn": "Polite address",
+      "ruleRu": "-세요 — уважительная форма. 가세요 = идите (уваж.), 드세요 = кушайте (уваж.).",
+      "ruleEn": "-세요 — honorific form. 가세요 = please go (hon.), 드세요 = please eat (hon.).",
+      "ruleDetailRu": "Когда вы обращаетесь к кому-то старшему или уважаемому, используйте форму -세요 (сейо).\n\nЭто уважительная просьба или описание действия уважаемого человека:\n• 가다 (идти) → 가세요 (касейо) = «идите (пожалуйста)» / «(он/она) идёт (уважит.)»\n• 오다 (приходить) → 오세요 (осейо) = «приходите (пожалуйста)»\n• 앉다 (сидеть) → 앉으세요 (анджысейо) = «садитесь (пожалуйста)»\n• 먹다 (есть) → 드세요 (тысейо) = «кушайте (пожалуйста)» (특별 уважительная замена!)\n\nЭту форму используют:\n  - Обращаясь к старшим\n  - В магазинах и ресторанах\n  - Когда хотите быть очень вежливым",
+      "ruleDetailEn": "When addressing someone older or respected, use the form -세요 (seyo).\n\nThis is a respectful request or description of a respected person's action:\n• 가다 (go) → 가세요 (gaseyo) = \"please go\" / \"(they) go (respectful)\"\n• 오다 (come) → 오세요 (oseyo) = \"please come\"\n• 앉다 (sit) → 앉으세요 (anjeuseyo) = \"please sit down\"\n• 먹다 (eat) → 드세요 (deuseyo) = \"please eat\" (special respectful replacement!)\n\nUse this form:\n  - When addressing elders\n  - In shops and restaurants\n  - When you want to be very polite",
+      "exercises": [
+        {
+          "id": "11-1-1",
+          "promptRu": "Пожалуйста, садитесь.",
+          "promptEn": "Please sit down.",
+          "bricks": [
+            {
+              "id": "u11b1",
+              "text": "앉으세요",
+              "trRu": "анджысейо",
+              "trEn": "anjeuseyo",
+              "mRu": "садитесь (уваж.)",
+              "mEn": "please sit (hon.)"
+            },
+            {
+              "id": "u11b2",
+              "text": "오세요",
+              "trRu": "осейо",
+              "trEn": "oseyo",
+              "mRu": "приходите",
+              "mEn": "please come"
+            },
+            {
+              "id": "u11b3",
+              "text": "드세요",
+              "trRu": "тысейо",
+              "trEn": "deuseyo",
+              "mRu": "кушайте",
+              "mEn": "please eat"
+            },
+            {
+              "id": "u11b4",
+              "text": "가세요",
+              "trRu": "касейо",
+              "trEn": "gaseyo",
+              "mRu": "идите",
+              "mEn": "please go"
+            }
+          ],
+          "correctOrder": [
+            "u11b1"
+          ],
+          "explanationRu": "앉다 (анта) = сидеть. 앉으세요 (анджысейо) = садитесь, пожалуйста (уважительная форма).",
+          "explanationEn": "앉다 (anda) = to sit. 앉으세요 (anjeuseyo) = please sit down (honorific form).",
+          "trRu": "анджысейо",
+          "trEn": "anjeuseyo"
+        },
+        {
+          "id": "11-1-2",
+          "promptRu": "Пожалуйста, приходите.",
+          "promptEn": "Please come.",
+          "bricks": [
+            {
+              "id": "u11b5",
+              "text": "오세요",
+              "trRu": "осейо",
+              "trEn": "oseyo",
+              "mRu": "приходите (уваж.)",
+              "mEn": "please come (hon.)"
+            },
+            {
+              "id": "u11b6",
+              "text": "드세요",
+              "trRu": "тысейо",
+              "trEn": "deuseyo",
+              "mRu": "кушайте",
+              "mEn": "please eat"
+            },
+            {
+              "id": "u11b7",
+              "text": "가세요",
+              "trRu": "касейо",
+              "trEn": "gaseyo",
+              "mRu": "идите",
+              "mEn": "please go"
+            },
+            {
+              "id": "u11b8",
+              "text": "앉으세요",
+              "trRu": "анджысейо",
+              "trEn": "anjeuseyo",
+              "mRu": "садитесь",
+              "mEn": "please sit"
+            }
+          ],
+          "correctOrder": [
+            "u11b5"
+          ],
+          "explanationRu": "오다 (ода) = приходить. 오세요 (осейо) = приходите, пожалуйста (уважительная форма).",
+          "explanationEn": "오다 (oda) = to come. 오세요 (oseyo) = please come (honorific form).",
+          "trRu": "осейо",
+          "trEn": "oseyo"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "id": 12,
+  "titleRu": "Сложные предложения",
+  "titleEn": "Complex Sentences",
+  "descriptionRu": "Соединяем предложения и строим сложные фразы",
+  "descriptionEn": "Connect sentences and build complex phrases",
+  "lessons": [
+    {
+      "id": "12-1",
+      "unit": 12,
+      "order": 1,
+      "titleRu": "И / Но — 그리고, 하지만",
+      "titleEn": "And / But — 그리고, 하지만",
+      "descriptionRu": "Соединяем предложения",
+      "descriptionEn": "Connect sentences",
+      "ruleRu": "그리고 = и, а также. 하지만 = но, однако.",
+      "ruleEn": "그리고 = and, also. 하지만 = but, however.",
+      "ruleDetailRu": "Чтобы соединять предложения, нужны два простых слова:\n\n• 그리고 (кырего) — «и», «а также». Соединяет два предложения:\n  저는 밥을 먹어요. 그리고 물을 마셔요. = «Я ем рис. И пью воду.»\n\n• 하지만 (хаджиман) — «но», «однако». Показывает противоположность:\n  날씨가 좋아요. 하지만 추워요. = «Погода хорошая. Но холодно.»\n\nНовые слова:\n• 추워요 (чхувоё) — холодно\n• 더워요 (товоё) — жарко\n\nЭти слова ставятся МЕЖДУ предложениями, как мостик.",
+      "ruleDetailEn": "To connect sentences, you need two simple words:\n\n• 그리고 (geurigo) — \"and\", \"also\". Connects two sentences:\n  저는 밥을 먹어요. 그리고 물을 마셔요. = \"I eat rice. And I drink water.\"\n\n• 하지만 (hajiman) — \"but\", \"however\". Shows contrast:\n  날씨가 좋아요. 하지만 추워요. = \"The weather is good. But it's cold.\"\n\nNew words:\n• 추워요 (chuwoyo) — it's cold\n• 더워요 (deowoyo) — it's hot\n\nThese words go BETWEEN sentences, like a bridge.",
+      "exercises": [
+        {
+          "id": "12-1-1",
+          "promptRu": "Я ем рис. И пью воду.",
+          "promptEn": "I eat rice. And I drink water.",
+          "bricks": [
+            {
+              "id": "u12b1",
+              "text": "저는",
+              "trRu": "чонын",
+              "trEn": "jeoneun",
+              "mRu": "я (тема)",
+              "mEn": "I (topic)"
+            },
+            {
+              "id": "u12b2",
+              "text": "밥을",
+              "trRu": "пабыль",
+              "trEn": "babeul",
+              "mRu": "рис + объект",
+              "mEn": "rice + object"
+            },
+            {
+              "id": "u12b3",
+              "text": "먹어요",
+              "trRu": "мого̌ё",
+              "trEn": "meogeoyo",
+              "mRu": "ем",
+              "mEn": "eat"
+            },
+            {
+              "id": "u12b4",
+              "text": "그리고",
+              "trRu": "кырего",
+              "trEn": "geurigo",
+              "mRu": "и",
+              "mEn": "and"
+            },
+            {
+              "id": "u12b5",
+              "text": "물을",
+              "trRu": "мурыль",
+              "trEn": "mureul",
+              "mRu": "воду + объект",
+              "mEn": "water + object"
+            },
+            {
+              "id": "u12b6",
+              "text": "마셔요",
+              "trRu": "масёё",
+              "trEn": "masyeoyo",
+              "mRu": "пью",
+              "mEn": "drink"
+            },
+            {
+              "id": "u12b7",
+              "text": "하지만",
+              "trRu": "хаджиман",
+              "trEn": "hajiman",
+              "mRu": "но",
+              "mEn": "but"
+            },
+            {
+              "id": "u12b8",
+              "text": "커피를",
+              "trRu": "кхопхирыль",
+              "trEn": "keopi-reul",
+              "mRu": "кофе",
+              "mEn": "coffee"
+            },
+            {
+              "id": "u12b9",
+              "text": "갔어요",
+              "trRu": "кассоё",
+              "trEn": "gasseoyo",
+              "mRu": "ходил",
+              "mEn": "went"
+            }
+          ],
+          "correctOrder": [
+            "u12b1",
+            "u12b2",
+            "u12b3",
+            "u12b4",
+            "u12b5",
+            "u12b6"
+          ],
+          "explanationRu": "그리고 (кырего) = и. Соединяет два предложения: 밥을 먹어요 + 그리고 + 물을 마셔요.",
+          "explanationEn": "그리고 (geurigo) = and. Connects two sentences: 밥을 먹어요 + 그리고 + 물을 마셔요.",
+          "trRu": "чонын пабыль мого̌ё кырего мурыль масёё",
+          "trEn": "jeoneun babeul meogeoyo geurigo mureul masyeoyo"
+        },
+        {
+          "id": "12-1-2",
+          "promptRu": "Погода хорошая. Но холодно.",
+          "promptEn": "The weather is good. But it's cold.",
+          "bricks": [
+            {
+              "id": "u12b10",
+              "text": "날씨가",
+              "trRu": "нальссига",
+              "trEn": "nalssiga",
+              "mRu": "погода + частица",
+              "mEn": "weather + particle"
+            },
+            {
+              "id": "u12b11",
+              "text": "좋아요",
+              "trRu": "чоаё",
+              "trEn": "joayo",
+              "mRu": "хорошая",
+              "mEn": "is good"
+            },
+            {
+              "id": "u12b12",
+              "text": "하지만",
+              "trRu": "хаджиман",
+              "trEn": "hajiman",
+              "mRu": "но",
+              "mEn": "but"
+            },
+            {
+              "id": "u12b13",
+              "text": "추워요",
+              "trRu": "чхувоё",
+              "trEn": "chuwoyo",
+              "mRu": "холодно",
+              "mEn": "it's cold"
+            },
+            {
+              "id": "u12b14",
+              "text": "나빠요",
+              "trRu": "наппаё",
+              "trEn": "nappayo",
+              "mRu": "плохой",
+              "mEn": "is bad"
+            },
+            {
+              "id": "u12b15",
+              "text": "더워요",
+              "trRu": "товоё",
+              "trEn": "deowoyo",
+              "mRu": "жарко",
+              "mEn": "it's hot"
+            },
+            {
+              "id": "u12b16",
+              "text": "그리고",
+              "trRu": "кырего",
+              "trEn": "geurigo",
+              "mRu": "и",
+              "mEn": "and"
+            }
+          ],
+          "correctOrder": [
+            "u12b10",
+            "u12b11",
+            "u12b12",
+            "u12b13"
+          ],
+          "explanationRu": "하지만 (хаджиман) = но. 추워요 (чхувоё) = холодно. Погода хорошая, НО холодно.",
+          "explanationEn": "하지만 (hajiman) = but. 추워요 (chuwoyo) = it's cold. Weather is good, BUT it's cold.",
+          "trRu": "нальссига чоаё хаджиман чхувоё",
+          "trEn": "nalssiga joayo hajiman chuwoyo"
+        }
+      ]
+    }
+  ]
+}

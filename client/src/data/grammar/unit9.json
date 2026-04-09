@@ -1,0 +1,234 @@
+{
+  "id": 9,
+  "titleRu": "Потому что / Поэтому",
+  "titleEn": "Because / So",
+  "descriptionRu": "-아/어서, 그래서",
+  "descriptionEn": "-아/어서, 그래서",
+  "lessons": [
+    {
+      "id": "9-1",
+      "unit": 9,
+      "order": 1,
+      "titleRu": "Потому что...",
+      "titleEn": "Because...",
+      "descriptionRu": "-아/어서 — причина",
+      "descriptionEn": "-아/어서 — reason",
+      "ruleRu": "X-아/어서 Y = потому что X, Y. 배가 고파서 밥을 먹어요 = Потому что голодный, ем.",
+      "ruleEn": "X-아/어서 Y = because X, Y. 배가 고파서 밥을 먹어요 = Because hungry, I eat.",
+      "ruleDetailRu": "Чтобы объяснить ПРИЧИНУ действия, используем окончание -아/어서 (асо/осо). Оно означает «потому что» или «поэтому».\n\nФормула:\n[причина]-아/어서 + [результат]\n\nПримеры:\n• 배가 고파서 밥을 먹어요 (пэга копхасо пабыль мого̌ё) = «Потому что голодный, ем рис.»\n• 목이 말라서 물을 마셔요 (моги малласо мурыль масёё) = «Потому что хочу пить, пью воду.»\n• 피곤해서 집에 가요 (пхигонхэсо чибе каё) = «Потому что устал, иду домой.»\n\nНовые слова:\n• 배가 고프다 (пэга копхыда) — быть голодным\n• 목이 마르다 (моги марыда) — хотеть пить (букв. «горло сухое»)\n• 피곤하다 (пхигонхада) — быть уставшим",
+      "ruleDetailEn": "To explain the REASON for an action, use the ending -아/어서 (aseo/eoseo). It means \"because\" or \"so\".\n\nFormula:\n[reason]-아/어서 + [result]\n\nExamples:\n• 배가 고파서 밥을 먹어요 (baega gopaseo babeul meogeoyo) = \"Because I'm hungry, I eat rice.\"\n• 목이 말라서 물을 마셔요 (mogi mallaseo mureul masyeoyo) = \"Because I'm thirsty, I drink water.\"\n• 피곤해서 집에 가요 (pigonhaeseo jibe gayo) = \"Because I'm tired, I go home.\"\n\nNew words:\n• 배가 고프다 (baega gopeuda) — to be hungry\n• 목이 마르다 (mogi mareuda) — to be thirsty (lit. \"throat is dry\")\n• 피곤하다 (pigonhada) — to be tired",
+      "exercises": [
+        {
+          "id": "9-1-1",
+          "promptRu": "Потому что голодный, я ем.",
+          "promptEn": "Because I'm hungry, I eat.",
+          "bricks": [
+            {
+              "id": "u9b1",
+              "text": "배가",
+              "trRu": "пэга",
+              "trEn": "baega",
+              "mRu": "живот +",
+              "mEn": "stomach +"
+            },
+            {
+              "id": "u9b2",
+              "text": "고파서",
+              "trRu": "копхасо",
+              "trEn": "gopaseo",
+              "mRu": "голодный, поэтому",
+              "mEn": "hungry, so"
+            },
+            {
+              "id": "u9b3",
+              "text": "밥을",
+              "trRu": "пабыль",
+              "trEn": "babeul",
+              "mRu": "рис + объект",
+              "mEn": "rice + object"
+            },
+            {
+              "id": "u9b4",
+              "text": "먹어요",
+              "trRu": "мого̌ё",
+              "trEn": "meogeoyo",
+              "mRu": "ем",
+              "mEn": "eat"
+            },
+            {
+              "id": "u9b5",
+              "text": "마셔요",
+              "trRu": "масёё",
+              "trEn": "masyeoyo",
+              "mRu": "пью",
+              "mEn": "drink"
+            },
+            {
+              "id": "u9b6",
+              "text": "목이",
+              "trRu": "моги",
+              "trEn": "mogi",
+              "mRu": "горло +",
+              "mEn": "throat +"
+            },
+            {
+              "id": "u9b7",
+              "text": "갔어요",
+              "trRu": "кассоё",
+              "trEn": "gasseoyo",
+              "mRu": "ходил",
+              "mEn": "went"
+            }
+          ],
+          "correctOrder": [
+            "u9b1",
+            "u9b2",
+            "u9b3",
+            "u9b4"
+          ],
+          "explanationRu": "배가 고프다 (пэга копхыда) = быть голодным. 고파서 (копхасо) = потому что голодный. Итого: голодный → поэтому ем.",
+          "explanationEn": "배가 고프다 (baega gopeuda) = to be hungry. 고파서 (gopaseo) = because hungry. Result: hungry → so eat.",
+          "trRu": "пэга копхасо пабыль мого̌ё",
+          "trEn": "baega gopaseo babeul meogeoyo"
+        },
+        {
+          "id": "9-1-2",
+          "promptRu": "Потому что хочу пить, пью воду.",
+          "promptEn": "Because I'm thirsty, I drink water.",
+          "bricks": [
+            {
+              "id": "u9b8",
+              "text": "목이",
+              "trRu": "моги",
+              "trEn": "mogi",
+              "mRu": "горло +",
+              "mEn": "throat +"
+            },
+            {
+              "id": "u9b9",
+              "text": "말라서",
+              "trRu": "малласо",
+              "trEn": "mallaseo",
+              "mRu": "сухое, поэтому",
+              "mEn": "dry, so"
+            },
+            {
+              "id": "u9b10",
+              "text": "물을",
+              "trRu": "мурыль",
+              "trEn": "mureul",
+              "mRu": "воду + объект",
+              "mEn": "water + object"
+            },
+            {
+              "id": "u9b11",
+              "text": "마셔요",
+              "trRu": "масёё",
+              "trEn": "masyeoyo",
+              "mRu": "пью",
+              "mEn": "drink"
+            },
+            {
+              "id": "u9b12",
+              "text": "먹어요",
+              "trRu": "мого̌ё",
+              "trEn": "meogeoyo",
+              "mRu": "ем",
+              "mEn": "eat"
+            },
+            {
+              "id": "u9b13",
+              "text": "배가",
+              "trRu": "пэга",
+              "trEn": "baega",
+              "mRu": "живот +",
+              "mEn": "stomach +"
+            },
+            {
+              "id": "u9b14",
+              "text": "고파서",
+              "trRu": "копхасо",
+              "trEn": "gopaseo",
+              "mRu": "голодный",
+              "mEn": "hungry"
+            }
+          ],
+          "correctOrder": [
+            "u9b8",
+            "u9b9",
+            "u9b10",
+            "u9b11"
+          ],
+          "explanationRu": "목이 마르다 (моги марыда) = хотеть пить (букв. «горло сухое»). 말라서 = потому что хочу пить.",
+          "explanationEn": "목이 마르다 (mogi mareuda) = to be thirsty (lit. 'throat is dry'). 말라서 = because thirsty.",
+          "trRu": "моги малласо мурыль масёё",
+          "trEn": "mogi mallaseo mureul masyeoyo"
+        },
+        {
+          "id": "9-1-3",
+          "promptRu": "Потому что устал, иду домой.",
+          "promptEn": "Because I'm tired, I go home.",
+          "bricks": [
+            {
+              "id": "u9b15",
+              "text": "피곤해서",
+              "trRu": "пхигонхэсо",
+              "trEn": "pigonhaeseo",
+              "mRu": "устал, поэтому",
+              "mEn": "tired, so"
+            },
+            {
+              "id": "u9b16",
+              "text": "집에",
+              "trRu": "чибе",
+              "trEn": "jibe",
+              "mRu": "домой",
+              "mEn": "to home"
+            },
+            {
+              "id": "u9b17",
+              "text": "가요",
+              "trRu": "каё",
+              "trEn": "gayo",
+              "mRu": "иду",
+              "mEn": "go"
+            },
+            {
+              "id": "u9b18",
+              "text": "배가",
+              "trRu": "пэга",
+              "trEn": "baega",
+              "mRu": "живот",
+              "mEn": "stomach"
+            },
+            {
+              "id": "u9b19",
+              "text": "학교에",
+              "trRu": "хаккёе",
+              "trEn": "hakgyoe",
+              "mRu": "в школу",
+              "mEn": "to school"
+            },
+            {
+              "id": "u9b20",
+              "text": "왔어요",
+              "trRu": "вассоё",
+              "trEn": "wasseoyo",
+              "mRu": "приходил",
+              "mEn": "came"
+            }
+          ],
+          "correctOrder": [
+            "u9b15",
+            "u9b16",
+            "u9b17"
+          ],
+          "explanationRu": "피곤하다 (пхигонхада) = быть уставшим. 피곤해서 (пхигонхэсо) = потому что устал. Итого: устал → поэтому иду домой.",
+          "explanationEn": "피곤하다 (pigonhada) = to be tired. 피곤해서 (pigonhaeseo) = because tired. Result: tired → so go home.",
+          "trRu": "пхигонхэсо чибе каё",
+          "trEn": "pigonhaeseo jibe gayo"
+        }
+      ]
+    }
+  ]
+}

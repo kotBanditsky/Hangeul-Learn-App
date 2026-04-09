@@ -1,0 +1,36 @@
+/* Korean font fallback - uses system fonts */
+@font-face {
+  font-family: "Noto Sans KR Fallback";
+  font-style: normal;
+  font-weight: 300;
+  src: local("Noto Sans KR Light"), local("Apple SD Gothic Neo Light"),
+    local("Malgun Gothic Light"), local("맑은 고딕"), local("Dotum"),
+    local("돋움"), sans-serif;
+}
+
+@font-face {
+  font-family: "Noto Sans KR Fallback";
+  font-style: normal;
+  font-weight: 400;
+  src: local("Noto Sans KR"), local("Apple SD Gothic Neo"),
+    local("Malgun Gothic"), local("맑은 고딕"), local("Dotum"), local("돋움"),
+    sans-serif;
+}
+
+@font-face {
+  font-family: "Noto Sans KR Fallback";
+  font-style: normal;
+  font-weight: 500;
+  src: local("Noto Sans KR Medium"), local("Apple SD Gothic Neo Medium"),
+    local("Malgun Gothic"), local("맑은 고딕"), local("Dotum"), local("돋움"),
+    sans-serif;
+}
+
+@font-face {
+  font-family: "Noto Sans KR Fallback";
+  font-style: normal;
+  font-weight: 700;
+  src: local("Noto Sans KR Bold"), local("Apple SD Gothic Neo Bold"),
+    local("Malgun Gothic Bold"), local("맑은 고딕"), local("Dotum"),
+    local("돋움"), sans-serif;
+}

@@ -1,0 +1,1221 @@
+{
+  "id": 3,
+  "titleRu": "Есть / Нет",
+  "titleEn": "Have / Don't Have",
+  "descriptionRu": "있어요 / 없어요 — есть и нет, место",
+  "descriptionEn": "있어요 / 없어요 — existence and location",
+  "lessons": [
+    {
+      "id": "3-1",
+      "unit": 3,
+      "order": 1,
+      "titleRu": "У меня есть...",
+      "titleEn": "I have...",
+      "descriptionRu": "있어요 — что-то есть / имеется",
+      "descriptionEn": "있어요 — something exists / I have",
+      "ruleRu": "X이/가 있어요 = X есть / у меня есть X. 있어요 = есть, имеется.",
+      "ruleEn": "X이/가 있어요 = X exists / I have X. 있어요 = exists, have.",
+      "ruleDetailRu": "Чтобы сказать «У меня есть что-то», нужно знать одно волшебное слово: 있어요 (иссоё) — «есть / имеется».\n\nФормула:\n저는 + [предмет]이/가 + 있어요\n\nРазберём:\n• 저는 (чонын) — «я» (тема). Мы уже знаем это слово!\n• 있어요 (иссоё) — «есть, имеется». Стоит в КОНЦЕ предложения, как всегда.\n• 이/가 — это частица ПОДЛЕЖАЩЕГО. Она показывает, ЧТО именно есть:\n  - После СОГЛАСНОЙ → 이 (и). Пример: 책 (чэк, «книга») → 책이\n  - После ГЛАСНОЙ → 가 (ка). Пример: 친구 (чхингу, «друг») → 친구가\n\nПримеры:\n  저는 책이 있어요 (чонын чэги иссоё) = «У меня есть книга.»\n  저는 친구가 있어요 (чонын чхингуга иссоё) = «У меня есть друг.»\n\nБуквально это звучит как: «Я (тема) — книга (подлежащее) имеется». Непривычно, но в корейском именно так!",
+      "ruleDetailEn": "To say \"I have something\", you need one magic word: 있어요 (isseoyo) — \"exists / have\".\n\nFormula:\n저는 + [thing]이/가 + 있어요\n\nLet's break it down:\n• 저는 (jeoneun) — \"I\" (topic). We already know this!\n• 있어요 (isseoyo) — \"exists, there is\". Goes at the END, as always.\n• 이/가 — this is the SUBJECT particle. It marks WHAT exists:\n  - After CONSONANT → 이 (i). Example: 책 (chaek, \"book\") → 책이\n  - After VOWEL → 가 (ga). Example: 친구 (chingu, \"friend\") → 친구가\n\nExamples:\n  저는 책이 있어요 (jeoneun chaegi isseoyo) = \"I have a book.\"\n  저는 친구가 있어요 (jeoneun chinguga isseoyo) = \"I have a friend.\"\n\nLiterally it sounds like: \"I (topic) — book (subject) exists\". Unusual, but that's how Korean works!",
+      "exercises": [
+        {
+          "id": "3-1-1",
+          "promptRu": "У меня есть книга.",
+          "promptEn": "I have a book.",
+          "bricks": [
+            {
+              "id": "u3b1",
+              "text": "저는",
+              "trRu": "чонын",
+              "trEn": "jeoneun",
+              "mRu": "я (тема)",
+              "mEn": "I (topic)"
+            },
+            {
+              "id": "u3b2",
+              "text": "책이",
+              "trRu": "чэги",
+              "trEn": "chaegi",
+              "mRu": "книга + частица",
+              "mEn": "book + particle"
+            },
+            {
+              "id": "u3b3",
+              "text": "있어요",
+              "trRu": "иссоё",
+              "trEn": "isseoyo",
+              "mRu": "есть/имеется",
+              "mEn": "exists/have"
+            },
+            {
+              "id": "u3b4",
+              "text": "입니다",
+              "trRu": "имнида",
+              "trEn": "imnida",
+              "mRu": "является",
+              "mEn": "is"
+            },
+            {
+              "id": "u3b5",
+              "text": "없어요",
+              "trRu": "опсоё",
+              "trEn": "eopseoyo",
+              "mRu": "нет",
+              "mEn": "don't have"
+            },
+            {
+              "id": "u3b6",
+              "text": "물이",
+              "trRu": "мури",
+              "trEn": "muri",
+              "mRu": "вода",
+              "mEn": "water"
+            }
+          ],
+          "correctOrder": [
+            "u3b1",
+            "u3b2",
+            "u3b3"
+          ],
+          "explanationRu": "책 (чэк — книга) кончается на согласную ㄱ → добавляем 이 → 책이. Потом 있어요 (иссоё — есть). Итого: 저는 책이 있어요 = «У меня есть книга».",
+          "explanationEn": "책 (chaek — book) ends in consonant ㄱ → add 이 → 책이. Then 있어요 (isseoyo — have). Result: 저는 책이 있어요 = 'I have a book'.",
+          "trRu": "чонын чэги иссоё",
+          "trEn": "jeoneun chaegi isseoyo"
+        },
+        {
+          "id": "3-1-2",
+          "promptRu": "У меня есть деньги.",
+          "promptEn": "I have money.",
+          "bricks": [
+            {
+              "id": "u3b7",
+              "text": "저는",
+              "trRu": "чонын",
+              "trEn": "jeoneun",
+              "mRu": "я (тема)",
+              "mEn": "I (topic)"
+            },
+            {
+              "id": "u3b8",
+              "text": "돈이",
+              "trRu": "тони",
+              "trEn": "doni",
+              "mRu": "деньги + частица",
+              "mEn": "money + particle"
+            },
+            {
+              "id": "u3b9",
+              "text": "있어요",
+              "trRu": "иссоё",
+              "trEn": "isseoyo",
+              "mRu": "есть/имеется",
+              "mEn": "exists/have"
+            },
+            {
+              "id": "u3b10",
+              "text": "없어요",
+              "trRu": "опсоё",
+              "trEn": "eopseoyo",
+              "mRu": "нет",
+              "mEn": "don't have"
+            },
+            {
+              "id": "u3b11",
+              "text": "가",
+              "trRu": "ка",
+              "trEn": "ga",
+              "mRu": "частица",
+              "mEn": "particle"
+            },
+            {
+              "id": "u3b12",
+              "text": "책이",
+              "trRu": "чэги",
+              "trEn": "chaegi",
+              "mRu": "книга",
+              "mEn": "book"
+            }
+          ],
+          "correctOrder": [
+            "u3b7",
+            "u3b8",
+            "u3b9"
+          ],
+          "explanationRu": "돈 (тон — деньги) кончается на согласную ㄴ → добавляем 이 → 돈이. Формула та же: 저는 + 돈이 + 있어요.",
+          "explanationEn": "돈 (don — money) ends in consonant ㄴ → add 이 → 돈이. Same formula: 저는 + 돈이 + 있어요.",
+          "trRu": "чонын тони иссоё",
+          "trEn": "jeoneun doni isseoyo"
+        },
+        {
+          "id": "3-1-3",
+          "promptRu": "У меня есть время.",
+          "promptEn": "I have time.",
+          "bricks": [
+            {
+              "id": "u3b13",
+              "text": "저는",
+              "trRu": "чонын",
+              "trEn": "jeoneun",
+              "mRu": "я (тема)",
+              "mEn": "I (topic)"
+            },
+            {
+              "id": "u3b14",
+              "text": "시간이",
+              "trRu": "сигани",
+              "trEn": "sigani",
+              "mRu": "время + частица",
+              "mEn": "time + particle"
+            },
+            {
+              "id": "u3b15",
+              "text": "있어요",
+              "trRu": "иссоё",
+              "trEn": "isseoyo",
+              "mRu": "есть/имеется",
+              "mEn": "exists/have"
+            },
+            {
+              "id": "u3b16",
+              "text": "물",
+              "trRu": "муль",
+              "trEn": "mul",
+              "mRu": "вода",
+              "mEn": "water"
+            },
+            {
+              "id": "u3b17",
+              "text": "돈이",
+              "trRu": "тони",
+              "trEn": "doni",
+              "mRu": "деньги",
+              "mEn": "money"
+            },
+            {
+              "id": "u3b18",
+              "text": "없어요",
+              "trRu": "опсоё",
+              "trEn": "eopseoyo",
+              "mRu": "нет",
+              "mEn": "don't have"
+            }
+          ],
+          "correctOrder": [
+            "u3b13",
+            "u3b14",
+            "u3b15"
+          ],
+          "explanationRu": "시간 (сиган — время) кончается на согласную ㄴ → 이 → 시간이. Порядок: 저는 + 시간이 + 있어요 = «У меня есть время».",
+          "explanationEn": "시간 (sigan — time) ends in consonant ㄴ → 이 → 시간이. Order: 저는 + 시간이 + 있어요 = 'I have time'.",
+          "trRu": "чонын сигани иссоё",
+          "trEn": "jeoneun sigani isseoyo"
+        },
+        {
+          "id": "3-1-4",
+          "promptRu": "У меня есть друг.",
+          "promptEn": "I have a friend.",
+          "bricks": [
+            {
+              "id": "u3b19",
+              "text": "저는",
+              "trRu": "чонын",
+              "trEn": "jeoneun",
+              "mRu": "я (тема)",
+              "mEn": "I (topic)"
+            },
+            {
+              "id": "u3b20",
+              "text": "친구가",
+              "trRu": "чхингуга",
+              "trEn": "chinguga",
+              "mRu": "друг + частица",
+              "mEn": "friend + particle"
+            },
+            {
+              "id": "u3b21",
+              "text": "있어요",
+              "trRu": "иссоё",
+              "trEn": "isseoyo",
+              "mRu": "есть/имеется",
+              "mEn": "exists/have"
+            },
+            {
+              "id": "u3b22",
+              "text": "이에요",
+              "trRu": "иейо",
+              "trEn": "ieyo",
+              "mRu": "является",
+              "mEn": "is"
+            },
+            {
+              "id": "u3b23",
+              "text": "학생이",
+              "trRu": "хаксэни",
+              "trEn": "haksaengi",
+              "mRu": "студент",
+              "mEn": "student"
+            },
+            {
+              "id": "u3b24",
+              "text": "없어요",
+              "trRu": "опсоё",
+              "trEn": "eopseoyo",
+              "mRu": "нет",
+              "mEn": "don't have"
+            }
+          ],
+          "correctOrder": [
+            "u3b19",
+            "u3b20",
+            "u3b21"
+          ],
+          "explanationRu": "친구 (чхингу — друг) кончается на ГЛАСНУЮ → добавляем 가 → 친구가. Сравните: 책이 (после согласной — 이), 친구가 (после гласной — 가).",
+          "explanationEn": "친구 (chingu — friend) ends in VOWEL → add 가 → 친구가. Compare: 책이 (after consonant — 이), 친구가 (after vowel — 가).",
+          "trRu": "чонын чхингуга иссоё",
+          "trEn": "jeoneun chinguga isseoyo"
+        },
+        {
+          "id": "3-1-5",
+          "promptRu": "У меня есть машина.",
+          "promptEn": "I have a car.",
+          "bricks": [
+            {
+              "id": "u3b25",
+              "text": "저는",
+              "trRu": "чонын",
+              "trEn": "jeoneun",
+              "mRu": "я (тема)",
+              "mEn": "I (topic)"
+            },
+            {
+              "id": "u3b26",
+              "text": "차가",
+              "trRu": "чхага",
+              "trEn": "chaga",
+              "mRu": "машина + частица",
+              "mEn": "car + particle"
+            },
+            {
+              "id": "u3b27",
+              "text": "있어요",
+              "trRu": "иссоё",
+              "trEn": "isseoyo",
+              "mRu": "есть/имеется",
+              "mEn": "exists/have"
+            },
+            {
+              "id": "u3b28",
+              "text": "이것은",
+              "trRu": "игосын",
+              "trEn": "igoseun",
+              "mRu": "это",
+              "mEn": "this"
+            },
+            {
+              "id": "u3b29",
+              "text": "입니다",
+              "trRu": "имнида",
+              "trEn": "imnida",
+              "mRu": "является",
+              "mEn": "is"
+            },
+            {
+              "id": "u3b30",
+              "text": "없어요",
+              "trRu": "опсоё",
+              "trEn": "eopseoyo",
+              "mRu": "нет",
+              "mEn": "don't have"
+            }
+          ],
+          "correctOrder": [
+            "u3b25",
+            "u3b26",
+            "u3b27"
+          ],
+          "explanationRu": "차 (чха — машина/чай) кончается на гласную → 가 → 차가. Формула: 저는 + 차가 + 있어요 = «У меня есть машина».",
+          "explanationEn": "차 (cha — car/tea) ends in vowel → 가 → 차가. Formula: 저는 + 차가 + 있어요 = 'I have a car'.",
+          "trRu": "чонын чхага иссоё",
+          "trEn": "jeoneun chaga isseoyo"
+        }
+      ]
+    },
+    {
+      "id": "3-2",
+      "unit": 3,
+      "order": 2,
+      "titleRu": "У меня нет...",
+      "titleEn": "I don't have...",
+      "descriptionRu": "없어요 — чего-то нет",
+      "descriptionEn": "없어요 — don't have / doesn't exist",
+      "ruleRu": "X이/가 없어요 = X нет / у меня нет X. 없어요 = нет, не имеется.",
+      "ruleEn": "X이/가 없어요 = X doesn't exist / I don't have X.",
+      "ruleDetailRu": "Чтобы сказать «У меня НЕТ чего-то», заменяем 있어요 на 없어요 (опсоё) — «нет, не имеется».\n\nФормула:\n저는 + [предмет]이/가 + 없어요\n\nЭто точно такая же формула, как с 있어요, только в конце стоит 없어요 вместо 있어요. Всё остальное — такое же!\n\n• 있어요 (иссоё) = есть, имеется → ПОЛОЖИТЕЛЬНОЕ\n• 없어요 (опсоё) = нет, не имеется → ОТРИЦАТЕЛЬНОЕ\n\nЧастицы 이/가 работают так же:\n  - После согласной → 이: 돈이 없어요 (тони опсоё) = «Денег нет»\n  - После гласной → 가: 차가 없어요 (чхага опсоё) = «Машины нет»\n\nПример:\n  저는 돈이 없어요 (чонын тони опсоё) = «У меня нет денег.»\n  저는 시간이 없어요 (чонын сигани опсоё) = «У меня нет времени.»\n\nЗапомните пару: 있어요 ↔ 없어요 — это как «есть» и «нет».",
+      "ruleDetailEn": "To say \"I DON'T HAVE something\", replace 있어요 with 없어요 (eopseoyo) — \"don't have / doesn't exist\".\n\nFormula:\n저는 + [thing]이/가 + 없어요\n\nIt's the exact same formula as with 있어요, just with 없어요 at the end instead. Everything else stays the same!\n\n• 있어요 (isseoyo) = exists, have → POSITIVE\n• 없어요 (eopseoyo) = doesn't exist, don't have → NEGATIVE\n\nParticles 이/가 work the same way:\n  - After consonant → 이: 돈이 없어요 (doni eopseoyo) = \"No money\"\n  - After vowel → 가: 차가 없어요 (chaga eopseoyo) = \"No car\"\n\nExamples:\n  저는 돈이 없어요 (jeoneun doni eopseoyo) = \"I don't have money.\"\n  저는 시간이 없어요 (jeoneun sigani eopseoyo) = \"I don't have time.\"\n\nRemember the pair: 있어요 ↔ 없어요 — it's like \"have\" and \"don't have\".",
+      "exercises": [
+        {
+          "id": "3-2-1",
+          "promptRu": "У меня нет денег.",
+          "promptEn": "I don't have money.",
+          "bricks": [
+            {
+              "id": "u3b31",
+              "text": "저는",
+              "trRu": "чонын",
+              "trEn": "jeoneun",
+              "mRu": "я (тема)",
+              "mEn": "I (topic)"
+            },
+            {
+              "id": "u3b32",
+              "text": "돈이",
+              "trRu": "тони",
+              "trEn": "doni",
+              "mRu": "деньги + частица",
+              "mEn": "money + particle"
+            },
+            {
+              "id": "u3b33",
+              "text": "없어요",
+              "trRu": "опсоё",
+              "trEn": "eopseoyo",
+              "mRu": "нет/не имеется",
+              "mEn": "don't have"
+            },
+            {
+              "id": "u3b34",
+              "text": "있어요",
+              "trRu": "иссоё",
+              "trEn": "isseoyo",
+              "mRu": "есть",
+              "mEn": "have"
+            },
+            {
+              "id": "u3b35",
+              "text": "가",
+              "trRu": "ка",
+              "trEn": "ga",
+              "mRu": "частица",
+              "mEn": "particle"
+            },
+            {
+              "id": "u3b36",
+              "text": "책이",
+              "trRu": "чэги",
+              "trEn": "chaegi",
+              "mRu": "книга",
+              "mEn": "book"
+            }
+          ],
+          "correctOrder": [
+            "u3b31",
+            "u3b32",
+            "u3b33"
+          ],
+          "explanationRu": "돈 (тон — деньги) + 이 (после согласной) → 돈이. Потом 없어요 (опсоё — нет). Итого: 저는 돈이 없어요 = «У меня нет денег».",
+          "explanationEn": "돈 (don — money) + 이 (after consonant) → 돈이. Then 없어요 (eopseoyo — don't have). Result: 저는 돈이 없어요 = 'I don't have money'.",
+          "trRu": "чонын тони опсоё",
+          "trEn": "jeoneun doni eopseoyo"
+        },
+        {
+          "id": "3-2-2",
+          "promptRu": "У меня нет времени.",
+          "promptEn": "I don't have time.",
+          "bricks": [
+            {
+              "id": "u3b37",
+              "text": "저는",
+              "trRu": "чонын",
+              "trEn": "jeoneun",
+              "mRu": "я (тема)",
+              "mEn": "I (topic)"
+            },
+            {
+              "id": "u3b38",
+              "text": "시간이",
+              "trRu": "сигани",
+              "trEn": "sigani",
+              "mRu": "время + частица",
+              "mEn": "time + particle"
+            },
+            {
+              "id": "u3b39",
+              "text": "없어요",
+              "trRu": "опсоё",
+              "trEn": "eopseoyo",
+              "mRu": "нет/не имеется",
+              "mEn": "don't have"
+            },
+            {
+              "id": "u3b40",
+              "text": "있어요",
+              "trRu": "иссоё",
+              "trEn": "isseoyo",
+              "mRu": "есть",
+              "mEn": "have"
+            },
+            {
+              "id": "u3b41",
+              "text": "돈이",
+              "trRu": "тони",
+              "trEn": "doni",
+              "mRu": "деньги",
+              "mEn": "money"
+            },
+            {
+              "id": "u3b42",
+              "text": "입니다",
+              "trRu": "имнида",
+              "trEn": "imnida",
+              "mRu": "является",
+              "mEn": "is"
+            }
+          ],
+          "correctOrder": [
+            "u3b37",
+            "u3b38",
+            "u3b39"
+          ],
+          "explanationRu": "시간 (сиган — время) + 이 (после согласной ㄴ) → 시간이. Всё так же: 저는 + 시간이 + 없어요.",
+          "explanationEn": "시간 (sigan — time) + 이 (after consonant ㄴ) → 시간이. Same pattern: 저는 + 시간이 + 없어요.",
+          "trRu": "чонын сигани опсоё",
+          "trEn": "jeoneun sigani eopseoyo"
+        },
+        {
+          "id": "3-2-3",
+          "promptRu": "У меня нет машины.",
+          "promptEn": "I don't have a car.",
+          "bricks": [
+            {
+              "id": "u3b43",
+              "text": "저는",
+              "trRu": "чонын",
+              "trEn": "jeoneun",
+              "mRu": "я (тема)",
+              "mEn": "I (topic)"
+            },
+            {
+              "id": "u3b44",
+              "text": "차가",
+              "trRu": "чхага",
+              "trEn": "chaga",
+              "mRu": "машина + частица",
+              "mEn": "car + particle"
+            },
+            {
+              "id": "u3b45",
+              "text": "없어요",
+              "trRu": "опсоё",
+              "trEn": "eopseoyo",
+              "mRu": "нет/не имеется",
+              "mEn": "don't have"
+            },
+            {
+              "id": "u3b46",
+              "text": "있어요",
+              "trRu": "иссоё",
+              "trEn": "isseoyo",
+              "mRu": "есть",
+              "mEn": "have"
+            },
+            {
+              "id": "u3b47",
+              "text": "이에요",
+              "trRu": "иейо",
+              "trEn": "ieyo",
+              "mRu": "является",
+              "mEn": "is"
+            },
+            {
+              "id": "u3b48",
+              "text": "물이",
+              "trRu": "мури",
+              "trEn": "muri",
+              "mRu": "вода",
+              "mEn": "water"
+            }
+          ],
+          "correctOrder": [
+            "u3b43",
+            "u3b44",
+            "u3b45"
+          ],
+          "explanationRu": "차 (чха — машина) + 가 (после гласной) → 차가. Формула: 저는 + 차가 + 없어요 = «У меня нет машины».",
+          "explanationEn": "차 (cha — car) + 가 (after vowel) → 차가. Formula: 저는 + 차가 + 없어요 = 'I don't have a car'.",
+          "trRu": "чонын чхага опсоё",
+          "trEn": "jeoneun chaga eopseoyo"
+        },
+        {
+          "id": "3-2-4",
+          "promptRu": "У меня нет друзей.",
+          "promptEn": "I don't have friends.",
+          "bricks": [
+            {
+              "id": "u3b49",
+              "text": "저는",
+              "trRu": "чонын",
+              "trEn": "jeoneun",
+              "mRu": "я (тема)",
+              "mEn": "I (topic)"
+            },
+            {
+              "id": "u3b50",
+              "text": "친구가",
+              "trRu": "чхингуга",
+              "trEn": "chinguga",
+              "mRu": "друг + частица",
+              "mEn": "friend + particle"
+            },
+            {
+              "id": "u3b51",
+              "text": "없어요",
+              "trRu": "опсоё",
+              "trEn": "eopseoyo",
+              "mRu": "нет/не имеется",
+              "mEn": "don't have"
+            },
+            {
+              "id": "u3b52",
+              "text": "학생이",
+              "trRu": "хаксэни",
+              "trEn": "haksaengi",
+              "mRu": "студент",
+              "mEn": "student"
+            },
+            {
+              "id": "u3b53",
+              "text": "있어요",
+              "trRu": "иссоё",
+              "trEn": "isseoyo",
+              "mRu": "есть",
+              "mEn": "have"
+            },
+            {
+              "id": "u3b54",
+              "text": "입니다",
+              "trRu": "имнида",
+              "trEn": "imnida",
+              "mRu": "является",
+              "mEn": "is"
+            }
+          ],
+          "correctOrder": [
+            "u3b49",
+            "u3b50",
+            "u3b51"
+          ],
+          "explanationRu": "친구 (чхингу — друг) + 가 (после гласной) → 친구가. Обратите внимание: в корейском нет множественного числа, поэтому 친구가 없어요 = «друга нет» или «друзей нет».",
+          "explanationEn": "친구 (chingu — friend) + 가 (after vowel) → 친구가. Note: Korean doesn't have plural, so 친구가 없어요 = 'no friend' or 'no friends'.",
+          "trRu": "чонын чхингуга опсоё",
+          "trEn": "jeoneun chinguga eopseoyo"
+        }
+      ]
+    },
+    {
+      "id": "3-3",
+      "unit": 3,
+      "order": 3,
+      "titleRu": "Где? — 어디에",
+      "titleEn": "Where? — 어디에",
+      "descriptionRu": "Указываем местоположение",
+      "descriptionEn": "Indicate location",
+      "ruleRu": "X에 있어요 = находится в/на X. 어디에 있어요? = Где находится? 집 = дом, 학교 = школа.",
+      "ruleEn": "X에 있어요 = is at/in X. 어디에 있어요? = Where is it? 집 = home, 학교 = school.",
+      "ruleDetailRu": "Слово 있어요 (иссоё) может означать не только «есть/имеется», но и «находится»! Чтобы сказать ГДЕ что-то находится, добавляем частицу 에 (е) — «в / на / у».\n\nФормула:\n[предмет]이/가 + [место]에 + 있어요\n\nНовые слова:\n• 에 (е) — частица места. Показывает ГДЕ. Просто приклеивается к месту.\n• 어디 (оди) — «где»\n• 집 (чип) — «дом»\n• 학교 (хаккё) — «школа»\n\nКак спросить «где?»:\n  책이 어디에 있어요? (чэги одие иссоё?) = «Книга где (находится)?»\n\nКак ответить:\n  책이 집에 있어요. (чэги чибе иссоё.) = «Книга дома (находится).»\n\nОбратите внимание: 에 приклеивается к месту БЕЗ пробела:\n  집 + 에 = 집에 (чибе) — «дома / в доме»\n  학교 + 에 = 학교에 (хаккёе) — «в школе»\n\nЕсли хотите сказать «Я нахожусь дома», используйте 저는: 저는 집에 있어요 (чонын чибе иссоё).",
+      "ruleDetailEn": "The word 있어요 (isseoyo) can mean not just \"have\", but also \"is located\"! To say WHERE something is, add the particle 에 (e) — \"at / in / on\".\n\nFormula:\n[thing]이/가 + [place]에 + 있어요\n\nNew words:\n• 에 (e) — location particle. Shows WHERE. Just attach it to the place.\n• 어디 (eodi) — \"where\"\n• 집 (jip) — \"home/house\"\n• 학교 (hakgyo) — \"school\"\n\nHow to ask \"where?\":\n  책이 어디에 있어요? (chaegi eodie isseoyo?) = \"Where is the book?\"\n\nHow to answer:\n  책이 집에 있어요. (chaegi jibe isseoyo.) = \"The book is at home.\"\n\nNote: 에 attaches to the place WITHOUT a space:\n  집 + 에 = 집에 (jibe) — \"at home\"\n  학교 + 에 = 학교에 (hakgyoe) — \"at school\"\n\nIf you want to say \"I am at home\", use 저는: 저는 집에 있어요 (jeoneun jibe isseoyo).",
+      "exercises": [
+        {
+          "id": "3-3-1",
+          "promptRu": "Книга где?",
+          "promptEn": "Where is the book?",
+          "bricks": [
+            {
+              "id": "u3b55",
+              "text": "책이",
+              "trRu": "чэги",
+              "trEn": "chaegi",
+              "mRu": "книга + частица",
+              "mEn": "book + particle"
+            },
+            {
+              "id": "u3b56",
+              "text": "어디에",
+              "trRu": "одие",
+              "trEn": "eodie",
+              "mRu": "где",
+              "mEn": "where"
+            },
+            {
+              "id": "u3b57",
+              "text": "있어요",
+              "trRu": "иссоё",
+              "trEn": "isseoyo",
+              "mRu": "находится",
+              "mEn": "is located"
+            },
+            {
+              "id": "u3b58",
+              "text": "없어요",
+              "trRu": "опсоё",
+              "trEn": "eopseoyo",
+              "mRu": "нет",
+              "mEn": "don't have"
+            },
+            {
+              "id": "u3b59",
+              "text": "뭐예요",
+              "trRu": "мвойейо",
+              "trEn": "mwoyeyo",
+              "mRu": "что?",
+              "mEn": "what?"
+            },
+            {
+              "id": "u3b60",
+              "text": "입니다",
+              "trRu": "имнида",
+              "trEn": "imnida",
+              "mRu": "является",
+              "mEn": "is"
+            }
+          ],
+          "correctOrder": [
+            "u3b55",
+            "u3b56",
+            "u3b57"
+          ],
+          "explanationRu": "어디 (оди — где) + 에 (е — частица места) = 어디에 (одие — где?). Вопрос: 책이 어디에 있어요? = «Книга где находится?»",
+          "explanationEn": "어디 (eodi — where) + 에 (e — location particle) = 어디에 (eodie — where?). Question: 책이 어디에 있어요? = 'Where is the book?'",
+          "trRu": "чэги одие иссоё?",
+          "trEn": "chaegi eodie isseoyo?"
+        },
+        {
+          "id": "3-3-2",
+          "promptRu": "Книга дома.",
+          "promptEn": "The book is at home.",
+          "bricks": [
+            {
+              "id": "u3b61",
+              "text": "책이",
+              "trRu": "чэги",
+              "trEn": "chaegi",
+              "mRu": "книга + частица",
+              "mEn": "book + particle"
+            },
+            {
+              "id": "u3b62",
+              "text": "집에",
+              "trRu": "чибе",
+              "trEn": "jibe",
+              "mRu": "дома",
+              "mEn": "at home"
+            },
+            {
+              "id": "u3b63",
+              "text": "있어요",
+              "trRu": "иссоё",
+              "trEn": "isseoyo",
+              "mRu": "находится",
+              "mEn": "is located"
+            },
+            {
+              "id": "u3b64",
+              "text": "없어요",
+              "trRu": "опсоё",
+              "trEn": "eopseoyo",
+              "mRu": "нет",
+              "mEn": "don't have"
+            },
+            {
+              "id": "u3b65",
+              "text": "학교에",
+              "trRu": "хаккёе",
+              "trEn": "hakgyoe",
+              "mRu": "в школе",
+              "mEn": "at school"
+            },
+            {
+              "id": "u3b66",
+              "text": "어디에",
+              "trRu": "одие",
+              "trEn": "eodie",
+              "mRu": "где",
+              "mEn": "where"
+            }
+          ],
+          "correctOrder": [
+            "u3b61",
+            "u3b62",
+            "u3b63"
+          ],
+          "explanationRu": "집 (чип — дом) + 에 = 집에 (чибе — дома). Ответ: 책이 집에 있어요 = «Книга дома (находится)».",
+          "explanationEn": "집 (jip — home) + 에 = 집에 (jibe — at home). Answer: 책이 집에 있어요 = 'The book is at home'.",
+          "trRu": "чэги чибе иссоё",
+          "trEn": "chaegi jibe isseoyo"
+        },
+        {
+          "id": "3-3-3",
+          "promptRu": "Друг в школе.",
+          "promptEn": "My friend is at school.",
+          "bricks": [
+            {
+              "id": "u3b67",
+              "text": "친구가",
+              "trRu": "чхингуга",
+              "trEn": "chinguga",
+              "mRu": "друг + частица",
+              "mEn": "friend + particle"
+            },
+            {
+              "id": "u3b68",
+              "text": "학교에",
+              "trRu": "хаккёе",
+              "trEn": "hakgyoe",
+              "mRu": "в школе",
+              "mEn": "at school"
+            },
+            {
+              "id": "u3b69",
+              "text": "있어요",
+              "trRu": "иссоё",
+              "trEn": "isseoyo",
+              "mRu": "находится",
+              "mEn": "is located"
+            },
+            {
+              "id": "u3b70",
+              "text": "집에",
+              "trRu": "чибе",
+              "trEn": "jibe",
+              "mRu": "дома",
+              "mEn": "at home"
+            },
+            {
+              "id": "u3b71",
+              "text": "없어요",
+              "trRu": "опсоё",
+              "trEn": "eopseoyo",
+              "mRu": "нет",
+              "mEn": "don't have"
+            },
+            {
+              "id": "u3b72",
+              "text": "어디에",
+              "trRu": "одие",
+              "trEn": "eodie",
+              "mRu": "где",
+              "mEn": "where"
+            }
+          ],
+          "correctOrder": [
+            "u3b67",
+            "u3b68",
+            "u3b69"
+          ],
+          "explanationRu": "학교 (хаккё — школа) + 에 = 학교에 (хаккёе — в школе). Формула: 친구가 + 학교에 + 있어요 = «Друг в школе находится».",
+          "explanationEn": "학교 (hakgyo — school) + 에 = 학교에 (hakgyoe — at school). Formula: 친구가 + 학교에 + 있어요 = 'My friend is at school'.",
+          "trRu": "чхингуга хаккёе иссоё",
+          "trEn": "chinguga hakgyoe isseoyo"
+        },
+        {
+          "id": "3-3-4",
+          "promptRu": "Я дома.",
+          "promptEn": "I am at home.",
+          "bricks": [
+            {
+              "id": "u3b73",
+              "text": "저는",
+              "trRu": "чонын",
+              "trEn": "jeoneun",
+              "mRu": "я (тема)",
+              "mEn": "I (topic)"
+            },
+            {
+              "id": "u3b74",
+              "text": "집에",
+              "trRu": "чибе",
+              "trEn": "jibe",
+              "mRu": "дома",
+              "mEn": "at home"
+            },
+            {
+              "id": "u3b75",
+              "text": "있어요",
+              "trRu": "иссоё",
+              "trEn": "isseoyo",
+              "mRu": "нахожусь",
+              "mEn": "am located"
+            },
+            {
+              "id": "u3b76",
+              "text": "어디에",
+              "trRu": "одие",
+              "trEn": "eodie",
+              "mRu": "где",
+              "mEn": "where"
+            },
+            {
+              "id": "u3b77",
+              "text": "없어요",
+              "trRu": "опсоё",
+              "trEn": "eopseoyo",
+              "mRu": "нет",
+              "mEn": "don't have"
+            },
+            {
+              "id": "u3b78",
+              "text": "학교에",
+              "trRu": "хаккёе",
+              "trEn": "hakgyoe",
+              "mRu": "в школе",
+              "mEn": "at school"
+            }
+          ],
+          "correctOrder": [
+            "u3b73",
+            "u3b74",
+            "u3b75"
+          ],
+          "explanationRu": "저는 (чонын — я) + 집에 (чибе — дома) + 있어요 (иссоё — нахожусь). Буквально: «Я дома нахожусь». Здесь 있어요 означает «нахожусь», а не «имею».",
+          "explanationEn": "저는 (jeoneun — I) + 집에 (jibe — at home) + 있어요 (isseoyo — am located). Literally: 'I at-home am-located'. Here 있어요 means 'am located', not 'have'.",
+          "trRu": "чонын чибе иссоё",
+          "trEn": "jeoneun jibe isseoyo"
+        },
+        {
+          "id": "3-3-5",
+          "promptRu": "Кошка где?",
+          "promptEn": "Where is the cat?",
+          "bricks": [
+            {
+              "id": "u3b79",
+              "text": "고양이가",
+              "trRu": "коянъига",
+              "trEn": "goyangiga",
+              "mRu": "кошка + частица",
+              "mEn": "cat + particle"
+            },
+            {
+              "id": "u3b80",
+              "text": "어디에",
+              "trRu": "одие",
+              "trEn": "eodie",
+              "mRu": "где",
+              "mEn": "where"
+            },
+            {
+              "id": "u3b81",
+              "text": "있어요",
+              "trRu": "иссоё",
+              "trEn": "isseoyo",
+              "mRu": "находится",
+              "mEn": "is located"
+            },
+            {
+              "id": "u3b82",
+              "text": "없어요",
+              "trRu": "опсоё",
+              "trEn": "eopseoyo",
+              "mRu": "нет",
+              "mEn": "don't have"
+            },
+            {
+              "id": "u3b83",
+              "text": "집에",
+              "trRu": "чибе",
+              "trEn": "jibe",
+              "mRu": "дома",
+              "mEn": "at home"
+            },
+            {
+              "id": "u3b84",
+              "text": "뭐예요",
+              "trRu": "мвойейо",
+              "trEn": "mwoyeyo",
+              "mRu": "что?",
+              "mEn": "what?"
+            }
+          ],
+          "correctOrder": [
+            "u3b79",
+            "u3b80",
+            "u3b81"
+          ],
+          "explanationRu": "고양이 (коянъи — кошка) + 가 (после гласной) = 고양이가. Вопрос: 고양이가 어디에 있어요? = «Кошка где?»",
+          "explanationEn": "고양이 (goyangi — cat) + 가 (after vowel) = 고양이가. Question: 고양이가 어디에 있어요? = 'Where is the cat?'",
+          "trRu": "коянъига одие иссоё?",
+          "trEn": "goyangiga eodie isseoyo?"
+        }
+      ]
+    },
+    {
+      "id": "3-4",
+      "unit": 3,
+      "order": 4,
+      "titleRu": "Повторение: Блок 3",
+      "titleEn": "Review: Unit 3",
+      "descriptionRu": "Повторяем есть/нет и место",
+      "descriptionEn": "Review have/don't have and location",
+      "ruleRu": "있어요 (есть), 없어요 (нет), 에 (в/на), 어디 (где).",
+      "ruleEn": "있어요 (have/exists), 없어요 (don't have), 에 (at/in), 어디 (where).",
+      "ruleDetailRu": "Вспоминаем всё, что выучили в блоке 3:\n\n1. «У меня есть»: 저는 + [предмет]이/가 + 있어요 (иссоё)\n   Пример: 저는 책이 있어요 (чонын чэги иссоё) = «У меня есть книга.»\n\n2. «У меня нет»: 저는 + [предмет]이/가 + 없어요 (опсоё)\n   Пример: 저는 돈이 없어요 (чонын тони опсоё) = «У меня нет денег.»\n\n3. «Находится в...»: [предмет]이/가 + [место]에 + 있어요\n   Пример: 고양이가 집에 있어요 (коянъига чибе иссоё) = «Кошка дома.»\n\n4. «Где?»: [предмет]이/가 + 어디에 + 있어요?\n   Пример: 친구가 어디에 있어요? (чхингуга одие иссоё?) = «Друг где?»\n\nПомните: 있어요 = «есть/имеется/находится», 없어요 = «нет/не имеется».",
+      "ruleDetailEn": "Let's review everything from Unit 3:\n\n1. \"I have\": 저는 + [thing]이/가 + 있어요 (isseoyo)\n   Example: 저는 책이 있어요 (jeoneun chaegi isseoyo) = \"I have a book.\"\n\n2. \"I don't have\": 저는 + [thing]이/가 + 없어요 (eopseoyo)\n   Example: 저는 돈이 없어요 (jeoneun doni eopseoyo) = \"I don't have money.\"\n\n3. \"Is located at\": [thing]이/가 + [place]에 + 있어요\n   Example: 고양이가 집에 있어요 (goyangiga jibe isseoyo) = \"The cat is at home.\"\n\n4. \"Where?\": [thing]이/가 + 어디에 + 있어요?\n   Example: 친구가 어디에 있어요? (chinguga eodie isseoyo?) = \"Where is my friend?\"\n\nRemember: 있어요 = \"have/exists/is located\", 없어요 = \"don't have/doesn't exist\".",
+      "exercises": [
+        {
+          "id": "3-4-1",
+          "promptRu": "У меня есть кошка.",
+          "promptEn": "I have a cat.",
+          "bricks": [
+            {
+              "id": "u3b85",
+              "text": "저는",
+              "trRu": "чонын",
+              "trEn": "jeoneun",
+              "mRu": "я (тема)",
+              "mEn": "I (topic)"
+            },
+            {
+              "id": "u3b86",
+              "text": "고양이가",
+              "trRu": "коянъига",
+              "trEn": "goyangiga",
+              "mRu": "кошка + частица",
+              "mEn": "cat + particle"
+            },
+            {
+              "id": "u3b87",
+              "text": "있어요",
+              "trRu": "иссоё",
+              "trEn": "isseoyo",
+              "mRu": "есть/имеется",
+              "mEn": "exists/have"
+            },
+            {
+              "id": "u3b88",
+              "text": "집에",
+              "trRu": "чибе",
+              "trEn": "jibe",
+              "mRu": "дома",
+              "mEn": "at home"
+            },
+            {
+              "id": "u3b89",
+              "text": "없어요",
+              "trRu": "опсоё",
+              "trEn": "eopseoyo",
+              "mRu": "нет",
+              "mEn": "don't have"
+            },
+            {
+              "id": "u3b90",
+              "text": "어디에",
+              "trRu": "одие",
+              "trEn": "eodie",
+              "mRu": "где",
+              "mEn": "where"
+            }
+          ],
+          "correctOrder": [
+            "u3b85",
+            "u3b86",
+            "u3b87"
+          ],
+          "explanationRu": "고양이 (коянъи — кошка) + 가 (после гласной) → 고양이가. Формула: 저는 + 고양이가 + 있어요 = «У меня есть кошка».",
+          "explanationEn": "고양이 (goyangi — cat) + 가 (after vowel) → 고양이가. Formula: 저는 + 고양이가 + 있어요 = 'I have a cat'.",
+          "trRu": "чонын коянъига иссоё",
+          "trEn": "jeoneun goyangiga isseoyo"
+        },
+        {
+          "id": "3-4-2",
+          "promptRu": "Кошка дома.",
+          "promptEn": "The cat is at home.",
+          "bricks": [
+            {
+              "id": "u3b91",
+              "text": "고양이가",
+              "trRu": "коянъига",
+              "trEn": "goyangiga",
+              "mRu": "кошка + частица",
+              "mEn": "cat + particle"
+            },
+            {
+              "id": "u3b92",
+              "text": "집에",
+              "trRu": "чибе",
+              "trEn": "jibe",
+              "mRu": "дома",
+              "mEn": "at home"
+            },
+            {
+              "id": "u3b93",
+              "text": "있어요",
+              "trRu": "иссоё",
+              "trEn": "isseoyo",
+              "mRu": "находится",
+              "mEn": "is located"
+            },
+            {
+              "id": "u3b94",
+              "text": "학교에",
+              "trRu": "хаккёе",
+              "trEn": "hakgyoe",
+              "mRu": "в школе",
+              "mEn": "at school"
+            },
+            {
+              "id": "u3b95",
+              "text": "어디에",
+              "trRu": "одие",
+              "trEn": "eodie",
+              "mRu": "где",
+              "mEn": "where"
+            },
+            {
+              "id": "u3b96",
+              "text": "없어요",
+              "trRu": "опсоё",
+              "trEn": "eopseoyo",
+              "mRu": "нет",
+              "mEn": "don't have"
+            }
+          ],
+          "correctOrder": [
+            "u3b91",
+            "u3b92",
+            "u3b93"
+          ],
+          "explanationRu": "고양이가 + 집에 (чибе — дома) + 있어요 = «Кошка дома находится».",
+          "explanationEn": "고양이가 + 집에 (jibe — at home) + 있어요 = 'The cat is at home'.",
+          "trRu": "коянъига чибе иссоё",
+          "trEn": "goyangiga jibe isseoyo"
+        },
+        {
+          "id": "3-4-3",
+          "promptRu": "У меня нет времени.",
+          "promptEn": "I don't have time.",
+          "bricks": [
+            {
+              "id": "u3b97",
+              "text": "저는",
+              "trRu": "чонын",
+              "trEn": "jeoneun",
+              "mRu": "я (тема)",
+              "mEn": "I (topic)"
+            },
+            {
+              "id": "u3b98",
+              "text": "시간이",
+              "trRu": "сигани",
+              "trEn": "sigani",
+              "mRu": "время + частица",
+              "mEn": "time + particle"
+            },
+            {
+              "id": "u3b99",
+              "text": "없어요",
+              "trRu": "опсоё",
+              "trEn": "eopseoyo",
+              "mRu": "нет/не имеется",
+              "mEn": "don't have"
+            },
+            {
+              "id": "u3b100",
+              "text": "있어요",
+              "trRu": "иссоё",
+              "trEn": "isseoyo",
+              "mRu": "есть",
+              "mEn": "have"
+            },
+            {
+              "id": "u3b101",
+              "text": "돈이",
+              "trRu": "тони",
+              "trEn": "doni",
+              "mRu": "деньги",
+              "mEn": "money"
+            },
+            {
+              "id": "u3b102",
+              "text": "집에",
+              "trRu": "чибе",
+              "trEn": "jibe",
+              "mRu": "дома",
+              "mEn": "at home"
+            }
+          ],
+          "correctOrder": [
+            "u3b97",
+            "u3b98",
+            "u3b99"
+          ],
+          "explanationRu": "시간 (сиган — время) + 이 → 시간이. Формула: 저는 + 시간이 + 없어요 = «У меня нет времени».",
+          "explanationEn": "시간 (sigan — time) + 이 → 시간이. Formula: 저는 + 시간이 + 없어요 = 'I don't have time'.",
+          "trRu": "чонын сигани опсоё",
+          "trEn": "jeoneun sigani eopseoyo"
+        },
+        {
+          "id": "3-4-4",
+          "promptRu": "Друг где?",
+          "promptEn": "Where is my friend?",
+          "bricks": [
+            {
+              "id": "u3b103",
+              "text": "친구가",
+              "trRu": "чхингуга",
+              "trEn": "chinguga",
+              "mRu": "друг + частица",
+              "mEn": "friend + particle"
+            },
+            {
+              "id": "u3b104",
+              "text": "어디에",
+              "trRu": "одие",
+              "trEn": "eodie",
+              "mRu": "где",
+              "mEn": "where"
+            },
+            {
+              "id": "u3b105",
+              "text": "있어요",
+              "trRu": "иссоё",
+              "trEn": "isseoyo",
+              "mRu": "находится",
+              "mEn": "is located"
+            },
+            {
+              "id": "u3b106",
+              "text": "없어요",
+              "trRu": "опсоё",
+              "trEn": "eopseoyo",
+              "mRu": "нет",
+              "mEn": "don't have"
+            },
+            {
+              "id": "u3b107",
+              "text": "집에",
+              "trRu": "чибе",
+              "trEn": "jibe",
+              "mRu": "дома",
+              "mEn": "at home"
+            },
+            {
+              "id": "u3b108",
+              "text": "뭐예요",
+              "trRu": "мвойейо",
+              "trEn": "mwoyeyo",
+              "mRu": "что?",
+              "mEn": "what?"
+            }
+          ],
+          "correctOrder": [
+            "u3b103",
+            "u3b104",
+            "u3b105"
+          ],
+          "explanationRu": "친구가 (чхингуга — друг) + 어디에 (одие — где) + 있어요 (иссоё — находится)? = «Друг где находится?»",
+          "explanationEn": "친구가 (chinguga — friend) + 어디에 (eodie — where) + 있어요 (isseoyo — is located)? = 'Where is my friend?'",
+          "trRu": "чхингуга одие иссоё?",
+          "trEn": "chinguga eodie isseoyo?"
+        }
+      ]
+    }
+  ]
+}

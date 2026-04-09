@@ -1,0 +1,1148 @@
+{
+  "id": 2,
+  "titleRu": "Вопросы и 이에요/예요",
+  "titleEn": "Questions & 이에요/예요",
+  "descriptionRu": "Учимся задавать вопросы и использовать разговорную форму",
+  "descriptionEn": "Learn to ask questions and use casual polite form",
+  "lessons": [
+    {
+      "id": "2-1",
+      "unit": 2,
+      "order": 1,
+      "titleRu": "Что это? — 뭐예요?",
+      "titleEn": "What is this? — 뭐예요?",
+      "descriptionRu": "Задаём простые вопросы и отвечаем в разговорной форме",
+      "descriptionEn": "Ask simple questions and answer in casual polite form",
+      "ruleRu": "이것은 뭐예요? = \"Это что?\"",
+      "ruleEn": "이것은 뭐예요? = \"What is this?\"",
+      "ruleDetailRu": "В прошлом блоке мы использовали 입니다 (имнида) — это ОЧЕНЬ вежливая форма, как на официальном мероприятии. В обычном разговоре корейцы используют форму попроще — 이에요/예요 (иейо/йейо).\n\nНовые слова:\n• 뭐 (мво) — «что»\n• 예요 (йейо) — «есть/является» (разговорная вежливая форма)\n• 이에요 (иейо) — то же самое, но после СОГЛАСНОЙ\n\nПравило (такое же, как с 은/는):\n  - Слово кончается на ГЛАСНУЮ → 예요. Пример: 커피 + 예요 = 커피예요 (кхопхийейо)\n  - Слово кончается на СОГЛАСНУЮ → 이에요. Пример: 책 + 이에요 = 책이에요 (чэгиейо)\n\nВопрос: 이것은 뭐예요? (игосын мвойейо?) = «Это что?»\nОтвет: 이것은 책이에요. (игосын чэгиейо.) = «Это книга.»\n\nЗаметьте: вопрос и ответ строятся одинаково! Просто вместо 뭐 ставим конкретное слово.",
+      "ruleDetailEn": "In the previous unit we used 입니다 (imnida) — a VERY formal form. In everyday conversation, Koreans use the simpler 이에요/예요 (ieyo/yeyo).\n\nNew words:\n• 뭐 (mwo) — \"what\"\n• 예요 (yeyo) — \"is\" (casual polite form)\n• 이에요 (ieyo) — same thing, but after a CONSONANT\n\nRule (same pattern as 은/는):\n  - Word ends in VOWEL → 예요. Example: 커피 + 예요 = 커피예요 (keopi-yeyo)\n  - Word ends in CONSONANT → 이에요. Example: 책 + 이에요 = 책이에요 (chaeg-ieyo)\n\nQuestion: 이것은 뭐예요? (igoseun mwoyeyo?) = \"What is this?\"\nAnswer: 이것은 책이에요. (igoseun chaegieyo.) = \"This is a book.\"",
+      "exercises": [
+        {
+          "id": "2-1-1",
+          "promptRu": "Это что?",
+          "promptEn": "What is this?",
+          "bricks": [
+            {
+              "id": "u2b1",
+              "text": "이것은",
+              "trRu": "игосын",
+              "trEn": "igoseun",
+              "mRu": "это (тема)",
+              "mEn": "this (topic)"
+            },
+            {
+              "id": "u2b2",
+              "text": "뭐예요",
+              "trRu": "мвойейо",
+              "trEn": "mwoyeyo",
+              "mRu": "что + является?",
+              "mEn": "what + is?"
+            },
+            {
+              "id": "u2b3",
+              "text": "누구예요",
+              "trRu": "нугуйейо",
+              "trEn": "nuguyeyo",
+              "mRu": "кто?",
+              "mEn": "who?"
+            },
+            {
+              "id": "u2b4",
+              "text": "어디",
+              "trRu": "оди",
+              "trEn": "eodi",
+              "mRu": "где",
+              "mEn": "where"
+            },
+            {
+              "id": "u2b5",
+              "text": "입니다",
+              "trRu": "имнида",
+              "trEn": "imnida",
+              "mRu": "является",
+              "mEn": "is"
+            }
+          ],
+          "correctOrder": [
+            "u2b1",
+            "u2b2"
+          ],
+          "explanationRu": "뭐 (мво) = что, 예요 (йейо) = является. Вместе: 뭐예요? = «Что это?» Это вопрос, поэтому голос повышается в конце.",
+          "explanationEn": "뭐 (mwo) = what, 예요 (yeyo) = is. Together: 뭐예요? = 'What is this?' This is a question, so your voice goes up at the end.",
+          "trRu": "игосын мвойейо?",
+          "trEn": "igoseun mwoyeyo?"
+        },
+        {
+          "id": "2-1-2",
+          "promptRu": "Это книга.",
+          "promptEn": "This is a book.",
+          "bricks": [
+            {
+              "id": "u2b6",
+              "text": "이것은",
+              "trRu": "игосын",
+              "trEn": "igoseun",
+              "mRu": "это (тема)",
+              "mEn": "this (topic)"
+            },
+            {
+              "id": "u2b7",
+              "text": "책이에요",
+              "trRu": "чэгиейо",
+              "trEn": "chaegieyo",
+              "mRu": "книга + является",
+              "mEn": "book + is"
+            },
+            {
+              "id": "u2b8",
+              "text": "입니다",
+              "trRu": "имнида",
+              "trEn": "imnida",
+              "mRu": "является",
+              "mEn": "is"
+            },
+            {
+              "id": "u2b9",
+              "text": "물",
+              "trRu": "муль",
+              "trEn": "mul",
+              "mRu": "вода",
+              "mEn": "water"
+            },
+            {
+              "id": "u2b10",
+              "text": "뭐예요",
+              "trRu": "мвойейо",
+              "trEn": "mwoyeyo",
+              "mRu": "что?",
+              "mEn": "what?"
+            }
+          ],
+          "correctOrder": [
+            "u2b6",
+            "u2b7"
+          ],
+          "explanationRu": "책 (чэк — книга) кончается на согласную ㄱ → добавляем 이에요 → 책이에요 (чэгиейо). Это разговорный вариант вместо 책 입니다.",
+          "explanationEn": "책 (chaek — book) ends in consonant ㄱ → add 이에요 → 책이에요 (chaegieyo). This is the casual version instead of 책 입니다.",
+          "trRu": "игосын чэгиейо",
+          "trEn": "igoseun chaegieyo"
+        },
+        {
+          "id": "2-1-3",
+          "promptRu": "Это вода.",
+          "promptEn": "This is water.",
+          "bricks": [
+            {
+              "id": "u2b11",
+              "text": "이것은",
+              "trRu": "игосын",
+              "trEn": "igoseun",
+              "mRu": "это (тема)",
+              "mEn": "this (topic)"
+            },
+            {
+              "id": "u2b12",
+              "text": "물이에요",
+              "trRu": "мурииейо",
+              "trEn": "murieyo",
+              "mRu": "вода + является",
+              "mEn": "water + is"
+            },
+            {
+              "id": "u2b13",
+              "text": "뭐예요",
+              "trRu": "мвойейо",
+              "trEn": "mwoyeyo",
+              "mRu": "что?",
+              "mEn": "what?"
+            },
+            {
+              "id": "u2b14",
+              "text": "가",
+              "trRu": "ка",
+              "trEn": "ga",
+              "mRu": "частица",
+              "mEn": "particle"
+            },
+            {
+              "id": "u2b15",
+              "text": "책이에요",
+              "trRu": "чэгиейо",
+              "trEn": "chaegieyo",
+              "mRu": "книга",
+              "mEn": "book"
+            }
+          ],
+          "correctOrder": [
+            "u2b11",
+            "u2b12"
+          ],
+          "explanationRu": "물 (муль — вода) кончается на согласную ㄹ → 이에요 → 물이에요.",
+          "explanationEn": "물 (mul — water) ends in consonant ㄹ → 이에요 → 물이에요.",
+          "trRu": "игосын мурииейо",
+          "trEn": "igoseun murieyo"
+        },
+        {
+          "id": "2-1-4",
+          "promptRu": "Это кофе.",
+          "promptEn": "This is coffee.",
+          "bricks": [
+            {
+              "id": "u2b16",
+              "text": "이것은",
+              "trRu": "игосын",
+              "trEn": "igoseun",
+              "mRu": "это (тема)",
+              "mEn": "this (topic)"
+            },
+            {
+              "id": "u2b17",
+              "text": "커피예요",
+              "trRu": "кхопхийейо",
+              "trEn": "keopi-yeyo",
+              "mRu": "кофе + является",
+              "mEn": "coffee + is"
+            },
+            {
+              "id": "u2b18",
+              "text": "이에요",
+              "trRu": "иейо",
+              "trEn": "ieyo",
+              "mRu": "является",
+              "mEn": "is"
+            },
+            {
+              "id": "u2b19",
+              "text": "입니다",
+              "trRu": "имнида",
+              "trEn": "imnida",
+              "mRu": "является",
+              "mEn": "is"
+            },
+            {
+              "id": "u2b20",
+              "text": "뭐",
+              "trRu": "мво",
+              "trEn": "mwo",
+              "mRu": "что",
+              "mEn": "what"
+            }
+          ],
+          "correctOrder": [
+            "u2b16",
+            "u2b17"
+          ],
+          "explanationRu": "커피 (кхопхи — кофе) кончается на гласную 피 → 예요 → 커피예요 (кхопхийейо). Обратите внимание: после гласной — 예요, не 이에요!",
+          "explanationEn": "커피 (keopi — coffee) ends in vowel 피 → 예요 → 커피예요 (keopi-yeyo). Note: after a vowel — 예요, not 이에요!",
+          "trRu": "игосын кхопхийейо",
+          "trEn": "igoseun keopi-yeyo"
+        },
+        {
+          "id": "2-1-5",
+          "promptRu": "Это молоко.",
+          "promptEn": "This is milk.",
+          "bricks": [
+            {
+              "id": "u2b21",
+              "text": "이것은",
+              "trRu": "игосын",
+              "trEn": "igoseun",
+              "mRu": "это (тема)",
+              "mEn": "this (topic)"
+            },
+            {
+              "id": "u2b22",
+              "text": "우유예요",
+              "trRu": "уюйейо",
+              "trEn": "uyu-yeyo",
+              "mRu": "молоко + является",
+              "mEn": "milk + is"
+            },
+            {
+              "id": "u2b23",
+              "text": "이에요",
+              "trRu": "иейо",
+              "trEn": "ieyo",
+              "mRu": "является",
+              "mEn": "is"
+            },
+            {
+              "id": "u2b24",
+              "text": "물",
+              "trRu": "муль",
+              "trEn": "mul",
+              "mRu": "вода",
+              "mEn": "water"
+            },
+            {
+              "id": "u2b25",
+              "text": "뭐예요",
+              "trRu": "мвойейо",
+              "trEn": "mwoyeyo",
+              "mRu": "что?",
+              "mEn": "what?"
+            }
+          ],
+          "correctOrder": [
+            "u2b21",
+            "u2b22"
+          ],
+          "explanationRu": "우유 (ую — молоко) кончается на гласную → 예요 → 우유예요 (уюйейо).",
+          "explanationEn": "우유 (uyu — milk) ends in vowel → 예요 → 우유예요 (uyu-yeyo).",
+          "trRu": "игосын уюйейо",
+          "trEn": "igoseun uyu-yeyo"
+        }
+      ]
+    },
+    {
+      "id": "2-2",
+      "unit": 2,
+      "order": 2,
+      "titleRu": "Кто это? — 누구예요?",
+      "titleEn": "Who is this? — 누구예요?",
+      "descriptionRu": "Спрашиваем о людях",
+      "descriptionEn": "Ask about people",
+      "ruleRu": "이 사람은 누구예요? = \"Этот человек — кто?\"",
+      "ruleEn": "이 사람은 누구예요? = \"Who is this person?\"",
+      "ruleDetailRu": "Теперь спрашиваем о ЛЮДЯХ:\n\nНовые слова:\n• 누구 (нугу) — «кто»\n• 이 (и) — «этот» (стоит перед существительным)\n• 사람 (сарам) — «человек»\n• 제 (че) — «мой» (вежливая форма)\n• 친구 (чхингу) — «друг»\n\nВопрос: 이 사람은 누구예요? (и сарамын нугуйейо?) = «Этот человек — кто?»\nОтвет: 이 사람은 제 친구예요. (и сарамын че чхингуйейо.) = «Этот человек — мой друг.»\n\nОбратите внимание: 제 (мой) ставится ПЕРЕД словом, как в русском. 제 친구 = мой друг, 제 선생님 = мой учитель.",
+      "ruleDetailEn": "Now let's ask about PEOPLE:\n\nNew words:\n• 누구 (nugu) — \"who\"\n• 이 (i) — \"this\" (goes before a noun)\n• 사람 (saram) — \"person\"\n• 제 (je) — \"my\" (polite form)\n• 친구 (chingu) — \"friend\"\n\nQuestion: 이 사람은 누구예요? (i sarameun nuguyeyo?) = \"Who is this person?\"\nAnswer: 이 사람은 제 친구예요. (i sarameun je chinguyeyo.) = \"This person is my friend.\"\n\nNote: 제 (my) goes BEFORE the word. 제 친구 = my friend, 제 선생님 = my teacher.",
+      "exercises": [
+        {
+          "id": "2-2-1",
+          "promptRu": "Этот человек — кто?",
+          "promptEn": "Who is this person?",
+          "bricks": [
+            {
+              "id": "u2b26",
+              "text": "이",
+              "trRu": "и",
+              "trEn": "i",
+              "mRu": "этот",
+              "mEn": "this"
+            },
+            {
+              "id": "u2b27",
+              "text": "사람은",
+              "trRu": "сарамын",
+              "trEn": "sarameun",
+              "mRu": "человек (тема)",
+              "mEn": "person (topic)"
+            },
+            {
+              "id": "u2b28",
+              "text": "누구예요",
+              "trRu": "нугуйейо",
+              "trEn": "nuguyeyo",
+              "mRu": "кто?",
+              "mEn": "who?"
+            },
+            {
+              "id": "u2b29",
+              "text": "뭐예요",
+              "trRu": "мвойейо",
+              "trEn": "mwoyeyo",
+              "mRu": "что?",
+              "mEn": "what?"
+            },
+            {
+              "id": "u2b30",
+              "text": "입니다",
+              "trRu": "имнида",
+              "trEn": "imnida",
+              "mRu": "является",
+              "mEn": "is"
+            },
+            {
+              "id": "u2b31",
+              "text": "이것은",
+              "trRu": "игосын",
+              "trEn": "igoseun",
+              "mRu": "это",
+              "mEn": "this"
+            }
+          ],
+          "correctOrder": [
+            "u2b26",
+            "u2b27",
+            "u2b28"
+          ],
+          "explanationRu": "이 (и — этот) + 사람은 (сарамын — человек + частица темы) + 누구예요 (нугуйейо — кто?). Всё вместе: «Этот человек — кто?»",
+          "explanationEn": "이 (i — this) + 사람은 (sarameun — person + topic) + 누구예요 (nuguyeyo — who?). Together: 'Who is this person?'",
+          "trRu": "и сарамын нугуйейо?",
+          "trEn": "i sarameun nuguyeyo?"
+        },
+        {
+          "id": "2-2-2",
+          "promptRu": "Это мой друг.",
+          "promptEn": "This is my friend.",
+          "bricks": [
+            {
+              "id": "u2b32",
+              "text": "이",
+              "trRu": "и",
+              "trEn": "i",
+              "mRu": "этот",
+              "mEn": "this"
+            },
+            {
+              "id": "u2b33",
+              "text": "사람은",
+              "trRu": "сарамын",
+              "trEn": "sarameun",
+              "mRu": "человек (тема)",
+              "mEn": "person (topic)"
+            },
+            {
+              "id": "u2b34",
+              "text": "제",
+              "trRu": "че",
+              "trEn": "je",
+              "mRu": "мой",
+              "mEn": "my"
+            },
+            {
+              "id": "u2b35",
+              "text": "친구예요",
+              "trRu": "чхингуйейо",
+              "trEn": "chinguyeyo",
+              "mRu": "друг + является",
+              "mEn": "friend + is"
+            },
+            {
+              "id": "u2b36",
+              "text": "학생",
+              "trRu": "хаксэн",
+              "trEn": "haksaeng",
+              "mRu": "студент",
+              "mEn": "student"
+            },
+            {
+              "id": "u2b37",
+              "text": "입니다",
+              "trRu": "имнида",
+              "trEn": "imnida",
+              "mRu": "является",
+              "mEn": "is"
+            },
+            {
+              "id": "u2b38",
+              "text": "누구예요",
+              "trRu": "нугуйейо",
+              "trEn": "nuguyeyo",
+              "mRu": "кто?",
+              "mEn": "who?"
+            }
+          ],
+          "correctOrder": [
+            "u2b32",
+            "u2b33",
+            "u2b34",
+            "u2b35"
+          ],
+          "explanationRu": "제 (че) = мой, 친구 (чхингу) = друг. 친구 кончается на гласную → 예요. Вместе: 제 친구예요 = «(это) мой друг».",
+          "explanationEn": "제 (je) = my, 친구 (chingu) = friend. 친구 ends in vowel → 예요. Together: 제 친구예요 = '(this is) my friend'.",
+          "trRu": "и сарамын че чхингуйейо",
+          "trEn": "i sarameun je chinguyeyo"
+        },
+        {
+          "id": "2-2-3",
+          "promptRu": "Это мой учитель.",
+          "promptEn": "This is my teacher.",
+          "bricks": [
+            {
+              "id": "u2b39",
+              "text": "이",
+              "trRu": "и",
+              "trEn": "i",
+              "mRu": "этот",
+              "mEn": "this"
+            },
+            {
+              "id": "u2b40",
+              "text": "사람은",
+              "trRu": "сарамын",
+              "trEn": "sarameun",
+              "mRu": "человек (тема)",
+              "mEn": "person (topic)"
+            },
+            {
+              "id": "u2b41",
+              "text": "제",
+              "trRu": "че",
+              "trEn": "je",
+              "mRu": "мой",
+              "mEn": "my"
+            },
+            {
+              "id": "u2b42",
+              "text": "선생님이에요",
+              "trRu": "сонсэннимиейо",
+              "trEn": "seonsaengnimieyo",
+              "mRu": "учитель + является",
+              "mEn": "teacher + is"
+            },
+            {
+              "id": "u2b43",
+              "text": "친구예요",
+              "trRu": "чхингуйейо",
+              "trEn": "chinguyeyo",
+              "mRu": "друг",
+              "mEn": "friend"
+            },
+            {
+              "id": "u2b44",
+              "text": "학생",
+              "trRu": "хаксэн",
+              "trEn": "haksaeng",
+              "mRu": "студент",
+              "mEn": "student"
+            },
+            {
+              "id": "u2b45",
+              "text": "누구",
+              "trRu": "нугу",
+              "trEn": "nugu",
+              "mRu": "кто",
+              "mEn": "who"
+            }
+          ],
+          "correctOrder": [
+            "u2b39",
+            "u2b40",
+            "u2b41",
+            "u2b42"
+          ],
+          "explanationRu": "선생님 (сонсэнним — учитель) кончается на согласную ㅁ → 이에요 → 선생님이에요. Сравните: 친구예요 (после гласной), 선생님이에요 (после согласной).",
+          "explanationEn": "선생님 (seonsaengnim — teacher) ends in consonant ㅁ → 이에요 → 선생님이에요. Compare: 친구예요 (after vowel), 선생님이에요 (after consonant).",
+          "trRu": "и сарамын че сонсэннимиейо",
+          "trEn": "i sarameun je seonsaengnimieyo"
+        },
+        {
+          "id": "2-2-4",
+          "promptRu": "Я — друг Мины.",
+          "promptEn": "I am Mina's friend.",
+          "bricks": [
+            {
+              "id": "u2b46",
+              "text": "저는",
+              "trRu": "чонын",
+              "trEn": "jeoneun",
+              "mRu": "я (тема)",
+              "mEn": "I (topic)"
+            },
+            {
+              "id": "u2b47",
+              "text": "미나",
+              "trRu": "мина",
+              "trEn": "mina",
+              "mRu": "Мина",
+              "mEn": "Mina"
+            },
+            {
+              "id": "u2b48",
+              "text": "친구예요",
+              "trRu": "чхингуйейо",
+              "trEn": "chinguyeyo",
+              "mRu": "друг + является",
+              "mEn": "friend + is"
+            },
+            {
+              "id": "u2b49",
+              "text": "누구예요",
+              "trRu": "нугуйейо",
+              "trEn": "nuguyeyo",
+              "mRu": "кто?",
+              "mEn": "who?"
+            },
+            {
+              "id": "u2b50",
+              "text": "이것은",
+              "trRu": "игосын",
+              "trEn": "igoseun",
+              "mRu": "это",
+              "mEn": "this"
+            },
+            {
+              "id": "u2b51",
+              "text": "선생님이에요",
+              "trRu": "сонсэннимиейо",
+              "trEn": "seonsaengnimieyo",
+              "mRu": "учитель",
+              "mEn": "teacher"
+            }
+          ],
+          "correctOrder": [
+            "u2b46",
+            "u2b47",
+            "u2b48"
+          ],
+          "explanationRu": "미나 친구 = друг Мины. В корейском просто ставим имя перед «друг» без всяких предлогов. 저는 미나 친구예요 = «Я — друг Мины».",
+          "explanationEn": "미나 친구 = Mina's friend. In Korean just put the name before 'friend' — no prepositions needed. 저는 미나 친구예요 = 'I am Mina's friend'.",
+          "trRu": "чонын мина чхингуйейо",
+          "trEn": "jeoneun mina chinguyeyo"
+        }
+      ]
+    },
+    {
+      "id": "2-3",
+      "unit": 2,
+      "order": 3,
+      "titleRu": "Да / Нет",
+      "titleEn": "Yes / No",
+      "descriptionRu": "Отвечаем на вопросы: да/нет",
+      "descriptionEn": "Answer questions: yes/no",
+      "ruleRu": "네 = да, 아니요 = нет",
+      "ruleEn": "네 = yes, 아니요 = no",
+      "ruleDetailRu": "Чтобы ответить на вопрос, нужно два слова:\n• 네 (нэ) — «да»\n• 아니요 (аниё) — «нет»\n\nКак отвечать «да»:\n  네, [утверждение]. → 네, 학생이에요. (нэ, хаксэниейо.) = «Да, (я) студент.»\n\nКак отвечать «нет»:\n  아니요, [отрицание]. → 아니요, 학생이 아니에요. (аниё, хаксэни аниейо.) = «Нет, (я) не студент.»\n\nНовое слово для отрицания:\n• 아니에요 (аниейо) — «не является» (разговорная форма, вместо 아닙니다)\n\nПеред 아니에요 ставим частицу 이/가 — точно так же, как с 아닙니다:\n  - После согласной → 이: 책이 아니에요 (чэги аниейо)\n  - После гласной → 가: 커피가 아니에요 (кхопхига аниейо)",
+      "ruleDetailEn": "To answer questions, you need two words:\n• 네 (ne) — \"yes\"\n• 아니요 (aniyo) — \"no\"\n\n\"Yes\" answers:\n  네, [statement]. → 네, 학생이에요. (ne, haksaengieyo.) = \"Yes, (I'm a) student.\"\n\n\"No\" answers:\n  아니요, [negation]. → 아니요, 학생이 아니에요. (aniyo, haksaengi anieyo.) = \"No, (I'm) not a student.\"\n\nNew negation word:\n• 아니에요 (anieyo) — \"is not\" (casual form, instead of 아닙니다)\n\nBefore 아니에요, add particle 이/가 — same rule as with 아닙니다:\n  - After consonant → 이: 책이 아니에요\n  - After vowel → 가: 커피가 아니에요",
+      "exercises": [
+        {
+          "id": "2-3-1",
+          "promptRu": "Да, я студент.",
+          "promptEn": "Yes, I am a student.",
+          "bricks": [
+            {
+              "id": "u2b52",
+              "text": "네",
+              "trRu": "нэ",
+              "trEn": "ne",
+              "mRu": "да",
+              "mEn": "yes"
+            },
+            {
+              "id": "u2b53",
+              "text": "저는",
+              "trRu": "чонын",
+              "trEn": "jeoneun",
+              "mRu": "я (тема)",
+              "mEn": "I (topic)"
+            },
+            {
+              "id": "u2b54",
+              "text": "학생이에요",
+              "trRu": "хаксэниейо",
+              "trEn": "haksaengieyo",
+              "mRu": "студент + является",
+              "mEn": "student + is"
+            },
+            {
+              "id": "u2b55",
+              "text": "아니요",
+              "trRu": "аниё",
+              "trEn": "aniyo",
+              "mRu": "нет",
+              "mEn": "no"
+            },
+            {
+              "id": "u2b56",
+              "text": "아니에요",
+              "trRu": "аниейо",
+              "trEn": "anieyo",
+              "mRu": "не является",
+              "mEn": "is not"
+            },
+            {
+              "id": "u2b57",
+              "text": "선생님",
+              "trRu": "сонсэнним",
+              "trEn": "seonsaengnim",
+              "mRu": "учитель",
+              "mEn": "teacher"
+            }
+          ],
+          "correctOrder": [
+            "u2b52",
+            "u2b53",
+            "u2b54"
+          ],
+          "explanationRu": "네 (нэ) = да. Потом обычное предложение: 저는 학생이에요. 학생 кончается на согласную → 이에요.",
+          "explanationEn": "네 (ne) = yes. Then a normal sentence: 저는 학생이에요. 학생 ends in consonant → 이에요.",
+          "trRu": "нэ, чонын хаксэниейо",
+          "trEn": "ne, jeoneun haksaengieyo"
+        },
+        {
+          "id": "2-3-2",
+          "promptRu": "Нет, я не студент.",
+          "promptEn": "No, I am not a student.",
+          "bricks": [
+            {
+              "id": "u2b58",
+              "text": "아니요",
+              "trRu": "аниё",
+              "trEn": "aniyo",
+              "mRu": "нет",
+              "mEn": "no"
+            },
+            {
+              "id": "u2b59",
+              "text": "저는",
+              "trRu": "чонын",
+              "trEn": "jeoneun",
+              "mRu": "я (тема)",
+              "mEn": "I (topic)"
+            },
+            {
+              "id": "u2b60",
+              "text": "학생이",
+              "trRu": "хаксэни",
+              "trEn": "haksaengi",
+              "mRu": "студент + частица",
+              "mEn": "student + particle"
+            },
+            {
+              "id": "u2b61",
+              "text": "아니에요",
+              "trRu": "аниейо",
+              "trEn": "anieyo",
+              "mRu": "не является",
+              "mEn": "is not"
+            },
+            {
+              "id": "u2b62",
+              "text": "네",
+              "trRu": "нэ",
+              "trEn": "ne",
+              "mRu": "да",
+              "mEn": "yes"
+            },
+            {
+              "id": "u2b63",
+              "text": "이에요",
+              "trRu": "иейо",
+              "trEn": "ieyo",
+              "mRu": "является",
+              "mEn": "is"
+            },
+            {
+              "id": "u2b64",
+              "text": "입니다",
+              "trRu": "имнида",
+              "trEn": "imnida",
+              "mRu": "является",
+              "mEn": "is"
+            }
+          ],
+          "correctOrder": [
+            "u2b58",
+            "u2b59",
+            "u2b60",
+            "u2b61"
+          ],
+          "explanationRu": "아니요 (аниё) = нет. Затем отрицание: 학생이 аниейо (не студент). 학생 + 이 (после согласной) + 아니에요.",
+          "explanationEn": "아니요 (aniyo) = no. Then negation: 학생이 anieyo (not a student). 학생 + 이 (after consonant) + 아니에요.",
+          "trRu": "аниё, чонын хаксэни аниейо",
+          "trEn": "aniyo, jeoneun haksaengi anieyo"
+        },
+        {
+          "id": "2-3-3",
+          "promptRu": "Да, это книга.",
+          "promptEn": "Yes, this is a book.",
+          "bricks": [
+            {
+              "id": "u2b65",
+              "text": "네",
+              "trRu": "нэ",
+              "trEn": "ne",
+              "mRu": "да",
+              "mEn": "yes"
+            },
+            {
+              "id": "u2b66",
+              "text": "이것은",
+              "trRu": "игосын",
+              "trEn": "igoseun",
+              "mRu": "это (тема)",
+              "mEn": "this (topic)"
+            },
+            {
+              "id": "u2b67",
+              "text": "책이에요",
+              "trRu": "чэгиейо",
+              "trEn": "chaegieyo",
+              "mRu": "книга + является",
+              "mEn": "book + is"
+            },
+            {
+              "id": "u2b68",
+              "text": "물",
+              "trRu": "муль",
+              "trEn": "mul",
+              "mRu": "вода",
+              "mEn": "water"
+            },
+            {
+              "id": "u2b69",
+              "text": "아니요",
+              "trRu": "аниё",
+              "trEn": "aniyo",
+              "mRu": "нет",
+              "mEn": "no"
+            },
+            {
+              "id": "u2b70",
+              "text": "아니에요",
+              "trRu": "аниейо",
+              "trEn": "anieyo",
+              "mRu": "не является",
+              "mEn": "is not"
+            }
+          ],
+          "correctOrder": [
+            "u2b65",
+            "u2b66",
+            "u2b67"
+          ],
+          "explanationRu": "네 + обычное предложение: 이것은 책이에요. Просто добавляем «да» в начало!",
+          "explanationEn": "네 + normal sentence: 이것은 책이에요. Just add 'yes' at the beginning!",
+          "trRu": "нэ, игосын чэгиейо",
+          "trEn": "ne, igoseun chaegieyo"
+        },
+        {
+          "id": "2-3-4",
+          "promptRu": "Нет, это не кофе.",
+          "promptEn": "No, this is not coffee.",
+          "bricks": [
+            {
+              "id": "u2b71",
+              "text": "아니요",
+              "trRu": "аниё",
+              "trEn": "aniyo",
+              "mRu": "нет",
+              "mEn": "no"
+            },
+            {
+              "id": "u2b72",
+              "text": "이것은",
+              "trRu": "игосын",
+              "trEn": "igoseun",
+              "mRu": "это (тема)",
+              "mEn": "this (topic)"
+            },
+            {
+              "id": "u2b73",
+              "text": "커피가",
+              "trRu": "кхопхига",
+              "trEn": "keopi-ga",
+              "mRu": "кофе + частица",
+              "mEn": "coffee + particle"
+            },
+            {
+              "id": "u2b74",
+              "text": "아니에요",
+              "trRu": "аниейо",
+              "trEn": "anieyo",
+              "mRu": "не является",
+              "mEn": "is not"
+            },
+            {
+              "id": "u2b75",
+              "text": "이에요",
+              "trRu": "иейо",
+              "trEn": "ieyo",
+              "mRu": "является",
+              "mEn": "is"
+            },
+            {
+              "id": "u2b76",
+              "text": "물",
+              "trRu": "муль",
+              "trEn": "mul",
+              "mRu": "вода",
+              "mEn": "water"
+            },
+            {
+              "id": "u2b77",
+              "text": "네",
+              "trRu": "нэ",
+              "trEn": "ne",
+              "mRu": "да",
+              "mEn": "yes"
+            }
+          ],
+          "correctOrder": [
+            "u2b71",
+            "u2b72",
+            "u2b73",
+            "u2b74"
+          ],
+          "explanationRu": "커피 (кхопхи — кофе) кончается на гласную → 가 → 커피가. Потом 아니에요 (не является). Итого: 아니요, 이것은 커피가 아니에요.",
+          "explanationEn": "커피 (keopi — coffee) ends in vowel → 가 → 커피가. Then 아니에요 (is not). Result: 아니요, 이것은 커피가 아니에요.",
+          "trRu": "аниё, игосын кхопхига аниейо",
+          "trEn": "aniyo, igoseun keopi-ga anieyo"
+        }
+      ]
+    },
+    {
+      "id": "2-4",
+      "unit": 2,
+      "order": 4,
+      "titleRu": "Повторение: Блок 2",
+      "titleEn": "Review: Unit 2",
+      "descriptionRu": "Повторяем вопросы и ответы",
+      "descriptionEn": "Review questions and answers",
+      "ruleRu": "뭐예요? (что?), 누구예요? (кто?), 네 (да), 아니요 (нет)",
+      "ruleEn": "뭐예요? (what?), 누구예요? (who?), 네 (yes), 아니요 (no)",
+      "ruleDetailRu": "Вспоминаем блок 2:\n\n1. Спросить «что?»: 이것은 뭐예요? (игосын мвойейо?)\n2. Спросить «кто?»: 이 사람은 누구예요? (и сарамын нугуйейо?)\n3. Ответить «да»: 네, ... (нэ, ...)\n4. Ответить «нет»: 아니요, ... 아니에요 (аниё, ... аниейо)\n\nРазговорная форма «является»:\n  - После гласной → 예요: 커피예요, 친구예요\n  - После согласной → 이에요: 책이에요, 선생님이에요",
+      "ruleDetailEn": "Review Unit 2:\n\n1. Ask \"what?\": 이것은 뭐예요?\n2. Ask \"who?\": 이 사람은 누구예요?\n3. Answer \"yes\": 네, ...\n4. Answer \"no\": 아니요, ... 아니에요\n\nCasual polite \"is\":\n  - After vowel → 예요: 커피예요, 친구예요\n  - After consonant → 이에요: 책이에요, 선생님이에요",
+      "exercises": [
+        {
+          "id": "2-4-1",
+          "promptRu": "Это что?",
+          "promptEn": "What is this?",
+          "bricks": [
+            {
+              "id": "u2b78",
+              "text": "이것은",
+              "trRu": "игосын",
+              "trEn": "igoseun",
+              "mRu": "это (тема)",
+              "mEn": "this (topic)"
+            },
+            {
+              "id": "u2b79",
+              "text": "뭐예요",
+              "trRu": "мвойейо",
+              "trEn": "mwoyeyo",
+              "mRu": "что?",
+              "mEn": "what?"
+            },
+            {
+              "id": "u2b80",
+              "text": "누구예요",
+              "trRu": "нугуйейо",
+              "trEn": "nuguyeyo",
+              "mRu": "кто?",
+              "mEn": "who?"
+            },
+            {
+              "id": "u2b81",
+              "text": "입니다",
+              "trRu": "имнида",
+              "trEn": "imnida",
+              "mRu": "является",
+              "mEn": "is"
+            },
+            {
+              "id": "u2b82",
+              "text": "아니요",
+              "trRu": "аниё",
+              "trEn": "aniyo",
+              "mRu": "нет",
+              "mEn": "no"
+            }
+          ],
+          "correctOrder": [
+            "u2b78",
+            "u2b79"
+          ],
+          "explanationRu": "Простой вопрос: 이것은 + 뭐예요?",
+          "explanationEn": "Simple question: 이것은 + 뭐예요?",
+          "trRu": "игосын мвойейо?",
+          "trEn": "igoseun mwoyeyo?"
+        },
+        {
+          "id": "2-4-2",
+          "promptRu": "Да, это мой друг.",
+          "promptEn": "Yes, this is my friend.",
+          "bricks": [
+            {
+              "id": "u2b83",
+              "text": "네",
+              "trRu": "нэ",
+              "trEn": "ne",
+              "mRu": "да",
+              "mEn": "yes"
+            },
+            {
+              "id": "u2b84",
+              "text": "제",
+              "trRu": "че",
+              "trEn": "je",
+              "mRu": "мой",
+              "mEn": "my"
+            },
+            {
+              "id": "u2b85",
+              "text": "친구예요",
+              "trRu": "чхингуйейо",
+              "trEn": "chinguyeyo",
+              "mRu": "друг + является",
+              "mEn": "friend + is"
+            },
+            {
+              "id": "u2b86",
+              "text": "뭐예요",
+              "trRu": "мвойейо",
+              "trEn": "mwoyeyo",
+              "mRu": "что?",
+              "mEn": "what?"
+            },
+            {
+              "id": "u2b87",
+              "text": "학생이에요",
+              "trRu": "хаксэниейо",
+              "trEn": "haksaengieyo",
+              "mRu": "студент",
+              "mEn": "student"
+            },
+            {
+              "id": "u2b88",
+              "text": "아니요",
+              "trRu": "аниё",
+              "trEn": "aniyo",
+              "mRu": "нет",
+              "mEn": "no"
+            }
+          ],
+          "correctOrder": [
+            "u2b83",
+            "u2b84",
+            "u2b85"
+          ],
+          "explanationRu": "네 + 제 친구예요. 친구 кончается на гласную → 예요.",
+          "explanationEn": "네 + 제 친구예요. 친구 ends in vowel → 예요.",
+          "trRu": "нэ, че чхингуйейо",
+          "trEn": "ne, je chinguyeyo"
+        },
+        {
+          "id": "2-4-3",
+          "promptRu": "Нет, это не вода.",
+          "promptEn": "No, this is not water.",
+          "bricks": [
+            {
+              "id": "u2b89",
+              "text": "아니요",
+              "trRu": "аниё",
+              "trEn": "aniyo",
+              "mRu": "нет",
+              "mEn": "no"
+            },
+            {
+              "id": "u2b90",
+              "text": "이것은",
+              "trRu": "игосын",
+              "trEn": "igoseun",
+              "mRu": "это (тема)",
+              "mEn": "this (topic)"
+            },
+            {
+              "id": "u2b91",
+              "text": "물이",
+              "trRu": "мури",
+              "trEn": "muri",
+              "mRu": "вода + частица",
+              "mEn": "water + particle"
+            },
+            {
+              "id": "u2b92",
+              "text": "아니에요",
+              "trRu": "аниейо",
+              "trEn": "anieyo",
+              "mRu": "не является",
+              "mEn": "is not"
+            },
+            {
+              "id": "u2b93",
+              "text": "예요",
+              "trRu": "йейо",
+              "trEn": "yeyo",
+              "mRu": "является",
+              "mEn": "is"
+            },
+            {
+              "id": "u2b94",
+              "text": "네",
+              "trRu": "нэ",
+              "trEn": "ne",
+              "mRu": "да",
+              "mEn": "yes"
+            },
+            {
+              "id": "u2b95",
+              "text": "커피가",
+              "trRu": "кхопхига",
+              "trEn": "keopi-ga",
+              "mRu": "кофе",
+              "mEn": "coffee"
+            }
+          ],
+          "correctOrder": [
+            "u2b89",
+            "u2b90",
+            "u2b91",
+            "u2b92"
+          ],
+          "explanationRu": "아니요 + 이것은 + 물이 (после согласной ㄹ → 이) + 아니에요.",
+          "explanationEn": "아니요 + 이것은 + 물이 (after consonant ㄹ → 이) + 아니에요.",
+          "trRu": "аниё, игосын мури аниейо",
+          "trEn": "aniyo, igoseun muri anieyo"
+        },
+        {
+          "id": "2-4-4",
+          "promptRu": "Этот человек — кто?",
+          "promptEn": "Who is this person?",
+          "bricks": [
+            {
+              "id": "u2b96",
+              "text": "이",
+              "trRu": "и",
+              "trEn": "i",
+              "mRu": "этот",
+              "mEn": "this"
+            },
+            {
+              "id": "u2b97",
+              "text": "사람은",
+              "trRu": "сарамын",
+              "trEn": "sarameun",
+              "mRu": "человек (тема)",
+              "mEn": "person (topic)"
+            },
+            {
+              "id": "u2b98",
+              "text": "누구예요",
+              "trRu": "нугуйейо",
+              "trEn": "nuguyeyo",
+              "mRu": "кто?",
+              "mEn": "who?"
+            },
+            {
+              "id": "u2b99",
+              "text": "뭐예요",
+              "trRu": "мвойейо",
+              "trEn": "mwoyeyo",
+              "mRu": "что?",
+              "mEn": "what?"
+            },
+            {
+              "id": "u2b100",
+              "text": "이것은",
+              "trRu": "игосын",
+              "trEn": "igoseun",
+              "mRu": "это",
+              "mEn": "this"
+            },
+            {
+              "id": "u2b101",
+              "text": "아니요",
+              "trRu": "аниё",
+              "trEn": "aniyo",
+              "mRu": "нет",
+              "mEn": "no"
+            }
+          ],
+          "correctOrder": [
+            "u2b96",
+            "u2b97",
+            "u2b98"
+          ],
+          "explanationRu": "이 (этот) + 사람은 (человек, тема) + 누구예요 (кто?).",
+          "explanationEn": "이 (this) + 사람은 (person, topic) + 누구예요 (who?).",
+          "trRu": "и сарамын нугуйейо?",
+          "trEn": "i sarameun nuguyeyo?"
+        }
+      ]
+    }
+  ]
+}

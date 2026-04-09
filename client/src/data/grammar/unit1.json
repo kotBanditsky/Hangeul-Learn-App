@@ -1,0 +1,1303 @@
+{
+  "id": 1,
+  "titleRu": "Я — это...",
+  "titleEn": "I am...",
+  "descriptionRu": "Учимся представляться и называть предметы",
+  "descriptionEn": "Learn to introduce yourself and name things",
+  "lessons": [
+    {
+      "id": "1-1",
+      "unit": 1,
+      "order": 1,
+      "titleRu": "Я — [имя]",
+      "titleEn": "I am [name]",
+      "descriptionRu": "Как представиться по-корейски",
+      "descriptionEn": "How to introduce yourself in Korean",
+      "ruleRu": "저는 [имя] 입니다 = \"Я — [имя]\"",
+      "ruleEn": "저는 [name] 입니다 = \"I am [name]\"",
+      "ruleDetailRu": "Чтобы сказать «Я — кто-то» по-корейски, используют формулу:\n\n저는 + [кто/что] + 입니다\n\nРазберём каждое слово:\n• 저 (чо) — «я». Это вежливая форма слова «я».\n• 는 (нын) — частица темы. Она «приклеивается» к слову перед ней и показывает, О КОМ мы говорим. 저 + 는 = 저는 (чонын) — «я» (тема разговора).\n• 입니다 (имнида) — «есть / являюсь». Это очень вежливая концовка. Всегда стоит В КОНЦЕ предложения.\n\nГлавное правило: в корейском языке глагол ВСЕГДА стоит в конце! Это не как в русском. Сравните:\n  Русский: Я — Мина.\n  Корейский: Я-тема Мина являюсь. → 저는 미나 입니다.\n\nЗапомните порядок: КТО + О ЧЁМ + ГЛАГОЛ В КОНЦЕ.",
+      "ruleDetailEn": "To say \"I am someone\" in Korean, use:\n\n저는 + [who/what] + 입니다\n\nLet's break it down:\n• 저 (jeo) — \"I\". This is the polite form of \"I\".\n• 는 (neun) — topic particle. It attaches to the word before it and marks WHAT we're talking about. 저 + 는 = 저는 (jeoneun) — \"I\" (as the topic).\n• 입니다 (imnida) — \"am / is\". Very polite ending. ALWAYS goes at the END of the sentence.\n\nKey rule: in Korean, the verb ALWAYS goes at the end! Compare:\n  English: I am Mina.\n  Korean: I-topic Mina am. → 저는 미나 입니다.\n\nRemember the order: WHO + WHAT + VERB AT THE END.",
+      "exercises": [
+        {
+          "id": "1-1-1",
+          "promptRu": "Я — Мина.",
+          "promptEn": "I am Mina.",
+          "bricks": [
+            {
+              "id": "u1b1",
+              "text": "저는",
+              "trRu": "чонын",
+              "trEn": "jeoneun",
+              "mRu": "я (тема)",
+              "mEn": "I (topic)"
+            },
+            {
+              "id": "u1b2",
+              "text": "미나",
+              "trRu": "мина",
+              "trEn": "mina",
+              "mRu": "Мина (имя)",
+              "mEn": "Mina (name)"
+            },
+            {
+              "id": "u1b3",
+              "text": "입니다",
+              "trRu": "имнида",
+              "trEn": "imnida",
+              "mRu": "являюсь",
+              "mEn": "am"
+            },
+            {
+              "id": "u1b4",
+              "text": "이것은",
+              "trRu": "игосын",
+              "trEn": "igoseun",
+              "mRu": "это (тема)",
+              "mEn": "this (topic)"
+            },
+            {
+              "id": "u1b5",
+              "text": "가",
+              "trRu": "ка",
+              "trEn": "ga",
+              "mRu": "частица",
+              "mEn": "particle"
+            },
+            {
+              "id": "u1b6",
+              "text": "아닙니다",
+              "trRu": "анимнида",
+              "trEn": "animnida",
+              "mRu": "не является",
+              "mEn": "is not"
+            }
+          ],
+          "correctOrder": [
+            "u1b1",
+            "u1b2",
+            "u1b3"
+          ],
+          "explanationRu": "저는 (чонын — я) + 미나 (мина — имя Мина) + 입니다 (имнида — являюсь). Мы берём «я» (저), прикрепляем частицу темы (는), потом имя, и в конце — глагол «являюсь».",
+          "explanationEn": "저는 (jeoneun — I) + 미나 (mina — name Mina) + 입니다 (imnida — am). We take 'I' (저), attach the topic particle (는), then the name, and at the end — the verb 'am'.",
+          "trRu": "чонын мина имнида",
+          "trEn": "jeoneun mina imnida"
+        },
+        {
+          "id": "1-1-2",
+          "promptRu": "Я — студент.",
+          "promptEn": "I am a student.",
+          "bricks": [
+            {
+              "id": "u1b7",
+              "text": "저는",
+              "trRu": "чонын",
+              "trEn": "jeoneun",
+              "mRu": "я (тема)",
+              "mEn": "I (topic)"
+            },
+            {
+              "id": "u1b8",
+              "text": "학생",
+              "trRu": "хаксэн",
+              "trEn": "haksaeng",
+              "mRu": "студент",
+              "mEn": "student"
+            },
+            {
+              "id": "u1b9",
+              "text": "입니다",
+              "trRu": "имнида",
+              "trEn": "imnida",
+              "mRu": "являюсь",
+              "mEn": "am"
+            },
+            {
+              "id": "u1b10",
+              "text": "선생님",
+              "trRu": "сонсэнним",
+              "trEn": "seonsaengnim",
+              "mRu": "учитель",
+              "mEn": "teacher"
+            },
+            {
+              "id": "u1b11",
+              "text": "이에요",
+              "trRu": "иейо",
+              "trEn": "ieyo",
+              "mRu": "является",
+              "mEn": "is"
+            },
+            {
+              "id": "u1b12",
+              "text": "은",
+              "trRu": "ын",
+              "trEn": "eun",
+              "mRu": "частица темы",
+              "mEn": "topic particle"
+            }
+          ],
+          "correctOrder": [
+            "u1b7",
+            "u1b8",
+            "u1b9"
+          ],
+          "explanationRu": "학생 (хаксэн) = студент. Ставим в формулу: 저는 + 학생 + 입니다. Порядок всегда одинаковый: «я» → слово → «являюсь».",
+          "explanationEn": "학생 (haksaeng) = student. Put into formula: 저는 + 학생 + 입니다. The order is always the same: 'I' → word → 'am'.",
+          "trRu": "чонын хаксэн имнида",
+          "trEn": "jeoneun haksaeng imnida"
+        },
+        {
+          "id": "1-1-3",
+          "promptRu": "Я — учитель.",
+          "promptEn": "I am a teacher.",
+          "bricks": [
+            {
+              "id": "u1b13",
+              "text": "저는",
+              "trRu": "чонын",
+              "trEn": "jeoneun",
+              "mRu": "я (тема)",
+              "mEn": "I (topic)"
+            },
+            {
+              "id": "u1b14",
+              "text": "선생님",
+              "trRu": "сонсэнним",
+              "trEn": "seonsaengnim",
+              "mRu": "учитель",
+              "mEn": "teacher"
+            },
+            {
+              "id": "u1b15",
+              "text": "입니다",
+              "trRu": "имнида",
+              "trEn": "imnida",
+              "mRu": "являюсь",
+              "mEn": "am"
+            },
+            {
+              "id": "u1b16",
+              "text": "가",
+              "trRu": "ка",
+              "trEn": "ga",
+              "mRu": "частица",
+              "mEn": "particle"
+            },
+            {
+              "id": "u1b17",
+              "text": "이것은",
+              "trRu": "игосын",
+              "trEn": "igoseun",
+              "mRu": "это",
+              "mEn": "this"
+            },
+            {
+              "id": "u1b18",
+              "text": "학생",
+              "trRu": "хаксэн",
+              "trEn": "haksaeng",
+              "mRu": "студент",
+              "mEn": "student"
+            }
+          ],
+          "correctOrder": [
+            "u1b13",
+            "u1b14",
+            "u1b15"
+          ],
+          "explanationRu": "선생님 (сонсэнним) = учитель. Это уважительная форма — 님 на конце означает уважение. Формула та же: 저는 + 선생님 + 입니다.",
+          "explanationEn": "선생님 (seonsaengnim) = teacher. This is a respectful form — 님 at the end shows respect. Same formula: 저는 + 선생님 + 입니다.",
+          "trRu": "чонын сонсэнним имнида",
+          "trEn": "jeoneun seonsaengnim imnida"
+        },
+        {
+          "id": "1-1-4",
+          "promptRu": "Я — врач.",
+          "promptEn": "I am a doctor.",
+          "bricks": [
+            {
+              "id": "u1b19",
+              "text": "저는",
+              "trRu": "чонын",
+              "trEn": "jeoneun",
+              "mRu": "я (тема)",
+              "mEn": "I (topic)"
+            },
+            {
+              "id": "u1b20",
+              "text": "의사",
+              "trRu": "ыйса",
+              "trEn": "uisa",
+              "mRu": "врач",
+              "mEn": "doctor"
+            },
+            {
+              "id": "u1b21",
+              "text": "입니다",
+              "trRu": "имнида",
+              "trEn": "imnida",
+              "mRu": "являюсь",
+              "mEn": "am"
+            },
+            {
+              "id": "u1b22",
+              "text": "아닙니다",
+              "trRu": "анимнида",
+              "trEn": "animnida",
+              "mRu": "не является",
+              "mEn": "is not"
+            },
+            {
+              "id": "u1b23",
+              "text": "는",
+              "trRu": "нын",
+              "trEn": "neun",
+              "mRu": "частица",
+              "mEn": "particle"
+            },
+            {
+              "id": "u1b24",
+              "text": "학생",
+              "trRu": "хаксэн",
+              "trEn": "haksaeng",
+              "mRu": "студент",
+              "mEn": "student"
+            }
+          ],
+          "correctOrder": [
+            "u1b19",
+            "u1b20",
+            "u1b21"
+          ],
+          "explanationRu": "의사 (ыйса) = врач. Просто подставляем новое слово в ту же формулу: 저는 + 의사 + 입니다. Легко!",
+          "explanationEn": "의사 (uisa) = doctor. Just put the new word into the same formula: 저는 + 의사 + 입니다. Easy!",
+          "trRu": "чонын ыйса имнида",
+          "trEn": "jeoneun uisa imnida"
+        },
+        {
+          "id": "1-1-5",
+          "promptRu": "Я — кореец.",
+          "promptEn": "I am Korean.",
+          "bricks": [
+            {
+              "id": "u1b25",
+              "text": "저는",
+              "trRu": "чонын",
+              "trEn": "jeoneun",
+              "mRu": "я (тема)",
+              "mEn": "I (topic)"
+            },
+            {
+              "id": "u1b26",
+              "text": "한국",
+              "trRu": "хангук",
+              "trEn": "hanguk",
+              "mRu": "Корея",
+              "mEn": "Korea"
+            },
+            {
+              "id": "u1b27",
+              "text": "사람",
+              "trRu": "сарам",
+              "trEn": "saram",
+              "mRu": "человек",
+              "mEn": "person"
+            },
+            {
+              "id": "u1b28",
+              "text": "입니다",
+              "trRu": "имнида",
+              "trEn": "imnida",
+              "mRu": "являюсь",
+              "mEn": "am"
+            },
+            {
+              "id": "u1b29",
+              "text": "일본",
+              "trRu": "ильбон",
+              "trEn": "ilbon",
+              "mRu": "Япония",
+              "mEn": "Japan"
+            },
+            {
+              "id": "u1b30",
+              "text": "가",
+              "trRu": "ка",
+              "trEn": "ga",
+              "mRu": "частица",
+              "mEn": "particle"
+            },
+            {
+              "id": "u1b31",
+              "text": "이에요",
+              "trRu": "иейо",
+              "trEn": "ieyo",
+              "mRu": "является",
+              "mEn": "is"
+            }
+          ],
+          "correctOrder": [
+            "u1b25",
+            "u1b26",
+            "u1b27",
+            "u1b28"
+          ],
+          "explanationRu": "한국 (хангук) = Корея, 사람 (сарам) = человек. «Кореец» по-корейски буквально «человек Кореи» — 한국 사람. Вместе: 저는 한국 사람 입니다 = «Я — человек Кореи» = «Я — кореец».",
+          "explanationEn": "한국 (hanguk) = Korea, 사람 (saram) = person. 'Korean' literally means 'Korea person' — 한국 사람. Together: 저는 한국 사람 입니다 = 'I am a Korea person' = 'I am Korean'.",
+          "trRu": "чонын хангук сарам имнида",
+          "trEn": "jeoneun hanguk saram imnida"
+        }
+      ]
+    },
+    {
+      "id": "1-2",
+      "unit": 1,
+      "order": 2,
+      "titleRu": "Это — [предмет]",
+      "titleEn": "This is [thing]",
+      "descriptionRu": "Как назвать предмет",
+      "descriptionEn": "How to name things",
+      "ruleRu": "이것은 [предмет] 입니다 = \"Это — [предмет]\"",
+      "ruleEn": "이것은 [thing] 입니다 = \"This is [thing]\"",
+      "ruleDetailRu": "Чтобы сказать «Это — что-то», используем:\n\n이것은 + [предмет] + 입니다\n\nНовые слова:\n• 이것 (игот) — «это / эта вещь». 이 = этот, 것 = вещь.\n• 은 (ын) — та же частица темы, что и 는, но используется после СОГЛАСНОЙ. Последняя буква в 이것 — это ㅅ (согласная), поэтому пишем 은.\n\nПравило частицы темы:\n  - После гласной → 는 (нын). Пример: 저 + 는 → 저는\n  - После согласной → 은 (ын). Пример: 이것 + 은 → 이것은\n\nВсё остальное работает точно так же: тема → предмет → 입니다.\n\nПример: 이것은 책 입니다 (игосын чэк имнида) = «Это — книга».",
+      "ruleDetailEn": "To say \"This is something\", use:\n\n이것은 + [thing] + 입니다\n\nNew words:\n• 이것 (igeot) — \"this / this thing\". 이 = this, 것 = thing.\n• 은 (eun) — the same topic particle as 는, but used after a CONSONANT. The last letter in 이것 is ㅅ (consonant), so we write 은.\n\nTopic particle rule:\n  - After vowel → 는 (neun). Example: 저 + 는 → 저는\n  - After consonant → 은 (eun). Example: 이것 + 은 → 이것은\n\nEverything else works exactly the same: topic → thing → 입니다.\n\nExample: 이것은 책 입니다 (igoseun chaek imnida) = \"This is a book\".",
+      "exercises": [
+        {
+          "id": "1-2-1",
+          "promptRu": "Это — книга.",
+          "promptEn": "This is a book.",
+          "bricks": [
+            {
+              "id": "u1b32",
+              "text": "이것은",
+              "trRu": "игосын",
+              "trEn": "igoseun",
+              "mRu": "это (тема)",
+              "mEn": "this (topic)"
+            },
+            {
+              "id": "u1b33",
+              "text": "책",
+              "trRu": "чэк",
+              "trEn": "chaek",
+              "mRu": "книга",
+              "mEn": "book"
+            },
+            {
+              "id": "u1b34",
+              "text": "입니다",
+              "trRu": "имнида",
+              "trEn": "imnida",
+              "mRu": "является",
+              "mEn": "is"
+            },
+            {
+              "id": "u1b35",
+              "text": "가방",
+              "trRu": "кабан",
+              "trEn": "gabang",
+              "mRu": "сумка",
+              "mEn": "bag"
+            },
+            {
+              "id": "u1b36",
+              "text": "이에요",
+              "trRu": "иейо",
+              "trEn": "ieyo",
+              "mRu": "является",
+              "mEn": "is"
+            },
+            {
+              "id": "u1b37",
+              "text": "저는",
+              "trRu": "чонын",
+              "trEn": "jeoneun",
+              "mRu": "я",
+              "mEn": "I"
+            }
+          ],
+          "correctOrder": [
+            "u1b32",
+            "u1b33",
+            "u1b34"
+          ],
+          "explanationRu": "이것은 (игосын — это) + 책 (чэк — книга) + 입니다 (имнида — является). Просто подставляем слово «книга» в формулу.",
+          "explanationEn": "이것은 (igoseun — this) + 책 (chaek — book) + 입니다 (imnida — is). Just plug the word 'book' into the formula.",
+          "trRu": "игосын чэк имнида",
+          "trEn": "igoseun chaek imnida"
+        },
+        {
+          "id": "1-2-2",
+          "promptRu": "Это — телефон.",
+          "promptEn": "This is a phone.",
+          "bricks": [
+            {
+              "id": "u1b38",
+              "text": "이것은",
+              "trRu": "игосын",
+              "trEn": "igoseun",
+              "mRu": "это (тема)",
+              "mEn": "this (topic)"
+            },
+            {
+              "id": "u1b39",
+              "text": "전화",
+              "trRu": "чонхва",
+              "trEn": "jeonhwa",
+              "mRu": "телефон",
+              "mEn": "phone"
+            },
+            {
+              "id": "u1b40",
+              "text": "입니다",
+              "trRu": "имнида",
+              "trEn": "imnida",
+              "mRu": "является",
+              "mEn": "is"
+            },
+            {
+              "id": "u1b41",
+              "text": "컴퓨터",
+              "trRu": "кхомпхютхо",
+              "trEn": "keompyuteo",
+              "mRu": "компьютер",
+              "mEn": "computer"
+            },
+            {
+              "id": "u1b42",
+              "text": "저는",
+              "trRu": "чонын",
+              "trEn": "jeoneun",
+              "mRu": "я",
+              "mEn": "I"
+            },
+            {
+              "id": "u1b43",
+              "text": "가",
+              "trRu": "ка",
+              "trEn": "ga",
+              "mRu": "частица",
+              "mEn": "particle"
+            }
+          ],
+          "correctOrder": [
+            "u1b38",
+            "u1b39",
+            "u1b40"
+          ],
+          "explanationRu": "전화 (чонхва) = телефон. Формула: 이것은 + 전화 + 입니다.",
+          "explanationEn": "전화 (jeonhwa) = phone. Formula: 이것은 + 전화 + 입니다.",
+          "trRu": "игосын чонхва имнида",
+          "trEn": "igoseun jeonhwa imnida"
+        },
+        {
+          "id": "1-2-3",
+          "promptRu": "Это — вода.",
+          "promptEn": "This is water.",
+          "bricks": [
+            {
+              "id": "u1b44",
+              "text": "이것은",
+              "trRu": "игосын",
+              "trEn": "igoseun",
+              "mRu": "это (тема)",
+              "mEn": "this (topic)"
+            },
+            {
+              "id": "u1b45",
+              "text": "물",
+              "trRu": "муль",
+              "trEn": "mul",
+              "mRu": "вода",
+              "mEn": "water"
+            },
+            {
+              "id": "u1b46",
+              "text": "입니다",
+              "trRu": "имнида",
+              "trEn": "imnida",
+              "mRu": "является",
+              "mEn": "is"
+            },
+            {
+              "id": "u1b47",
+              "text": "아닙니다",
+              "trRu": "анимнида",
+              "trEn": "animnida",
+              "mRu": "не является",
+              "mEn": "is not"
+            },
+            {
+              "id": "u1b48",
+              "text": "밥",
+              "trRu": "пап",
+              "trEn": "bap",
+              "mRu": "рис/еда",
+              "mEn": "rice/food"
+            },
+            {
+              "id": "u1b49",
+              "text": "저는",
+              "trRu": "чонын",
+              "trEn": "jeoneun",
+              "mRu": "я",
+              "mEn": "I"
+            }
+          ],
+          "correctOrder": [
+            "u1b44",
+            "u1b45",
+            "u1b46"
+          ],
+          "explanationRu": "물 (муль) = вода. Подставляем: 이것은 + 물 + 입니다.",
+          "explanationEn": "물 (mul) = water. Plug in: 이것은 + 물 + 입니다.",
+          "trRu": "игосын муль имнида",
+          "trEn": "igoseun mul imnida"
+        },
+        {
+          "id": "1-2-4",
+          "promptRu": "Это — сумка.",
+          "promptEn": "This is a bag.",
+          "bricks": [
+            {
+              "id": "u1b50",
+              "text": "이것은",
+              "trRu": "игосын",
+              "trEn": "igoseun",
+              "mRu": "это (тема)",
+              "mEn": "this (topic)"
+            },
+            {
+              "id": "u1b51",
+              "text": "가방",
+              "trRu": "кабан",
+              "trEn": "gabang",
+              "mRu": "сумка",
+              "mEn": "bag"
+            },
+            {
+              "id": "u1b52",
+              "text": "입니다",
+              "trRu": "имнида",
+              "trEn": "imnida",
+              "mRu": "является",
+              "mEn": "is"
+            },
+            {
+              "id": "u1b53",
+              "text": "이에요",
+              "trRu": "иейо",
+              "trEn": "ieyo",
+              "mRu": "является",
+              "mEn": "is"
+            },
+            {
+              "id": "u1b54",
+              "text": "책",
+              "trRu": "чэк",
+              "trEn": "chaek",
+              "mRu": "книга",
+              "mEn": "book"
+            },
+            {
+              "id": "u1b55",
+              "text": "저는",
+              "trRu": "чонын",
+              "trEn": "jeoneun",
+              "mRu": "я",
+              "mEn": "I"
+            }
+          ],
+          "correctOrder": [
+            "u1b50",
+            "u1b51",
+            "u1b52"
+          ],
+          "explanationRu": "가방 (кабан) = сумка. Формула та же: 이것은 + 가방 + 입니다.",
+          "explanationEn": "가방 (gabang) = bag. Same formula: 이것은 + 가방 + 입니다.",
+          "trRu": "игосын кабан имнида",
+          "trEn": "igoseun gabang imnida"
+        },
+        {
+          "id": "1-2-5",
+          "promptRu": "Это — компьютер.",
+          "promptEn": "This is a computer.",
+          "bricks": [
+            {
+              "id": "u1b56",
+              "text": "이것은",
+              "trRu": "игосын",
+              "trEn": "igoseun",
+              "mRu": "это (тема)",
+              "mEn": "this (topic)"
+            },
+            {
+              "id": "u1b57",
+              "text": "컴퓨터",
+              "trRu": "кхомпхютхо",
+              "trEn": "keompyuteo",
+              "mRu": "компьютер",
+              "mEn": "computer"
+            },
+            {
+              "id": "u1b58",
+              "text": "입니다",
+              "trRu": "имнида",
+              "trEn": "imnida",
+              "mRu": "является",
+              "mEn": "is"
+            },
+            {
+              "id": "u1b59",
+              "text": "전화",
+              "trRu": "чонхва",
+              "trEn": "jeonhwa",
+              "mRu": "телефон",
+              "mEn": "phone"
+            },
+            {
+              "id": "u1b60",
+              "text": "아닙니다",
+              "trRu": "анимнида",
+              "trEn": "animnida",
+              "mRu": "не является",
+              "mEn": "is not"
+            },
+            {
+              "id": "u1b61",
+              "text": "가",
+              "trRu": "ка",
+              "trEn": "ga",
+              "mRu": "частица",
+              "mEn": "particle"
+            }
+          ],
+          "correctOrder": [
+            "u1b56",
+            "u1b57",
+            "u1b58"
+          ],
+          "explanationRu": "컴퓨터 (кхомпхютхо) = компьютер. Это заимствованное слово из английского «computer», записанное корейскими буквами!",
+          "explanationEn": "컴퓨터 (keompyuteo) = computer. This is a loanword from English 'computer', written in Korean letters!",
+          "trRu": "игосын кхомпхютхо имнида",
+          "trEn": "igoseun keompyuteo imnida"
+        }
+      ]
+    },
+    {
+      "id": "1-3",
+      "unit": 1,
+      "order": 3,
+      "titleRu": "Это не...",
+      "titleEn": "This is not...",
+      "descriptionRu": "Учимся отрицать: это не [предмет]",
+      "descriptionEn": "Learn negation: this is not [thing]",
+      "ruleRu": "X이/가 아닙니다 = \"X не является\"",
+      "ruleEn": "X이/가 아닙니다 = \"X is not\"",
+      "ruleDetailRu": "Чтобы сказать «это НЕ что-то», используем слово 아닙니다 (анимнида) — «не является».\n\nФормула отрицания:\n이것은 + [предмет]이/가 + 아닙니다\n\nНовое: перед 아닙니다 к предмету прикрепляется частица 이 или 가:\n• Если слово заканчивается на СОГЛАСНУЮ → 이 (и). Пример: 책 (чэк, «книга») → 책이\n• Если слово заканчивается на ГЛАСНУЮ → 가 (ка). Пример: 의사 (ыйса, «врач») → 의사가\n\nЭто легко запомнить: после согласной ставим 이 (и), после гласной — 가 (ка).\n\nПримеры:\n  이것은 책이 아닙니다 = «Это не книга.» (책 кончается на ㄱ — согласная → 이)\n  저는 의사가 아닙니다 = «Я не врач.» (의사 кончается на 사 — гласная → 가)",
+      "ruleDetailEn": "To say \"this is NOT something\", use 아닙니다 (animnida) — \"is not\".\n\nNegation formula:\n이것은 + [thing]이/가 + 아닙니다\n\nNew: before 아닙니다, a particle 이 or 가 attaches to the word:\n• If the word ends in a CONSONANT → 이 (i). Example: 책 (chaek, \"book\") → 책이\n• If the word ends in a VOWEL → 가 (ga). Example: 의사 (uisa, \"doctor\") → 의사가\n\nEasy to remember: after consonant → 이, after vowel → 가.\n\nExamples:\n  이것은 책이 아닙니다 = \"This is not a book.\" (책 ends in ㄱ — consonant → 이)\n  저는 의사가 아닙니다 = \"I am not a doctor.\" (의사 ends in 사 — vowel → 가)",
+      "exercises": [
+        {
+          "id": "1-3-1",
+          "promptRu": "Это не книга.",
+          "promptEn": "This is not a book.",
+          "bricks": [
+            {
+              "id": "u1b62",
+              "text": "이것은",
+              "trRu": "игосын",
+              "trEn": "igoseun",
+              "mRu": "это (тема)",
+              "mEn": "this (topic)"
+            },
+            {
+              "id": "u1b63",
+              "text": "책이",
+              "trRu": "чэги",
+              "trEn": "chaegi",
+              "mRu": "книга + частица",
+              "mEn": "book + particle"
+            },
+            {
+              "id": "u1b64",
+              "text": "아닙니다",
+              "trRu": "анимнида",
+              "trEn": "animnida",
+              "mRu": "не является",
+              "mEn": "is not"
+            },
+            {
+              "id": "u1b65",
+              "text": "물",
+              "trRu": "муль",
+              "trEn": "mul",
+              "mRu": "вода",
+              "mEn": "water"
+            },
+            {
+              "id": "u1b66",
+              "text": "저는",
+              "trRu": "чонын",
+              "trEn": "jeoneun",
+              "mRu": "я",
+              "mEn": "I"
+            },
+            {
+              "id": "u1b67",
+              "text": "입니다",
+              "trRu": "имнида",
+              "trEn": "imnida",
+              "mRu": "является",
+              "mEn": "is"
+            }
+          ],
+          "correctOrder": [
+            "u1b62",
+            "u1b63",
+            "u1b64"
+          ],
+          "explanationRu": "책 (чэк) кончается на согласную ㄱ, поэтому добавляем 이 → 책이. Потом ставим 아닙니다 (анимнида — не является). Итого: 이것은 책이 아닙니다 = «Это не книга».",
+          "explanationEn": "책 (chaek) ends in consonant ㄱ, so we add 이 → 책이. Then 아닙니다 (animnida — is not). Result: 이것은 책이 아닙니다 = 'This is not a book'.",
+          "trRu": "игосын чэги анимнида",
+          "trEn": "igoseun chaegi animnida"
+        },
+        {
+          "id": "1-3-2",
+          "promptRu": "Это не вода.",
+          "promptEn": "This is not water.",
+          "bricks": [
+            {
+              "id": "u1b68",
+              "text": "이것은",
+              "trRu": "игосын",
+              "trEn": "igoseun",
+              "mRu": "это (тема)",
+              "mEn": "this (topic)"
+            },
+            {
+              "id": "u1b69",
+              "text": "물이",
+              "trRu": "мури",
+              "trEn": "muri",
+              "mRu": "вода + частица",
+              "mEn": "water + particle"
+            },
+            {
+              "id": "u1b70",
+              "text": "아닙니다",
+              "trRu": "анимнида",
+              "trEn": "animnida",
+              "mRu": "не является",
+              "mEn": "is not"
+            },
+            {
+              "id": "u1b71",
+              "text": "가",
+              "trRu": "ка",
+              "trEn": "ga",
+              "mRu": "частица",
+              "mEn": "particle"
+            },
+            {
+              "id": "u1b72",
+              "text": "입니다",
+              "trRu": "имнида",
+              "trEn": "imnida",
+              "mRu": "является",
+              "mEn": "is"
+            },
+            {
+              "id": "u1b73",
+              "text": "책이",
+              "trRu": "чэги",
+              "trEn": "chaegi",
+              "mRu": "книга",
+              "mEn": "book"
+            }
+          ],
+          "correctOrder": [
+            "u1b68",
+            "u1b69",
+            "u1b70"
+          ],
+          "explanationRu": "물 (муль) кончается на согласную ㄹ → добавляем 이 → 물이. Формула: 이것은 + 물이 + 아닙니다.",
+          "explanationEn": "물 (mul) ends in consonant ㄹ → add 이 → 물이. Formula: 이것은 + 물이 + 아닙니다.",
+          "trRu": "игосын мури анимнида",
+          "trEn": "igoseun muri animnida"
+        },
+        {
+          "id": "1-3-3",
+          "promptRu": "Я не студент.",
+          "promptEn": "I am not a student.",
+          "bricks": [
+            {
+              "id": "u1b74",
+              "text": "저는",
+              "trRu": "чонын",
+              "trEn": "jeoneun",
+              "mRu": "я (тема)",
+              "mEn": "I (topic)"
+            },
+            {
+              "id": "u1b75",
+              "text": "학생이",
+              "trRu": "хаксэни",
+              "trEn": "haksaengi",
+              "mRu": "студент + частица",
+              "mEn": "student + particle"
+            },
+            {
+              "id": "u1b76",
+              "text": "아닙니다",
+              "trRu": "анимнида",
+              "trEn": "animnida",
+              "mRu": "не является",
+              "mEn": "is not"
+            },
+            {
+              "id": "u1b77",
+              "text": "입니다",
+              "trRu": "имнида",
+              "trEn": "imnida",
+              "mRu": "является",
+              "mEn": "is"
+            },
+            {
+              "id": "u1b78",
+              "text": "책이",
+              "trRu": "чэги",
+              "trEn": "chaegi",
+              "mRu": "книга",
+              "mEn": "book"
+            },
+            {
+              "id": "u1b79",
+              "text": "이것은",
+              "trRu": "игосын",
+              "trEn": "igoseun",
+              "mRu": "это",
+              "mEn": "this"
+            }
+          ],
+          "correctOrder": [
+            "u1b74",
+            "u1b75",
+            "u1b76"
+          ],
+          "explanationRu": "학생 (хаксэн) кончается на согласную ㅇ → добавляем 이 → 학생이. Можно отрицать не только «это», но и «я»: 저는 학생이 아닙니다.",
+          "explanationEn": "학생 (haksaeng) ends in consonant ㅇ → add 이 → 학생이. You can negate not just 'this', but also 'I': 저는 학생이 아닙니다.",
+          "trRu": "чонын хаксэни анимнида",
+          "trEn": "jeoneun haksaengi animnida"
+        },
+        {
+          "id": "1-3-4",
+          "promptRu": "Я не учитель.",
+          "promptEn": "I am not a teacher.",
+          "bricks": [
+            {
+              "id": "u1b80",
+              "text": "저는",
+              "trRu": "чонын",
+              "trEn": "jeoneun",
+              "mRu": "я (тема)",
+              "mEn": "I (topic)"
+            },
+            {
+              "id": "u1b81",
+              "text": "선생님이",
+              "trRu": "сонсэнними",
+              "trEn": "seonsaengnimi",
+              "mRu": "учитель + частица",
+              "mEn": "teacher + particle"
+            },
+            {
+              "id": "u1b82",
+              "text": "아닙니다",
+              "trRu": "анимнида",
+              "trEn": "animnida",
+              "mRu": "не является",
+              "mEn": "is not"
+            },
+            {
+              "id": "u1b83",
+              "text": "이것은",
+              "trRu": "игосын",
+              "trEn": "igoseun",
+              "mRu": "это",
+              "mEn": "this"
+            },
+            {
+              "id": "u1b84",
+              "text": "입니다",
+              "trRu": "имнида",
+              "trEn": "imnida",
+              "mRu": "является",
+              "mEn": "is"
+            },
+            {
+              "id": "u1b85",
+              "text": "의사",
+              "trRu": "ыйса",
+              "trEn": "uisa",
+              "mRu": "врач",
+              "mEn": "doctor"
+            }
+          ],
+          "correctOrder": [
+            "u1b80",
+            "u1b81",
+            "u1b82"
+          ],
+          "explanationRu": "선생님 (сонсэнним) кончается на согласную ㅁ → 이 → 선생님이. Формула та же.",
+          "explanationEn": "선생님 (seonsaengnim) ends in consonant ㅁ → 이 → 선생님이. Same formula.",
+          "trRu": "чонын сонсэнними анимнида",
+          "trEn": "jeoneun seonsaengnimi animnida"
+        }
+      ]
+    },
+    {
+      "id": "1-4",
+      "unit": 1,
+      "order": 4,
+      "titleRu": "Повторение: Блок 1",
+      "titleEn": "Review: Unit 1",
+      "descriptionRu": "Повторяем все конструкции первого блока",
+      "descriptionEn": "Review all patterns from Unit 1",
+      "ruleRu": "Три формулы: 저는 X 입니다, 이것은 X 입니다, X이/가 아닙니다.",
+      "ruleEn": "Three formulas: 저는 X 입니다, 이것은 X 입니다, X이/가 아닙니다.",
+      "ruleDetailRu": "Вспоминаем всё, что выучили:\n\n1. «Я — кто-то»: 저는 + слово + 입니다\n   Пример: 저는 학생 입니다 (чонын хаксэн имнида) = «Я — студент».\n\n2. «Это — что-то»: 이것은 + слово + 입니다\n   Пример: 이것은 물 입니다 (игосын муль имнида) = «Это — вода».\n\n3. «Не является»: тема + слово이/가 + 아닙니다\n   Пример: 저는 의사가 아닙니다 (чонын ыйсага анимнида) = «Я не врач».\n   (의사 заканчивается на гласную → 가)\n\nПомните: глагол (입니다 или 아닙니다) ВСЕГДА в конце!",
+      "ruleDetailEn": "Let's review everything we learned:\n\n1. \"I am someone\": 저는 + word + 입니다\n   Example: 저는 학생 입니다 (jeoneun haksaeng imnida) = \"I am a student.\"\n\n2. \"This is something\": 이것은 + word + 입니다\n   Example: 이것은 물 입니다 (igoseun mul imnida) = \"This is water.\"\n\n3. \"Is not\": topic + word이/가 + 아닙니다\n   Example: 저는 의사가 아닙니다 (jeoneun uisaga animnida) = \"I am not a doctor.\"\n   (의사 ends in vowel → 가)\n\nRemember: the verb (입니다 or 아닙니다) ALWAYS goes at the end!",
+      "exercises": [
+        {
+          "id": "1-4-1",
+          "promptRu": "Я — студент.",
+          "promptEn": "I am a student.",
+          "bricks": [
+            {
+              "id": "u1b86",
+              "text": "저는",
+              "trRu": "чонын",
+              "trEn": "jeoneun",
+              "mRu": "я (тема)",
+              "mEn": "I (topic)"
+            },
+            {
+              "id": "u1b87",
+              "text": "학생",
+              "trRu": "хаксэн",
+              "trEn": "haksaeng",
+              "mRu": "студент",
+              "mEn": "student"
+            },
+            {
+              "id": "u1b88",
+              "text": "입니다",
+              "trRu": "имнида",
+              "trEn": "imnida",
+              "mRu": "являюсь",
+              "mEn": "am"
+            },
+            {
+              "id": "u1b89",
+              "text": "물",
+              "trRu": "муль",
+              "trEn": "mul",
+              "mRu": "вода",
+              "mEn": "water"
+            },
+            {
+              "id": "u1b90",
+              "text": "이것은",
+              "trRu": "игосын",
+              "trEn": "igoseun",
+              "mRu": "это",
+              "mEn": "this"
+            },
+            {
+              "id": "u1b91",
+              "text": "아닙니다",
+              "trRu": "анимнида",
+              "trEn": "animnida",
+              "mRu": "не является",
+              "mEn": "is not"
+            }
+          ],
+          "correctOrder": [
+            "u1b86",
+            "u1b87",
+            "u1b88"
+          ],
+          "explanationRu": "Формула 1: 저는 + 학생 + 입니다.",
+          "explanationEn": "Formula 1: 저는 + 학생 + 입니다.",
+          "trRu": "чонын хаксэн имнида",
+          "trEn": "jeoneun haksaeng imnida"
+        },
+        {
+          "id": "1-4-2",
+          "promptRu": "Это — вода.",
+          "promptEn": "This is water.",
+          "bricks": [
+            {
+              "id": "u1b92",
+              "text": "이것은",
+              "trRu": "игосын",
+              "trEn": "igoseun",
+              "mRu": "это (тема)",
+              "mEn": "this (topic)"
+            },
+            {
+              "id": "u1b93",
+              "text": "물",
+              "trRu": "муль",
+              "trEn": "mul",
+              "mRu": "вода",
+              "mEn": "water"
+            },
+            {
+              "id": "u1b94",
+              "text": "입니다",
+              "trRu": "имнида",
+              "trEn": "imnida",
+              "mRu": "является",
+              "mEn": "is"
+            },
+            {
+              "id": "u1b95",
+              "text": "학생이",
+              "trRu": "хаксэни",
+              "trEn": "haksaengi",
+              "mRu": "студент",
+              "mEn": "student"
+            },
+            {
+              "id": "u1b96",
+              "text": "저는",
+              "trRu": "чонын",
+              "trEn": "jeoneun",
+              "mRu": "я",
+              "mEn": "I"
+            },
+            {
+              "id": "u1b97",
+              "text": "아닙니다",
+              "trRu": "анимнида",
+              "trEn": "animnida",
+              "mRu": "не является",
+              "mEn": "is not"
+            }
+          ],
+          "correctOrder": [
+            "u1b92",
+            "u1b93",
+            "u1b94"
+          ],
+          "explanationRu": "Формула 2: 이것은 + 물 + 입니다.",
+          "explanationEn": "Formula 2: 이것은 + 물 + 입니다.",
+          "trRu": "игосын муль имнида",
+          "trEn": "igoseun mul imnida"
+        },
+        {
+          "id": "1-4-3",
+          "promptRu": "Я не врач.",
+          "promptEn": "I am not a doctor.",
+          "bricks": [
+            {
+              "id": "u1b98",
+              "text": "저는",
+              "trRu": "чонын",
+              "trEn": "jeoneun",
+              "mRu": "я (тема)",
+              "mEn": "I (topic)"
+            },
+            {
+              "id": "u1b99",
+              "text": "의사가",
+              "trRu": "ыйсага",
+              "trEn": "uisaga",
+              "mRu": "врач + частица",
+              "mEn": "doctor + particle"
+            },
+            {
+              "id": "u1b100",
+              "text": "아닙니다",
+              "trRu": "анимнида",
+              "trEn": "animnida",
+              "mRu": "не является",
+              "mEn": "is not"
+            },
+            {
+              "id": "u1b101",
+              "text": "입니다",
+              "trRu": "имнида",
+              "trEn": "imnida",
+              "mRu": "является",
+              "mEn": "is"
+            },
+            {
+              "id": "u1b102",
+              "text": "이것은",
+              "trRu": "игосын",
+              "trEn": "igoseun",
+              "mRu": "это",
+              "mEn": "this"
+            },
+            {
+              "id": "u1b103",
+              "text": "책",
+              "trRu": "чэк",
+              "trEn": "chaek",
+              "mRu": "книга",
+              "mEn": "book"
+            }
+          ],
+          "correctOrder": [
+            "u1b98",
+            "u1b99",
+            "u1b100"
+          ],
+          "explanationRu": "의사 (ыйса — врач) оканчивается на гласную 사, поэтому прикрепляем 가 → 의사가. Формула 3: 저는 + 의사가 + 아닙니다.",
+          "explanationEn": "의사 (uisa — doctor) ends in vowel 사, so we attach 가 → 의사가. Formula 3: 저는 + 의사가 + 아닙니다.",
+          "trRu": "чонын ыйсага анимнида",
+          "trEn": "jeoneun uisaga animnida"
+        },
+        {
+          "id": "1-4-4",
+          "promptRu": "Это не телефон.",
+          "promptEn": "This is not a phone.",
+          "bricks": [
+            {
+              "id": "u1b104",
+              "text": "이것은",
+              "trRu": "игосын",
+              "trEn": "igoseun",
+              "mRu": "это (тема)",
+              "mEn": "this (topic)"
+            },
+            {
+              "id": "u1b105",
+              "text": "전화가",
+              "trRu": "чонхвага",
+              "trEn": "jeonhwaga",
+              "mRu": "телефон + частица",
+              "mEn": "phone + particle"
+            },
+            {
+              "id": "u1b106",
+              "text": "아닙니다",
+              "trRu": "анимнида",
+              "trEn": "animnida",
+              "mRu": "не является",
+              "mEn": "is not"
+            },
+            {
+              "id": "u1b107",
+              "text": "입니다",
+              "trRu": "имнида",
+              "trEn": "imnida",
+              "mRu": "является",
+              "mEn": "is"
+            },
+            {
+              "id": "u1b108",
+              "text": "학생",
+              "trRu": "хаксэн",
+              "trEn": "haksaeng",
+              "mRu": "студент",
+              "mEn": "student"
+            },
+            {
+              "id": "u1b109",
+              "text": "저는",
+              "trRu": "чонын",
+              "trEn": "jeoneun",
+              "mRu": "я",
+              "mEn": "I"
+            }
+          ],
+          "correctOrder": [
+            "u1b104",
+            "u1b105",
+            "u1b106"
+          ],
+          "explanationRu": "전화 (чонхва — телефон) оканчивается на гласную → 가. Итого: 이것은 전화가 아닙니다.",
+          "explanationEn": "전화 (jeonhwa — phone) ends in vowel → 가. Result: 이것은 전화가 아닙니다.",
+          "trRu": "игосын чонхвага анимнида",
+          "trEn": "igoseun jeonhwaga animnida"
+        },
+        {
+          "id": "1-4-5",
+          "promptRu": "Я — кореец.",
+          "promptEn": "I am Korean.",
+          "bricks": [
+            {
+              "id": "u1b110",
+              "text": "저는",
+              "trRu": "чонын",
+              "trEn": "jeoneun",
+              "mRu": "я (тема)",
+              "mEn": "I (topic)"
+            },
+            {
+              "id": "u1b111",
+              "text": "한국",
+              "trRu": "хангук",
+              "trEn": "hanguk",
+              "mRu": "Корея",
+              "mEn": "Korea"
+            },
+            {
+              "id": "u1b112",
+              "text": "사람",
+              "trRu": "сарам",
+              "trEn": "saram",
+              "mRu": "человек",
+              "mEn": "person"
+            },
+            {
+              "id": "u1b113",
+              "text": "입니다",
+              "trRu": "имнида",
+              "trEn": "imnida",
+              "mRu": "являюсь",
+              "mEn": "am"
+            },
+            {
+              "id": "u1b114",
+              "text": "이것은",
+              "trRu": "игосын",
+              "trEn": "igoseun",
+              "mRu": "это",
+              "mEn": "this"
+            },
+            {
+              "id": "u1b115",
+              "text": "일본",
+              "trRu": "ильбон",
+              "trEn": "ilbon",
+              "mRu": "Япония",
+              "mEn": "Japan"
+            },
+            {
+              "id": "u1b116",
+              "text": "아닙니다",
+              "trRu": "анимнида",
+              "trEn": "animnida",
+              "mRu": "не является",
+              "mEn": "is not"
+            }
+          ],
+          "correctOrder": [
+            "u1b110",
+            "u1b111",
+            "u1b112",
+            "u1b113"
+          ],
+          "explanationRu": "한국 사람 = кореец (буквально «человек Кореи»). Формула 1 с двумя словами: 저는 + 한국 사람 + 입니다.",
+          "explanationEn": "한국 사람 = Korean (literally 'Korea person'). Formula 1 with two words: 저는 + 한국 사람 + 입니다.",
+          "trRu": "чонын хангук сарам имнида",
+          "trEn": "jeoneun hanguk saram imnida"
+        }
+      ]
+    }
+  ]
+}

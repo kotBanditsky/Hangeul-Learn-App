@@ -1,0 +1,759 @@
+{
+  "id": 6,
+  "titleRu": "Прилагательные",
+  "titleEn": "Adjectives",
+  "descriptionRu": "Описываем предметы и людей",
+  "descriptionEn": "Describe things and people",
+  "lessons": [
+    {
+      "id": "6-1",
+      "unit": 6,
+      "order": 1,
+      "titleRu": "Большой / Маленький",
+      "titleEn": "Big / Small",
+      "descriptionRu": "크다→커요, 작다→작아요",
+      "descriptionEn": "크다→커요, 작다→작아요",
+      "ruleRu": "크다→커요 (большой), 작다→작아요 (маленький). 집이 커요 = Дом большой.",
+      "ruleEn": "크다→커요 (big), 작다→작아요 (small). 집이 커요 = The house is big.",
+      "ruleDetailRu": "Теперь учимся ОПИСЫВАТЬ вещи! В корейском прилагательные работают как глаголы — они стоят в конце предложения.\n\nПервая пара:\n• 크다 (кхыда) → 커요 (кхоё) — «большой»\n• 작다 (чакта) → 작아요 (чагаё) — «маленький»\n\nФормула:\n[предмет]이/가 + 커요/작아요\n\nПримеры:\n  집이 커요 (чиби кхоё) = «Дом большой.» (буквально: «Дом большой-есть»)\n  고양이가 작아요 (коянъига чагаё) = «Кошка маленькая.»\n  학교가 커요 (хаккёга кхоё) = «Школа большая.»\n\nОбратите внимание: в корейском НЕ нужно слово «есть» или «является» — прилагательное САМО работает как глагол! 커요 = «является большим», 작아요 = «является маленьким».\n\nЧастицы 이/가 такие же:\n  - После согласной → 이: 집이 (чиби)\n  - После гласной → 가: 학교가 (хаккёга)",
+      "ruleDetailEn": "Now we learn to DESCRIBE things! In Korean, adjectives work like verbs — they go at the end of the sentence.\n\nFirst pair:\n• 크다 (keuda) → 커요 (keoyo) — \"big\"\n• 작다 (jakda) → 작아요 (jagayo) — \"small\"\n\nFormula:\n[thing]이/가 + 커요/작아요\n\nExamples:\n  집이 커요 (jibi keoyo) = \"The house is big.\" (literally: \"House big-is\")\n  고양이가 작아요 (goyangiga jagayo) = \"The cat is small.\"\n  학교가 커요 (hakgyoga keoyo) = \"The school is big.\"\n\nNote: in Korean you DON'T need a separate word for \"is\" — the adjective ITSELF works as a verb! 커요 = \"is big\", 작아요 = \"is small\".\n\nParticles 이/가 are the same:\n  - After consonant → 이: 집이 (jibi)\n  - After vowel → 가: 학교가 (hakgyoga)",
+      "exercises": [
+        {
+          "id": "6-1-1",
+          "promptRu": "Дом большой.",
+          "promptEn": "The house is big.",
+          "bricks": [
+            {
+              "id": "u6b1",
+              "text": "집이",
+              "trRu": "чиби",
+              "trEn": "jibi",
+              "mRu": "дом + частица",
+              "mEn": "house + particle"
+            },
+            {
+              "id": "u6b2",
+              "text": "커요",
+              "trRu": "кхоё",
+              "trEn": "keoyo",
+              "mRu": "большой",
+              "mEn": "is big"
+            },
+            {
+              "id": "u6b3",
+              "text": "있어요",
+              "trRu": "иссоё",
+              "trEn": "isseoyo",
+              "mRu": "есть",
+              "mEn": "have"
+            },
+            {
+              "id": "u6b4",
+              "text": "작아요",
+              "trRu": "чагаё",
+              "trEn": "jagayo",
+              "mRu": "маленький",
+              "mEn": "is small"
+            },
+            {
+              "id": "u6b5",
+              "text": "좋아요",
+              "trRu": "чоаё",
+              "trEn": "joayo",
+              "mRu": "хороший",
+              "mEn": "is good"
+            }
+          ],
+          "correctOrder": [
+            "u6b1",
+            "u6b2"
+          ],
+          "explanationRu": "집 (чип — дом) + 이 (после согласной ㅂ) = 집이 (чиби). Потом 커요 (кхоё — большой). Итого: 집이 커요 = «Дом большой».",
+          "explanationEn": "집 (jip — house) + 이 (after consonant ㅂ) = 집이 (jibi). Then 커요 (keoyo — big). Result: 집이 커요 = 'The house is big'.",
+          "trRu": "чиби кхоё",
+          "trEn": "jibi keoyo"
+        },
+        {
+          "id": "6-1-2",
+          "promptRu": "Кошка маленькая.",
+          "promptEn": "The cat is small.",
+          "bricks": [
+            {
+              "id": "u6b6",
+              "text": "고양이가",
+              "trRu": "коянъига",
+              "trEn": "goyangiga",
+              "mRu": "кошка + частица",
+              "mEn": "cat + particle"
+            },
+            {
+              "id": "u6b7",
+              "text": "작아요",
+              "trRu": "чагаё",
+              "trEn": "jagayo",
+              "mRu": "маленькая",
+              "mEn": "is small"
+            },
+            {
+              "id": "u6b8",
+              "text": "좋아요",
+              "trRu": "чоаё",
+              "trEn": "joayo",
+              "mRu": "хороший",
+              "mEn": "is good"
+            },
+            {
+              "id": "u6b9",
+              "text": "있어요",
+              "trRu": "иссоё",
+              "trEn": "isseoyo",
+              "mRu": "есть",
+              "mEn": "have"
+            },
+            {
+              "id": "u6b10",
+              "text": "커요",
+              "trRu": "кхоё",
+              "trEn": "keoyo",
+              "mRu": "большой",
+              "mEn": "is big"
+            }
+          ],
+          "correctOrder": [
+            "u6b6",
+            "u6b7"
+          ],
+          "explanationRu": "고양이 (коянъи — кошка) + 가 (после гласной) = 고양이가. Потом 작아요 (чагаё — маленький). Итого: 고양이가 작아요 = «Кошка маленькая».",
+          "explanationEn": "고양이 (goyangi — cat) + 가 (after vowel) = 고양이가. Then 작아요 (jagayo — small). Result: 고양이가 작아요 = 'The cat is small'.",
+          "trRu": "коянъига чагаё",
+          "trEn": "goyangiga jagayo"
+        },
+        {
+          "id": "6-1-3",
+          "promptRu": "Школа большая.",
+          "promptEn": "The school is big.",
+          "bricks": [
+            {
+              "id": "u6b11",
+              "text": "학교가",
+              "trRu": "хаккёга",
+              "trEn": "hakgyoga",
+              "mRu": "школа + частица",
+              "mEn": "school + particle"
+            },
+            {
+              "id": "u6b12",
+              "text": "커요",
+              "trRu": "кхоё",
+              "trEn": "keoyo",
+              "mRu": "большая",
+              "mEn": "is big"
+            },
+            {
+              "id": "u6b13",
+              "text": "좋아요",
+              "trRu": "чоаё",
+              "trEn": "joayo",
+              "mRu": "хороший",
+              "mEn": "is good"
+            },
+            {
+              "id": "u6b14",
+              "text": "작아요",
+              "trRu": "чагаё",
+              "trEn": "jagayo",
+              "mRu": "маленький",
+              "mEn": "is small"
+            },
+            {
+              "id": "u6b15",
+              "text": "없어요",
+              "trRu": "опсоё",
+              "trEn": "eopseoyo",
+              "mRu": "нет",
+              "mEn": "don't have"
+            }
+          ],
+          "correctOrder": [
+            "u6b11",
+            "u6b12"
+          ],
+          "explanationRu": "학교 (хаккё — школа) + 가 (после гласной) = 학교가 (хаккёга). Формула: 학교가 + 커요 = «Школа большая».",
+          "explanationEn": "학교 (hakgyo — school) + 가 (after vowel) = 학교가 (hakgyoga). Formula: 학교가 + 커요 = 'The school is big'.",
+          "trRu": "хаккёга кхоё",
+          "trEn": "hakgyoga keoyo"
+        },
+        {
+          "id": "6-1-4",
+          "promptRu": "Книга маленькая.",
+          "promptEn": "The book is small.",
+          "bricks": [
+            {
+              "id": "u6b16",
+              "text": "책이",
+              "trRu": "чэги",
+              "trEn": "chaegi",
+              "mRu": "книга + частица",
+              "mEn": "book + particle"
+            },
+            {
+              "id": "u6b17",
+              "text": "작아요",
+              "trRu": "чагаё",
+              "trEn": "jagayo",
+              "mRu": "маленькая",
+              "mEn": "is small"
+            },
+            {
+              "id": "u6b18",
+              "text": "나빠요",
+              "trRu": "наппаё",
+              "trEn": "nappayo",
+              "mRu": "плохой",
+              "mEn": "is bad"
+            },
+            {
+              "id": "u6b19",
+              "text": "있어요",
+              "trRu": "иссоё",
+              "trEn": "isseoyo",
+              "mRu": "есть",
+              "mEn": "have"
+            },
+            {
+              "id": "u6b20",
+              "text": "커요",
+              "trRu": "кхоё",
+              "trEn": "keoyo",
+              "mRu": "большой",
+              "mEn": "is big"
+            }
+          ],
+          "correctOrder": [
+            "u6b16",
+            "u6b17"
+          ],
+          "explanationRu": "책 (чэк — книга) + 이 (после согласной) = 책이 (чэги). Потом 작아요 (чагаё — маленький). Итого: 책이 작아요 = «Книга маленькая».",
+          "explanationEn": "책 (chaek — book) + 이 (after consonant) = 책이 (chaegi). Then 작아요 (jagayo — small). Result: 책이 작아요 = 'The book is small'.",
+          "trRu": "чэги чагаё",
+          "trEn": "chaegi jagayo"
+        }
+      ]
+    },
+    {
+      "id": "6-2",
+      "unit": 6,
+      "order": 2,
+      "titleRu": "Хороший / Плохой / Вкусный",
+      "titleEn": "Good / Bad / Delicious",
+      "descriptionRu": "좋다→좋아요, 나쁘다→나빠요, 맛있다→맛있어요",
+      "descriptionEn": "좋다→좋아요, 나쁘다→나빠요, 맛있다→맛있어요",
+      "ruleRu": "좋다→좋아요 (хороший), 나쁘다→나빠요 (плохой). 날씨가 좋아요 = Погода хорошая.",
+      "ruleEn": "좋다→좋아요 (good), 나쁘다→나빠요 (bad). 날씨가 좋아요 = The weather is good.",
+      "ruleDetailRu": "Ещё прилагательные:\n• 좋다 (чотта) → 좋아요 (чоаё) — «хороший»\n• 나쁘다 (наппыда) → 나빠요 (наппаё) — «плохой»\n• 맛있다 (маситтта) → 맛있어요 (масиссоё) — «вкусный»\n• 맛없다 (мадопта) → 맛없어요 (мадопсоё) — «невкусный»\n\nИнтересное слово: 맛있어요 (масиссоё — вкусный) буквально значит «вкус (맛) есть (있어요)»! А 맛없어요 (мадопсоё — невкусный) = «вкуса (맛) нет (없어요)».\n\nНовые слова:\n• 날씨 (нальсси) — «погода»\n• 음식 (ымсик) — «еда»\n\nПримеры:\n  날씨가 좋아요 (нальссига чоаё) = «Погода хорошая.»\n  날씨가 나빠요 (нальссига наппаё) = «Погода плохая.»\n  커피가 맛있어요 (кхопхига масиссоё) = «Кофе вкусный.»\n  음식이 맛없어요 (ымсиги мадопсоё) = «Еда невкусная.»",
+      "ruleDetailEn": "More adjectives:\n• 좋다 (jota) → 좋아요 (joayo) — \"good\"\n• 나쁘다 (nappeuda) → 나빠요 (nappayo) — \"bad\"\n• 맛있다 (masitta) → 맛있어요 (masisseoyo) — \"delicious\"\n• 맛없다 (madeopta) → 맛없어요 (madeopsseoyo) — \"not tasty\"\n\nFun fact: 맛있어요 (masisseoyo — delicious) literally means \"taste (맛) exists (있어요)\"! And 맛없어요 (madeopsseoyo — not tasty) = \"taste (맛) doesn't exist (없어요)\".\n\nNew words:\n• 날씨 (nalssi) — \"weather\"\n• 음식 (eumsik) — \"food\"\n\nExamples:\n  날씨가 좋아요 (nalssiga joayo) = \"The weather is good.\"\n  날씨가 나빠요 (nalssiga nappayo) = \"The weather is bad.\"\n  커피가 맛있어요 (keopi-ga masisseoyo) = \"The coffee is delicious.\"\n  음식이 맛없어요 (eumsigi madeopsseoyo) = \"The food is not tasty.\"",
+      "exercises": [
+        {
+          "id": "6-2-1",
+          "promptRu": "Погода хорошая.",
+          "promptEn": "The weather is good.",
+          "bricks": [
+            {
+              "id": "u6b21",
+              "text": "날씨가",
+              "trRu": "нальссига",
+              "trEn": "nalssiga",
+              "mRu": "погода + частица",
+              "mEn": "weather + particle"
+            },
+            {
+              "id": "u6b22",
+              "text": "좋아요",
+              "trRu": "чоаё",
+              "trEn": "joayo",
+              "mRu": "хорошая",
+              "mEn": "is good"
+            },
+            {
+              "id": "u6b23",
+              "text": "있어요",
+              "trRu": "иссоё",
+              "trEn": "isseoyo",
+              "mRu": "есть",
+              "mEn": "have"
+            },
+            {
+              "id": "u6b24",
+              "text": "커요",
+              "trRu": "кхоё",
+              "trEn": "keoyo",
+              "mRu": "большой",
+              "mEn": "is big"
+            },
+            {
+              "id": "u6b25",
+              "text": "나빠요",
+              "trRu": "наппаё",
+              "trEn": "nappayo",
+              "mRu": "плохой",
+              "mEn": "is bad"
+            }
+          ],
+          "correctOrder": [
+            "u6b21",
+            "u6b22"
+          ],
+          "explanationRu": "날씨 (нальсси — погода) + 가 (после гласной) = 날씨가 (нальссига). Потом 좋아요 (чоаё — хороший). Итого: 날씨가 좋아요 = «Погода хорошая».",
+          "explanationEn": "날씨 (nalssi — weather) + 가 (after vowel) = 날씨가 (nalssiga). Then 좋아요 (joayo — good). Result: 날씨가 좋아요 = 'The weather is good'.",
+          "trRu": "нальссига чоаё",
+          "trEn": "nalssiga joayo"
+        },
+        {
+          "id": "6-2-2",
+          "promptRu": "Погода плохая.",
+          "promptEn": "The weather is bad.",
+          "bricks": [
+            {
+              "id": "u6b26",
+              "text": "날씨가",
+              "trRu": "нальссига",
+              "trEn": "nalssiga",
+              "mRu": "погода + частица",
+              "mEn": "weather + particle"
+            },
+            {
+              "id": "u6b27",
+              "text": "나빠요",
+              "trRu": "наппаё",
+              "trEn": "nappayo",
+              "mRu": "плохая",
+              "mEn": "is bad"
+            },
+            {
+              "id": "u6b28",
+              "text": "없어요",
+              "trRu": "опсоё",
+              "trEn": "eopseoyo",
+              "mRu": "нет",
+              "mEn": "don't have"
+            },
+            {
+              "id": "u6b29",
+              "text": "좋아요",
+              "trRu": "чоаё",
+              "trEn": "joayo",
+              "mRu": "хороший",
+              "mEn": "is good"
+            },
+            {
+              "id": "u6b30",
+              "text": "작아요",
+              "trRu": "чагаё",
+              "trEn": "jagayo",
+              "mRu": "маленький",
+              "mEn": "is small"
+            }
+          ],
+          "correctOrder": [
+            "u6b26",
+            "u6b27"
+          ],
+          "explanationRu": "날씨가 (нальссига — погода) + 나빠요 (наппаё — плохой). Просто заменяем 좋아요 на 나빠요!",
+          "explanationEn": "날씨가 (nalssiga — weather) + 나빠요 (nappayo — bad). Just replace 좋아요 with 나빠요!",
+          "trRu": "нальссига наппаё",
+          "trEn": "nalssiga nappayo"
+        },
+        {
+          "id": "6-2-3",
+          "promptRu": "Кофе вкусный.",
+          "promptEn": "The coffee is delicious.",
+          "bricks": [
+            {
+              "id": "u6b31",
+              "text": "커피가",
+              "trRu": "кхопхига",
+              "trEn": "keopi-ga",
+              "mRu": "кофе + частица",
+              "mEn": "coffee + particle"
+            },
+            {
+              "id": "u6b32",
+              "text": "맛있어요",
+              "trRu": "масиссоё",
+              "trEn": "masisseoyo",
+              "mRu": "вкусный",
+              "mEn": "is delicious"
+            },
+            {
+              "id": "u6b33",
+              "text": "맛없어요",
+              "trRu": "мадопсоё",
+              "trEn": "madeopsseoyo",
+              "mRu": "невкусный",
+              "mEn": "not tasty"
+            },
+            {
+              "id": "u6b34",
+              "text": "좋아요",
+              "trRu": "чоаё",
+              "trEn": "joayo",
+              "mRu": "хороший",
+              "mEn": "is good"
+            },
+            {
+              "id": "u6b35",
+              "text": "커요",
+              "trRu": "кхоё",
+              "trEn": "keoyo",
+              "mRu": "большой",
+              "mEn": "is big"
+            }
+          ],
+          "correctOrder": [
+            "u6b31",
+            "u6b32"
+          ],
+          "explanationRu": "맛있어요 (масиссоё) = вкусный. Буквально: 맛 (мат — вкус) + 있어요 (иссоё — есть) = «вкус есть» = «вкусный»!",
+          "explanationEn": "맛있어요 (masisseoyo) = delicious. Literally: 맛 (mat — taste) + 있어요 (isseoyo — exists) = 'taste exists' = 'delicious'!",
+          "trRu": "кхопхига масиссоё",
+          "trEn": "keopi-ga masisseoyo"
+        },
+        {
+          "id": "6-2-4",
+          "promptRu": "Еда невкусная.",
+          "promptEn": "The food is not tasty.",
+          "bricks": [
+            {
+              "id": "u6b36",
+              "text": "음식이",
+              "trRu": "ымсиги",
+              "trEn": "eumsigi",
+              "mRu": "еда + частица",
+              "mEn": "food + particle"
+            },
+            {
+              "id": "u6b37",
+              "text": "맛없어요",
+              "trRu": "мадопсоё",
+              "trEn": "madeopsseoyo",
+              "mRu": "невкусная",
+              "mEn": "is not tasty"
+            },
+            {
+              "id": "u6b38",
+              "text": "맛있어요",
+              "trRu": "масиссоё",
+              "trEn": "masisseoyo",
+              "mRu": "вкусный",
+              "mEn": "delicious"
+            },
+            {
+              "id": "u6b39",
+              "text": "좋아요",
+              "trRu": "чоаё",
+              "trEn": "joayo",
+              "mRu": "хороший",
+              "mEn": "is good"
+            },
+            {
+              "id": "u6b40",
+              "text": "나빠요",
+              "trRu": "наппаё",
+              "trEn": "nappayo",
+              "mRu": "плохой",
+              "mEn": "is bad"
+            }
+          ],
+          "correctOrder": [
+            "u6b36",
+            "u6b37"
+          ],
+          "explanationRu": "음식 (ымсик — еда) + 이 (после согласной ㄱ) = 음식이 (ымсиги). 맛없어요 (мадопсоё) = невкусный. Буквально: «вкуса нет»!",
+          "explanationEn": "음식 (eumsik — food) + 이 (after consonant ㄱ) = 음식이 (eumsigi). 맛없어요 (madeopsseoyo) = not tasty. Literally: 'no taste'!",
+          "trRu": "ымсиги мадопсоё",
+          "trEn": "eumsigi madeopsseoyo"
+        }
+      ]
+    },
+    {
+      "id": "6-3",
+      "unit": 6,
+      "order": 3,
+      "titleRu": "Прилагательное + Существительное",
+      "titleEn": "Adjective + Noun",
+      "descriptionRu": "큰 집, 작은 고양이 — описание перед существительным",
+      "descriptionEn": "큰 집, 작은 고양이 — description before noun",
+      "ruleRu": "Перед существительным: 크다→큰, 작다→작은, 좋다→좋은, 맛있다→맛있는. 큰 집 = большой дом.",
+      "ruleEn": "Before noun: 크다→큰, 작다→작은, 좋다→좋은, 맛있다→맛있는. 큰 집 = big house.",
+      "ruleDetailRu": "Иногда нужно поставить прилагательное ПЕРЕД существительным: «большой дом», «маленькая кошка», «вкусная еда». В корейском для этого прилагательное меняет форму:\n\n• 크다 → 큰 (кхын) — «большой» (перед сущ.)\n• 작다 → 작은 (чагын) — «маленький» (перед сущ.)\n• 좋다 → 좋은 (чоын) — «хороший» (перед сущ.)\n• 맛있다 → 맛있는 (масиннын) — «вкусный» (перед сущ.)\n\nФормула:\n[прилагательное в форме перед сущ.] + [существительное]이/가 + [глагол]\n\nПримеры:\n  큰 집이 있어요 (кхын чиби иссоё) = «Большой дом есть.»\n  작은 고양이가 있어요 (чагын коянъига иссоё) = «Маленькая кошка есть.»\n  맛있는 음식을 먹어요 (масиннын ымсигыль мого̌ё) = «Я ем вкусную еду.»\n  좋은 친구가 와요 (чоын чхингуга ваё) = «Хороший друг приходит.»\n\nЗаметьте разницу:\n  집이 커요 = «Дом большой.» (커요 — в конце, как глагол)\n  큰 집 = «большой дом» (큰 — перед существительным, как описание)",
+      "ruleDetailEn": "Sometimes you need to put an adjective BEFORE a noun: \"big house\", \"small cat\", \"delicious food\". In Korean, the adjective changes form for this:\n\n• 크다 → 큰 (keun) — \"big\" (before noun)\n• 작다 → 작은 (jageun) — \"small\" (before noun)\n• 좋다 → 좋은 (joeun) — \"good\" (before noun)\n• 맛있다 → 맛있는 (masinneun) — \"delicious\" (before noun)\n\nFormula:\n[adjective in pre-noun form] + [noun]이/가 + [verb]\n\nExamples:\n  큰 집이 있어요 (keun jibi isseoyo) = \"There is a big house.\"\n  작은 고양이가 있어요 (jageun goyangiga isseoyo) = \"There is a small cat.\"\n  맛있는 음식을 먹어요 (masinneun eumsigeul meogeoyo) = \"I eat delicious food.\"\n  좋은 친구가 와요 (joeun chinguga wayo) = \"A good friend comes.\"\n\nNotice the difference:\n  집이 커요 = \"The house is big.\" (커요 — at the end, acting as verb)\n  큰 집 = \"big house\" (큰 — before noun, acting as modifier)",
+      "exercises": [
+        {
+          "id": "6-3-1",
+          "promptRu": "Большой дом есть.",
+          "promptEn": "There is a big house.",
+          "bricks": [
+            {
+              "id": "u6b41",
+              "text": "큰",
+              "trRu": "кхын",
+              "trEn": "keun",
+              "mRu": "большой (перед сущ.)",
+              "mEn": "big (before noun)"
+            },
+            {
+              "id": "u6b42",
+              "text": "집이",
+              "trRu": "чиби",
+              "trEn": "jibi",
+              "mRu": "дом + частица",
+              "mEn": "house + particle"
+            },
+            {
+              "id": "u6b43",
+              "text": "있어요",
+              "trRu": "иссоё",
+              "trEn": "isseoyo",
+              "mRu": "есть",
+              "mEn": "exists"
+            },
+            {
+              "id": "u6b44",
+              "text": "작은",
+              "trRu": "чагын",
+              "trEn": "jageun",
+              "mRu": "маленький",
+              "mEn": "small"
+            },
+            {
+              "id": "u6b45",
+              "text": "좋은",
+              "trRu": "чоын",
+              "trEn": "joeun",
+              "mRu": "хороший",
+              "mEn": "good"
+            },
+            {
+              "id": "u6b46",
+              "text": "커요",
+              "trRu": "кхоё",
+              "trEn": "keoyo",
+              "mRu": "большой",
+              "mEn": "is big"
+            }
+          ],
+          "correctOrder": [
+            "u6b41",
+            "u6b42",
+            "u6b43"
+          ],
+          "explanationRu": "큰 (кхын) = большой (перед существительным). 큰 집 = большой дом. Потом: 큰 집이 있어요 = «Большой дом есть».",
+          "explanationEn": "큰 (keun) = big (before noun). 큰 집 = big house. Then: 큰 집이 있어요 = 'There is a big house'.",
+          "trRu": "кхын чиби иссоё",
+          "trEn": "keun jibi isseoyo"
+        },
+        {
+          "id": "6-3-2",
+          "promptRu": "Маленькая кошка есть.",
+          "promptEn": "There is a small cat.",
+          "bricks": [
+            {
+              "id": "u6b47",
+              "text": "작은",
+              "trRu": "чагын",
+              "trEn": "jageun",
+              "mRu": "маленький (перед сущ.)",
+              "mEn": "small (before noun)"
+            },
+            {
+              "id": "u6b48",
+              "text": "고양이가",
+              "trRu": "коянъига",
+              "trEn": "goyangiga",
+              "mRu": "кошка + частица",
+              "mEn": "cat + particle"
+            },
+            {
+              "id": "u6b49",
+              "text": "있어요",
+              "trRu": "иссоё",
+              "trEn": "isseoyo",
+              "mRu": "есть",
+              "mEn": "exists"
+            },
+            {
+              "id": "u6b50",
+              "text": "작아요",
+              "trRu": "чагаё",
+              "trEn": "jagayo",
+              "mRu": "маленький",
+              "mEn": "is small"
+            },
+            {
+              "id": "u6b51",
+              "text": "큰",
+              "trRu": "кхын",
+              "trEn": "keun",
+              "mRu": "большой",
+              "mEn": "big"
+            },
+            {
+              "id": "u6b52",
+              "text": "없어요",
+              "trRu": "опсоё",
+              "trEn": "eopseoyo",
+              "mRu": "нет",
+              "mEn": "don't have"
+            }
+          ],
+          "correctOrder": [
+            "u6b47",
+            "u6b48",
+            "u6b49"
+          ],
+          "explanationRu": "작은 (чагын) = маленький (перед сущ.). 작은 고양이 = маленькая кошка. Итого: 작은 고양이가 있어요 = «Маленькая кошка есть».",
+          "explanationEn": "작은 (jageun) = small (before noun). 작은 고양이 = small cat. Result: 작은 고양이가 있어요 = 'There is a small cat'.",
+          "trRu": "чагын коянъига иссоё",
+          "trEn": "jageun goyangiga isseoyo"
+        },
+        {
+          "id": "6-3-3",
+          "promptRu": "Я ем вкусную еду.",
+          "promptEn": "I eat delicious food.",
+          "bricks": [
+            {
+              "id": "u6b53",
+              "text": "저는",
+              "trRu": "чонын",
+              "trEn": "jeoneun",
+              "mRu": "я (тема)",
+              "mEn": "I (topic)"
+            },
+            {
+              "id": "u6b54",
+              "text": "맛있는",
+              "trRu": "масиннын",
+              "trEn": "masinneun",
+              "mRu": "вкусный (перед сущ.)",
+              "mEn": "delicious (before noun)"
+            },
+            {
+              "id": "u6b55",
+              "text": "음식을",
+              "trRu": "ымсигыль",
+              "trEn": "eumsigeul",
+              "mRu": "еду + объект",
+              "mEn": "food + object"
+            },
+            {
+              "id": "u6b56",
+              "text": "먹어요",
+              "trRu": "мого̌ё",
+              "trEn": "meogeoyo",
+              "mRu": "ем",
+              "mEn": "eat"
+            },
+            {
+              "id": "u6b57",
+              "text": "마셔요",
+              "trRu": "масёё",
+              "trEn": "masyeoyo",
+              "mRu": "пью",
+              "mEn": "drink"
+            },
+            {
+              "id": "u6b58",
+              "text": "큰",
+              "trRu": "кхын",
+              "trEn": "keun",
+              "mRu": "большой",
+              "mEn": "big"
+            },
+            {
+              "id": "u6b59",
+              "text": "맛없는",
+              "trRu": "мадомнын",
+              "trEn": "madeomneun",
+              "mRu": "невкусный",
+              "mEn": "not tasty"
+            }
+          ],
+          "correctOrder": [
+            "u6b53",
+            "u6b54",
+            "u6b55",
+            "u6b56"
+          ],
+          "explanationRu": "맛있는 (масиннын) = вкусный (перед существительным). 맛있는 음식 = вкусная еда. Потом: 저는 맛있는 음식을 먹어요 = «Я ем вкусную еду».",
+          "explanationEn": "맛있는 (masinneun) = delicious (before noun). 맛있는 음식 = delicious food. Then: 저는 맛있는 음식을 먹어요 = 'I eat delicious food'.",
+          "trRu": "чонын масиннын ымсигыль мого̌ё",
+          "trEn": "jeoneun masinneun eumsigeul meogeoyo"
+        },
+        {
+          "id": "6-3-4",
+          "promptRu": "Хороший друг приходит.",
+          "promptEn": "A good friend comes.",
+          "bricks": [
+            {
+              "id": "u6b60",
+              "text": "좋은",
+              "trRu": "чоын",
+              "trEn": "joeun",
+              "mRu": "хороший (перед сущ.)",
+              "mEn": "good (before noun)"
+            },
+            {
+              "id": "u6b61",
+              "text": "친구가",
+              "trRu": "чхингуга",
+              "trEn": "chinguga",
+              "mRu": "друг + частица",
+              "mEn": "friend + particle"
+            },
+            {
+              "id": "u6b62",
+              "text": "와요",
+              "trRu": "ваё",
+              "trEn": "wayo",
+              "mRu": "приходит",
+              "mEn": "comes"
+            },
+            {
+              "id": "u6b63",
+              "text": "큰",
+              "trRu": "кхын",
+              "trEn": "keun",
+              "mRu": "большой",
+              "mEn": "big"
+            },
+            {
+              "id": "u6b64",
+              "text": "나쁜",
+              "trRu": "наппын",
+              "trEn": "nappeun",
+              "mRu": "плохой",
+              "mEn": "bad"
+            },
+            {
+              "id": "u6b65",
+              "text": "가요",
+              "trRu": "каё",
+              "trEn": "gayo",
+              "mRu": "идёт",
+              "mEn": "goes"
+            }
+          ],
+          "correctOrder": [
+            "u6b60",
+            "u6b61",
+            "u6b62"
+          ],
+          "explanationRu": "좋은 (чоын) = хороший (перед существительным). 좋은 친구 = хороший друг. Итого: 좋은 친구가 와요 = «Хороший друг приходит».",
+          "explanationEn": "좋은 (joeun) = good (before noun). 좋은 친구 = good friend. Result: 좋은 친구가 와요 = 'A good friend comes'.",
+          "trRu": "чоын чхингуга ваё",
+          "trEn": "joeun chinguga wayo"
+        }
+      ]
+    }
+  ]
+}

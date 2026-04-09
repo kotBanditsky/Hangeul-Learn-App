@@ -1,0 +1,225 @@
+{
+  "id": 8,
+  "titleRu": "Могу / Не могу",
+  "titleEn": "Can / Cannot",
+  "descriptionRu": "-ㄹ 수 있어요 / 없어요",
+  "descriptionEn": "-ㄹ 수 있어요 / 없어요",
+  "lessons": [
+    {
+      "id": "8-1",
+      "unit": 8,
+      "order": 1,
+      "titleRu": "Я могу...",
+      "titleEn": "I can...",
+      "descriptionRu": "-ㄹ 수 있어요",
+      "descriptionEn": "-ㄹ 수 있어요",
+      "ruleRu": "동사 + -ㄹ 수 있어요 = могу. 할 수 있어요 = могу сделать. 갈 수 있어요 = могу пойти.",
+      "ruleEn": "verb + -ㄹ 수 있어요 = can. 할 수 있어요 = can do. 갈 수 있어요 = can go.",
+      "ruleDetailRu": "Чтобы сказать «могу что-то делать», используем конструкцию -ㄹ/을 수 있어요 (суль су иссоё).\n\nСлово 수 (су) означает «способ/возможность», а 있어요 (иссоё) — «есть». Буквально: «способ есть» = «могу».\n\nПримеры:\n• 갈 수 있어요 (каль су иссоё) = «Могу пойти.»\n• 먹을 수 있어요 (могыль су иссоё) = «Могу есть.»\n• 할 수 있어요 (халь су иссоё) = «Могу сделать.»\n\nЧтобы сказать «НЕ могу», заменяем 있어요 на 없어요 (опсоё):\n• 먹을 수 없어요 (могыль су опсоё) = «Не могу есть.»\n\nЭто уже знакомая нам пара: 있어요 (есть) ↔ 없어요 (нет)!",
+      "ruleDetailEn": "To say \"can do something\", use -ㄹ/을 수 있어요 (l/eul su isseoyo).\n\nThe word 수 (su) means \"way/ability\", and 있어요 (isseoyo) — \"exists\". Literally: \"way exists\" = \"can\".\n\nExamples:\n• 갈 수 있어요 (gal su isseoyo) = \"Can go.\"\n• 먹을 수 있어요 (meogeul su isseoyo) = \"Can eat.\"\n• 할 수 있어요 (hal su isseoyo) = \"Can do.\"\n\nTo say \"CANNOT\", replace 있어요 with 없어요 (eopseoyo):\n• 먹을 수 없어요 (meogeul su eopseoyo) = \"Cannot eat.\"\n\nThis is the familiar pair: 있어요 (exists) ↔ 없어요 (doesn't exist)!",
+      "exercises": [
+        {
+          "id": "8-1-1",
+          "promptRu": "Я могу пойти.",
+          "promptEn": "I can go.",
+          "bricks": [
+            {
+              "id": "u8b1",
+              "text": "저는",
+              "trRu": "чонын",
+              "trEn": "jeoneun",
+              "mRu": "я (тема)",
+              "mEn": "I (topic)"
+            },
+            {
+              "id": "u8b2",
+              "text": "갈 수",
+              "trRu": "каль су",
+              "trEn": "gal su",
+              "mRu": "пойти + возможность",
+              "mEn": "go + ability"
+            },
+            {
+              "id": "u8b3",
+              "text": "있어요",
+              "trRu": "иссоё",
+              "trEn": "isseoyo",
+              "mRu": "есть (могу)",
+              "mEn": "exists (can)"
+            },
+            {
+              "id": "u8b4",
+              "text": "없어요",
+              "trRu": "опсоё",
+              "trEn": "eopseoyo",
+              "mRu": "нет (не могу)",
+              "mEn": "doesn't exist (cannot)"
+            },
+            {
+              "id": "u8b5",
+              "text": "먹을 수",
+              "trRu": "могыль су",
+              "trEn": "meogeul su",
+              "mRu": "есть +",
+              "mEn": "eat +"
+            },
+            {
+              "id": "u8b6",
+              "text": "했어요",
+              "trRu": "хэссоё",
+              "trEn": "haesseoyo",
+              "mRu": "делал",
+              "mEn": "did"
+            }
+          ],
+          "correctOrder": [
+            "u8b1",
+            "u8b2",
+            "u8b3"
+          ],
+          "explanationRu": "갈 수 있어요 (каль су иссоё) = могу пойти. 갈 (от 가다 — идти) + 수 있어요 (возможность есть).",
+          "explanationEn": "갈 수 있어요 (gal su isseoyo) = can go. 갈 (from 가다 — go) + 수 있어요 (ability exists).",
+          "trRu": "чонын каль су иссоё",
+          "trEn": "jeoneun gal su isseoyo"
+        },
+        {
+          "id": "8-1-2",
+          "promptRu": "Я не могу есть.",
+          "promptEn": "I cannot eat.",
+          "bricks": [
+            {
+              "id": "u8b7",
+              "text": "저는",
+              "trRu": "чонын",
+              "trEn": "jeoneun",
+              "mRu": "я (тема)",
+              "mEn": "I (topic)"
+            },
+            {
+              "id": "u8b8",
+              "text": "먹을 수",
+              "trRu": "могыль су",
+              "trEn": "meogeul su",
+              "mRu": "есть + возможность",
+              "mEn": "eat + ability"
+            },
+            {
+              "id": "u8b9",
+              "text": "없어요",
+              "trRu": "опсоё",
+              "trEn": "eopseoyo",
+              "mRu": "нет (не могу)",
+              "mEn": "doesn't exist (cannot)"
+            },
+            {
+              "id": "u8b10",
+              "text": "갈 수",
+              "trRu": "каль су",
+              "trEn": "gal su",
+              "mRu": "пойти +",
+              "mEn": "go +"
+            },
+            {
+              "id": "u8b11",
+              "text": "있어요",
+              "trRu": "иссоё",
+              "trEn": "isseoyo",
+              "mRu": "есть (могу)",
+              "mEn": "exists (can)"
+            },
+            {
+              "id": "u8b12",
+              "text": "마실 수",
+              "trRu": "масиль су",
+              "trEn": "masil su",
+              "mRu": "пить +",
+              "mEn": "drink +"
+            }
+          ],
+          "correctOrder": [
+            "u8b7",
+            "u8b8",
+            "u8b9"
+          ],
+          "explanationRu": "먹을 수 없어요 (могыль су опсоё) = не могу есть. Заменили 있어요 на 없어요 — и получилось «не могу»!",
+          "explanationEn": "먹을 수 없어요 (meogeul su eopseoyo) = cannot eat. Replace 있어요 with 없어요 — and you get 'cannot'!",
+          "trRu": "чонын могыль су опсоё",
+          "trEn": "jeoneun meogeul su eopseoyo"
+        },
+        {
+          "id": "8-1-3",
+          "promptRu": "Я могу говорить по-корейски.",
+          "promptEn": "I can speak Korean.",
+          "bricks": [
+            {
+              "id": "u8b13",
+              "text": "저는",
+              "trRu": "чонын",
+              "trEn": "jeoneun",
+              "mRu": "я (тема)",
+              "mEn": "I (topic)"
+            },
+            {
+              "id": "u8b14",
+              "text": "한국어를",
+              "trRu": "хангугорыль",
+              "trEn": "hangugeoreul",
+              "mRu": "корейский язык + объект",
+              "mEn": "Korean + object"
+            },
+            {
+              "id": "u8b15",
+              "text": "할 수",
+              "trRu": "халь су",
+              "trEn": "hal su",
+              "mRu": "делать + возможность",
+              "mEn": "do + ability"
+            },
+            {
+              "id": "u8b16",
+              "text": "있어요",
+              "trRu": "иссоё",
+              "trEn": "isseoyo",
+              "mRu": "есть (могу)",
+              "mEn": "exists (can)"
+            },
+            {
+              "id": "u8b17",
+              "text": "일본어를",
+              "trRu": "ильбонорыль",
+              "trEn": "ilboneoreul",
+              "mRu": "японский язык",
+              "mEn": "Japanese"
+            },
+            {
+              "id": "u8b18",
+              "text": "먹을 수",
+              "trRu": "могыль су",
+              "trEn": "meogeul su",
+              "mRu": "есть +",
+              "mEn": "eat +"
+            },
+            {
+              "id": "u8b19",
+              "text": "없어요",
+              "trRu": "опсоё",
+              "trEn": "eopseoyo",
+              "mRu": "нет",
+              "mEn": "doesn't exist"
+            }
+          ],
+          "correctOrder": [
+            "u8b13",
+            "u8b14",
+            "u8b15",
+            "u8b16"
+          ],
+          "explanationRu": "한국어 (хангуго) = корейский язык. 한국어를 할 수 있어요 = могу (делать) корейский язык = могу говорить по-корейски.",
+          "explanationEn": "한국어 (hangugeo) = Korean language. 한국어를 할 수 있어요 = can (do) Korean = can speak Korean.",
+          "trRu": "чонын хангугорыль халь су иссоё",
+          "trEn": "jeoneun hangugeoreul hal su isseoyo"
+        }
+      ]
+    }
+  ]
+}

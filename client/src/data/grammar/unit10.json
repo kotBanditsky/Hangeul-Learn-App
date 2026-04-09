@@ -1,0 +1,152 @@
+{
+  "id": 10,
+  "titleRu": "Если / Когда",
+  "titleEn": "If / When",
+  "descriptionRu": "-면 — условие",
+  "descriptionEn": "-면 — condition",
+  "lessons": [
+    {
+      "id": "10-1",
+      "unit": 10,
+      "order": 1,
+      "titleRu": "Если...",
+      "titleEn": "If...",
+      "descriptionRu": "-면 — условие",
+      "descriptionEn": "-면 — condition",
+      "ruleRu": "X-면 Y = если X, то Y. 시간이 있으면 가요 = Если есть время, пойду.",
+      "ruleEn": "X-면 Y = if X, then Y. 시간이 있으면 가요 = If I have time, I'll go.",
+      "ruleDetailRu": "Чтобы сказать «если ..., то ...», добавляем к глаголу или прилагательному окончание -면 (мён).\n\nФормула:\n[условие]-면 + [результат]\n\nПримеры:\n• 시간이 있으면 가요 (сигани иссымён каё) = «Если есть время, пойду.»\n• 날씨가 좋으면 산책해요 (нальссига чоымён санчхэкхэё) = «Если погода хорошая, гуляю.»\n\nНовые слова:\n• 있으면 (иссымён) — если есть\n• 좋으면 (чоымён) — если хороший\n• 산책하다 (санчхэкхада) — гулять\n\nОкончание -면 очень простое: просто прикрепляйте его к основе глагола!",
+      "ruleDetailEn": "To say \"if ..., then ...\", add the ending -면 (myeon) to the verb or adjective.\n\nFormula:\n[condition]-면 + [result]\n\nExamples:\n• 시간이 있으면 가요 (sigani isseumyeon gayo) = \"If I have time, I'll go.\"\n• 날씨가 좋으면 산책해요 (nalssiga joeumyeon sanchaekaeyo) = \"If the weather is good, I take a walk.\"\n\nNew words:\n• 있으면 (isseumyeon) — if there is\n• 좋으면 (joeumyeon) — if good\n• 산책하다 (sanchaekada) — to take a walk\n\nThe ending -면 is very simple: just attach it to the verb stem!",
+      "exercises": [
+        {
+          "id": "10-1-1",
+          "promptRu": "Если есть время, иду.",
+          "promptEn": "If I have time, I go.",
+          "bricks": [
+            {
+              "id": "u10b1",
+              "text": "시간이",
+              "trRu": "сигани",
+              "trEn": "sigani",
+              "mRu": "время + частица",
+              "mEn": "time + particle"
+            },
+            {
+              "id": "u10b2",
+              "text": "있으면",
+              "trRu": "иссымён",
+              "trEn": "isseumyeon",
+              "mRu": "если есть",
+              "mEn": "if there is"
+            },
+            {
+              "id": "u10b3",
+              "text": "가요",
+              "trRu": "каё",
+              "trEn": "gayo",
+              "mRu": "иду",
+              "mEn": "go"
+            },
+            {
+              "id": "u10b4",
+              "text": "없으면",
+              "trRu": "опсымён",
+              "trEn": "eopseumyeon",
+              "mRu": "если нет",
+              "mEn": "if there isn't"
+            },
+            {
+              "id": "u10b5",
+              "text": "먹어요",
+              "trRu": "мого̌ё",
+              "trEn": "meogeoyo",
+              "mRu": "ем",
+              "mEn": "eat"
+            },
+            {
+              "id": "u10b6",
+              "text": "갔어요",
+              "trRu": "кассоё",
+              "trEn": "gasseoyo",
+              "mRu": "ходил",
+              "mEn": "went"
+            }
+          ],
+          "correctOrder": [
+            "u10b1",
+            "u10b2",
+            "u10b3"
+          ],
+          "explanationRu": "있으면 (иссымён) = если есть. 시간이 있으면 = если время есть. Потом результат: 가요 = иду.",
+          "explanationEn": "있으면 (isseumyeon) = if there is. 시간이 있으면 = if time exists. Then result: 가요 = go.",
+          "trRu": "сигани иссымён каё",
+          "trEn": "sigani isseumyeon gayo"
+        },
+        {
+          "id": "10-1-2",
+          "promptRu": "Если погода хорошая, гуляю.",
+          "promptEn": "If the weather is good, I take a walk.",
+          "bricks": [
+            {
+              "id": "u10b7",
+              "text": "날씨가",
+              "trRu": "нальссига",
+              "trEn": "nalssiga",
+              "mRu": "погода + частица",
+              "mEn": "weather + particle"
+            },
+            {
+              "id": "u10b8",
+              "text": "좋으면",
+              "trRu": "чоымён",
+              "trEn": "joeumyeon",
+              "mRu": "если хорошая",
+              "mEn": "if good"
+            },
+            {
+              "id": "u10b9",
+              "text": "산책해요",
+              "trRu": "санчхэкхэё",
+              "trEn": "sanchaekaeyo",
+              "mRu": "гуляю",
+              "mEn": "take a walk"
+            },
+            {
+              "id": "u10b10",
+              "text": "먹어요",
+              "trRu": "мого̌ё",
+              "trEn": "meogeoyo",
+              "mRu": "ем",
+              "mEn": "eat"
+            },
+            {
+              "id": "u10b11",
+              "text": "갔어요",
+              "trRu": "кассоё",
+              "trEn": "gasseoyo",
+              "mRu": "ходил",
+              "mEn": "went"
+            },
+            {
+              "id": "u10b12",
+              "text": "나쁘면",
+              "trRu": "наппымён",
+              "trEn": "nappeumyeon",
+              "mRu": "если плохая",
+              "mEn": "if bad"
+            }
+          ],
+          "correctOrder": [
+            "u10b7",
+            "u10b8",
+            "u10b9"
+          ],
+          "explanationRu": "좋으면 (чоымён) = если хорошая. 산책하다 (санчхэкхада) = гулять. Итого: если погода хорошая → гуляю.",
+          "explanationEn": "좋으면 (joeumyeon) = if good. 산책하다 (sanchaekada) = to take a walk. Result: if weather good → take a walk.",
+          "trRu": "нальссига чоымён санчхэкхэё",
+          "trEn": "nalssiga joeumyeon sanchaekaeyo"
+        }
+      ]
+    }
+  ]
+}

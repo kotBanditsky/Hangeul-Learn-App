@@ -1,0 +1,307 @@
+{
+  "id": 7,
+  "titleRu": "Хочу / Не хочу",
+  "titleEn": "Want / Don't Want",
+  "descriptionRu": "-고 싶어요 / -고 싶지 않아요",
+  "descriptionEn": "-고 싶어요 / -고 싶지 않아요",
+  "lessons": [
+    {
+      "id": "7-1",
+      "unit": 7,
+      "order": 1,
+      "titleRu": "Хочу делать",
+      "titleEn": "Want to do",
+      "descriptionRu": "-고 싶어요",
+      "descriptionEn": "-고 싶어요",
+      "ruleRu": "동사 + -고 싶어요 = хочу. 가고 싶어요 = хочу пойти, 먹고 싶어요 = хочу есть.",
+      "ruleEn": "verb + -고 싶어요 = want to. 가고 싶어요 = want to go, 먹고 싶어요 = want to eat.",
+      "ruleDetailRu": "Чтобы сказать «хочу что-то делать», к основе глагола добавляем -고 싶어요 (ко сипхоё).\n\nФормула:\n저는 + [глагол без 다]-고 싶어요\n\nПримеры:\n• 먹다 (мокта — есть) → 먹고 싶어요 (мокко сипхоё — хочу есть)\n• 가다 (када — идти) → 가고 싶어요 (каго сипхоё — хочу пойти)\n• 마시다 (масида — пить) → 마시고 싶어요 (масиго сипхоё — хочу пить)\n\nЧтобы сказать «НЕ хочу», заменяем 싶어요 на 싶지 않아요 (сипчи анаё):\n• 공부하고 싶지 않아요 (конбухаго сипчи анаё) = «Не хочу учиться.»\n\nПорядок слов:\n  저는 집에 가고 싶어요 (чонын чибе каго сипхоё) = «Я хочу пойти домой.»\n  저는 커피를 마시고 싶어요 (чонын кхопхирыль масиго сипхоё) = «Я хочу пить кофе.»",
+      "ruleDetailEn": "To say \"want to do something\", add -고 싶어요 (go sipeoyo) to the verb stem.\n\nFormula:\n저는 + [verb without 다]-고 싶어요\n\nExamples:\n• 먹다 (meokda — eat) → 먹고 싶어요 (meokgo sipeoyo — want to eat)\n• 가다 (gada — go) → 가고 싶어요 (gago sipeoyo — want to go)\n• 마시다 (masida — drink) → 마시고 싶어요 (masigo sipeoyo — want to drink)\n\nTo say \"DON'T want\", replace 싶어요 with 싶지 않아요 (sipji anayo):\n• 공부하고 싶지 않아요 (gongbuhago sipji anayo) = \"Don't want to study.\"\n\nWord order:\n  저는 집에 가고 싶어요 (jeoneun jibe gago sipeoyo) = \"I want to go home.\"\n  저는 커피를 마시고 싶어요 (jeoneun keopi-reul masigo sipeoyo) = \"I want to drink coffee.\"",
+      "exercises": [
+        {
+          "id": "7-1-1",
+          "promptRu": "Я хочу есть.",
+          "promptEn": "I want to eat.",
+          "bricks": [
+            {
+              "id": "u7b1",
+              "text": "저는",
+              "trRu": "чонын",
+              "trEn": "jeoneun",
+              "mRu": "я (тема)",
+              "mEn": "I (topic)"
+            },
+            {
+              "id": "u7b2",
+              "text": "먹고",
+              "trRu": "мокко",
+              "trEn": "meokgo",
+              "mRu": "есть +",
+              "mEn": "eat +"
+            },
+            {
+              "id": "u7b3",
+              "text": "싶어요",
+              "trRu": "сипхоё",
+              "trEn": "sipeoyo",
+              "mRu": "хочу",
+              "mEn": "want"
+            },
+            {
+              "id": "u7b4",
+              "text": "싶지",
+              "trRu": "сипчи",
+              "trEn": "sipji",
+              "mRu": "не хочу",
+              "mEn": "don't want"
+            },
+            {
+              "id": "u7b5",
+              "text": "마시고",
+              "trRu": "масиго",
+              "trEn": "masigo",
+              "mRu": "пить +",
+              "mEn": "drink +"
+            },
+            {
+              "id": "u7b6",
+              "text": "가고",
+              "trRu": "каго",
+              "trEn": "gago",
+              "mRu": "идти +",
+              "mEn": "go +"
+            }
+          ],
+          "correctOrder": [
+            "u7b1",
+            "u7b2",
+            "u7b3"
+          ],
+          "explanationRu": "먹고 싶어요 (мокко сипхоё) = хочу есть. 먹 (основа от 먹다) + 고 싶어요.",
+          "explanationEn": "먹고 싶어요 (meokgo sipeoyo) = want to eat. 먹 (stem of 먹다) + 고 싶어요.",
+          "trRu": "чонын мокко сипхоё",
+          "trEn": "jeoneun meokgo sipeoyo"
+        },
+        {
+          "id": "7-1-2",
+          "promptRu": "Я хочу пойти домой.",
+          "promptEn": "I want to go home.",
+          "bricks": [
+            {
+              "id": "u7b7",
+              "text": "저는",
+              "trRu": "чонын",
+              "trEn": "jeoneun",
+              "mRu": "я (тема)",
+              "mEn": "I (topic)"
+            },
+            {
+              "id": "u7b8",
+              "text": "집에",
+              "trRu": "чибе",
+              "trEn": "jibe",
+              "mRu": "домой",
+              "mEn": "to home"
+            },
+            {
+              "id": "u7b9",
+              "text": "가고",
+              "trRu": "каго",
+              "trEn": "gago",
+              "mRu": "идти +",
+              "mEn": "go +"
+            },
+            {
+              "id": "u7b10",
+              "text": "싶어요",
+              "trRu": "сипхоё",
+              "trEn": "sipeoyo",
+              "mRu": "хочу",
+              "mEn": "want"
+            },
+            {
+              "id": "u7b11",
+              "text": "싶지",
+              "trRu": "сипчи",
+              "trEn": "sipji",
+              "mRu": "не хочу",
+              "mEn": "don't want"
+            },
+            {
+              "id": "u7b12",
+              "text": "학교에",
+              "trRu": "хаккёе",
+              "trEn": "hakgyoe",
+              "mRu": "в школу",
+              "mEn": "to school"
+            },
+            {
+              "id": "u7b13",
+              "text": "오고",
+              "trRu": "ого",
+              "trEn": "ogo",
+              "mRu": "приходить +",
+              "mEn": "come +"
+            }
+          ],
+          "correctOrder": [
+            "u7b7",
+            "u7b8",
+            "u7b9",
+            "u7b10"
+          ],
+          "explanationRu": "가고 싶어요 (каго сипхоё) = хочу пойти. 집에 가고 싶어요 = хочу пойти домой.",
+          "explanationEn": "가고 싶어요 (gago sipeoyo) = want to go. 집에 가고 싶어요 = want to go home.",
+          "trRu": "чонын чибе каго сипхоё",
+          "trEn": "jeoneun jibe gago sipeoyo"
+        },
+        {
+          "id": "7-1-3",
+          "promptRu": "Я хочу пить кофе.",
+          "promptEn": "I want to drink coffee.",
+          "bricks": [
+            {
+              "id": "u7b14",
+              "text": "저는",
+              "trRu": "чонын",
+              "trEn": "jeoneun",
+              "mRu": "я (тема)",
+              "mEn": "I (topic)"
+            },
+            {
+              "id": "u7b15",
+              "text": "커피를",
+              "trRu": "кхопхирыль",
+              "trEn": "keopi-reul",
+              "mRu": "кофе + объект",
+              "mEn": "coffee + object"
+            },
+            {
+              "id": "u7b16",
+              "text": "마시고",
+              "trRu": "масиго",
+              "trEn": "masigo",
+              "mRu": "пить +",
+              "mEn": "drink +"
+            },
+            {
+              "id": "u7b17",
+              "text": "싶어요",
+              "trRu": "сипхоё",
+              "trEn": "sipeoyo",
+              "mRu": "хочу",
+              "mEn": "want"
+            },
+            {
+              "id": "u7b18",
+              "text": "먹고",
+              "trRu": "мокко",
+              "trEn": "meokgo",
+              "mRu": "есть +",
+              "mEn": "eat +"
+            },
+            {
+              "id": "u7b19",
+              "text": "싶지",
+              "trRu": "сипчи",
+              "trEn": "sipji",
+              "mRu": "не хочу",
+              "mEn": "don't want"
+            },
+            {
+              "id": "u7b20",
+              "text": "물을",
+              "trRu": "мурыль",
+              "trEn": "mureul",
+              "mRu": "воду",
+              "mEn": "water"
+            }
+          ],
+          "correctOrder": [
+            "u7b14",
+            "u7b15",
+            "u7b16",
+            "u7b17"
+          ],
+          "explanationRu": "마시고 싶어요 (масиго сипхоё) = хочу пить. 커피를 마시고 싶어요 = хочу пить кофе.",
+          "explanationEn": "마시고 싶어요 (masigo sipeoyo) = want to drink. 커피를 마시고 싶어요 = want to drink coffee.",
+          "trRu": "чонын кхопхирыль масиго сипхоё",
+          "trEn": "jeoneun keopi-reul masigo sipeoyo"
+        },
+        {
+          "id": "7-1-4",
+          "promptRu": "Я не хочу учиться.",
+          "promptEn": "I don't want to study.",
+          "bricks": [
+            {
+              "id": "u7b21",
+              "text": "저는",
+              "trRu": "чонын",
+              "trEn": "jeoneun",
+              "mRu": "я (тема)",
+              "mEn": "I (topic)"
+            },
+            {
+              "id": "u7b22",
+              "text": "공부하고",
+              "trRu": "конбухаго",
+              "trEn": "gongbuhago",
+              "mRu": "учиться +",
+              "mEn": "study +"
+            },
+            {
+              "id": "u7b23",
+              "text": "싶지",
+              "trRu": "сипчи",
+              "trEn": "sipji",
+              "mRu": "хочу + не",
+              "mEn": "want + not"
+            },
+            {
+              "id": "u7b24",
+              "text": "않아요",
+              "trRu": "анаё",
+              "trEn": "anayo",
+              "mRu": "не (отрицание)",
+              "mEn": "not (negation)"
+            },
+            {
+              "id": "u7b25",
+              "text": "싶어요",
+              "trRu": "сипхоё",
+              "trEn": "sipeoyo",
+              "mRu": "хочу",
+              "mEn": "want"
+            },
+            {
+              "id": "u7b26",
+              "text": "가고",
+              "trRu": "каго",
+              "trEn": "gago",
+              "mRu": "идти +",
+              "mEn": "go +"
+            },
+            {
+              "id": "u7b27",
+              "text": "먹고",
+              "trRu": "мокко",
+              "trEn": "meokgo",
+              "mRu": "есть +",
+              "mEn": "eat +"
+            }
+          ],
+          "correctOrder": [
+            "u7b21",
+            "u7b22",
+            "u7b23",
+            "u7b24"
+          ],
+          "explanationRu": "싶지 않아요 (сипчи анаё) = не хочу. 공부하고 싶지 않아요 = не хочу учиться.",
+          "explanationEn": "싶지 않아요 (sipji anayo) = don't want to. 공부하고 싶지 않아요 = don't want to study.",
+          "trRu": "чонын конбухаго сипчи анаё",
+          "trEn": "jeoneun gongbuhago sipji anayo"
+        }
+      ]
+    }
+  ]
+}
